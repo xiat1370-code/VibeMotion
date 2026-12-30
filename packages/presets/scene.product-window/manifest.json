@@ -1,0 +1,273 @@
+{
+  "protocol": 1,
+  "id": "scene.product-window",
+  "version": "1.0.0",
+  "name": "产品演示窗口",
+  "description": "数据窗口从透视角度展开，曲线逐段绘制，指针沿采样点移动并弹出读数。可自定义标题、数据和配色。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "产品展示",
+      "数据",
+      "交互"
+    ],
+    "style": [
+      "简约",
+      "科技"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "软件",
+      "宣传",
+      "窗口",
+      "网页",
+      "图表",
+      "仪表盘",
+      "数据",
+      "可视化",
+      "折线",
+      "产品",
+      "demo",
+      "screen",
+      "app",
+      "chart",
+      "data",
+      "SaaS",
+      "analytics",
+      "product",
+      "window"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "窗口标题",
+      "default": "Overview",
+      "maxLength": 32,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "metric": {
+      "type": "text",
+      "label": "指标名称",
+      "default": "Active users",
+      "maxLength": 32,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "values": {
+      "type": "text",
+      "label": "数据（逗号分隔）",
+      "default": "18,26,22,44,37,40,62,55,83,76,98,110",
+      "maxLength": 156,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "unit": {
+      "type": "text",
+      "label": "单位",
+      "default": "K",
+      "maxLength": 8,
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "allowEmpty": true
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 59,
+      "min": 32,
+      "max": 74,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "panel": {
+      "type": "color",
+      "label": "窗口颜色",
+      "default": "#191B31",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "文字颜色",
+      "default": "#F7F5FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "tint": {
+      "type": "color",
+      "label": "折线颜色",
+      "default": "#AC94FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "hover": {
+      "type": "color",
+      "label": "浮标底色",
+      "default": "#BCF9D3",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "窗口宽度",
+      "default": 923,
+      "min": 751,
+      "max": 992,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "angle": {
+      "type": "number",
+      "label": "窗口倾角",
+      "default": 6,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "rise": {
+      "type": "number",
+      "label": "曲线绘制时长",
+      "default": 38,
+      "min": 15,
+      "max": 72,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "grid": {
+      "type": "boolean",
+      "label": "辅助网格",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "pointer": {
+      "type": "boolean",
+      "label": "显示指针",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "图表用于产品演示。超过 24 个点时取前 24 项，数值限定在正负 999999 之间。无有效数据时显示零值线，不连接外部账户。"
+  ],
+  "exampleParams": {
+    "text": "周报",
+    "metric": "新增用户",
+    "values": "8,13,10,19,14,24,27",
+    "unit": "人",
+    "tint": "#65CCFD"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 3.6,
+    "background": "#161129",
+    "zoom": 1.06
+  },
+  "inputs": []
+}

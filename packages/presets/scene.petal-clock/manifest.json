@@ -1,0 +1,275 @@
+{
+  "protocol": 1,
+  "id": "scene.petal-clock",
+  "version": "1.0.0",
+  "name": "花瓣时钟",
+  "description": "两圈花瓣像机械擒纵装置一样交错开合，细刻度和三根指针根据图层起点与经过时间精确运行。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "时间",
+      "封面",
+      "数据"
+    ],
+    "style": [
+      "几何",
+      "柔和"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "时间",
+      "时钟",
+      "花瓣",
+      "钟表",
+      "数字",
+      "机械",
+      "旋转",
+      "clock",
+      "watch",
+      "flower",
+      "bloom",
+      "dial",
+      "timer",
+      "petal"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "表盘题字",
+      "default": "BLOOM",
+      "maxLength": 22,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "hour": {
+      "type": "number",
+      "label": "起始时",
+      "default": 10,
+      "min": 0,
+      "max": 23,
+      "step": 1,
+      "unit": "时",
+      "group": "内容",
+      "animatable": true
+    },
+    "minute": {
+      "type": "number",
+      "label": "起始分",
+      "default": 8,
+      "min": 0,
+      "max": 59,
+      "step": 1,
+      "unit": "分",
+      "group": "内容",
+      "animatable": true
+    },
+    "second": {
+      "type": "number",
+      "label": "起始秒",
+      "default": 32,
+      "min": 0,
+      "max": 59,
+      "step": 1,
+      "unit": "秒",
+      "group": "内容",
+      "animatable": true
+    },
+    "rate": {
+      "type": "number",
+      "label": "每秒推进",
+      "default": 1,
+      "min": 1,
+      "max": 180,
+      "step": 1,
+      "unit": "s",
+      "group": "运动",
+      "animatable": true
+    },
+    "leaves": {
+      "type": "number",
+      "label": "花瓣数量",
+      "default": 31,
+      "min": 9,
+      "max": 51,
+      "step": 1,
+      "unit": "片",
+      "group": "外观",
+      "animatable": true
+    },
+    "length": {
+      "type": "number",
+      "label": "花瓣长度",
+      "default": 131,
+      "min": 74,
+      "max": 150,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "face": {
+      "type": "color",
+      "label": "表盘颜色",
+      "default": "#291A38",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "petal": {
+      "type": "color",
+      "label": "外层花色",
+      "default": "#FF83BC",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "middle": {
+      "type": "color",
+      "label": "内层花色",
+      "default": "#FFC781",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "ink": {
+      "type": "color",
+      "label": "刻度颜色",
+      "default": "#FFF1E2",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "motion": {
+      "type": "number",
+      "label": "开合幅度",
+      "default": 65,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "turns": {
+      "type": "number",
+      "label": "花环转速",
+      "default": 1,
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "unit": "圈",
+      "group": "运动",
+      "animatable": true
+    },
+    "stepped": {
+      "type": "boolean",
+      "label": "跳秒",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 10,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "使用当前图层的经过时间，不读取操作系统时钟。时间线循环后从指定时间重新开始。"
+  ],
+  "exampleParams": {
+    "text": "花时",
+    "hour": 7,
+    "minute": 15,
+    "rate": 90,
+    "petal": "#75DBE6",
+    "middle": "#AFA4FC"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 3.42,
+    "background": "#191021",
+    "zoom": 1.06
+  },
+  "inputs": []
+}

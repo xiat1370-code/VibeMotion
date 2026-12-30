@@ -1,0 +1,272 @@
+{
+  "protocol": 1,
+  "id": "fx.particle-flow",
+  "version": "1.1.0",
+  "name": "粒子流场",
+  "description": "数千颗发光微粒沿起伏的噪声流线穿过画布，形成具有深度的丝带。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "背景",
+      "光效",
+      "点缀"
+    ],
+    "style": [
+      "粒子",
+      "流体",
+      "梦幻"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "星河",
+      "流场",
+      "粒子",
+      "波浪",
+      "星云",
+      "噪声",
+      "轨迹",
+      "flow",
+      "particle",
+      "field",
+      "currents",
+      "noise",
+      "dust",
+      "trails",
+      "ribbon",
+      "重力弧度",
+      "粒子扩散",
+      "流场频率",
+      "流速分层",
+      "流线",
+      "圆形粒子"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "label": "近端颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#69FFE0",
+      "unit": "",
+      "animatable": true
+    },
+    "accent": {
+      "label": "远端颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#2795FF",
+      "unit": "",
+      "animatable": true
+    },
+    "density": {
+      "label": "粒子密度",
+      "group": "外观",
+      "type": "number",
+      "default": 10000,
+      "unit": "",
+      "animatable": true,
+      "min": 500,
+      "max": 18000,
+      "step": 250
+    },
+    "radius": {
+      "label": "颗粒大小",
+      "group": "外观",
+      "type": "number",
+      "default": 1.8,
+      "unit": "px",
+      "animatable": true,
+      "min": 0.2,
+      "max": 4,
+      "step": 0.05
+    },
+    "lines": {
+      "label": "流带数量",
+      "group": "外观",
+      "type": "number",
+      "default": 5,
+      "unit": "",
+      "animatable": true,
+      "min": 1,
+      "max": 12,
+      "step": 1
+    },
+    "speed": {
+      "label": "速度",
+      "group": "运动",
+      "type": "number",
+      "default": 1,
+      "unit": "×",
+      "animatable": true,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05
+    },
+    "angle": {
+      "label": "方向",
+      "group": "运动",
+      "type": "number",
+      "default": -18,
+      "unit": "°",
+      "animatable": true,
+      "min": -180,
+      "max": 180,
+      "step": 1
+    },
+    "amplitude": {
+      "label": "波幅",
+      "group": "运动",
+      "type": "number",
+      "default": 142,
+      "unit": "px",
+      "animatable": true,
+      "min": 0,
+      "max": 320,
+      "step": 1
+    },
+    "noise": {
+      "label": "扰动",
+      "group": "运动",
+      "type": "number",
+      "default": 46,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 150,
+      "step": 1
+    },
+    "trail": {
+      "label": "拖尾",
+      "group": "运动",
+      "type": "number",
+      "default": 18,
+      "unit": "px",
+      "animatable": true,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    },
+    "glitter": {
+      "label": "闪烁高光",
+      "group": "运动",
+      "type": "boolean",
+      "default": true,
+      "unit": "",
+      "animatable": false
+    },
+    "gravity": {
+      "label": "重力弧度",
+      "type": "number",
+      "default": 0,
+      "min": -340,
+      "max": 340,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "spread": {
+      "label": "粒子扩散",
+      "type": "number",
+      "default": 100,
+      "min": 5,
+      "max": 240,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "frequency": {
+      "label": "流场频率",
+      "type": "number",
+      "default": 100,
+      "min": 15,
+      "max": 285,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "drift": {
+      "label": "流速分层",
+      "type": "number",
+      "default": 2,
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "unit": "层",
+      "group": "运动",
+      "animatable": true
+    },
+    "bands": {
+      "type": "boolean",
+      "label": "流线",
+      "group": "外观",
+      "default": true,
+      "unit": "",
+      "animatable": false
+    },
+    "round": {
+      "type": "boolean",
+      "label": "圆形粒子",
+      "group": "外观",
+      "default": false,
+      "unit": "",
+      "animatable": false
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 76035,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [],
+  "exampleParams": {
+    "color": "#E7FF94",
+    "angle": 18,
+    "lines": 3
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.15,
+    "background": "#031720",
+    "zoom": 0.96
+  },
+  "inputs": []
+}

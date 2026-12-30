@@ -1,0 +1,221 @@
+{
+  "protocol": 1,
+  "id": "fx.luminous-rings",
+  "version": "1.0.0",
+  "name": "发光轨道",
+  "description": "倾斜轨道在空间中互相穿越，沿每条轨道移动的弧光牵引一串光点。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "光效",
+      "点缀",
+      "背景"
+    ],
+    "style": [
+      "科幻",
+      "霓虹",
+      "空间"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL"
+    ],
+    "keywords": [
+      "发光环",
+      "光圈",
+      "光环",
+      "环形",
+      "轨道",
+      "行星",
+      "圆圈",
+      "粒子",
+      "orbit",
+      "ring",
+      "neon",
+      "luminous",
+      "ellipse",
+      "orbital",
+      "shader"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "type": "color",
+      "label": "近轨颜色",
+      "default": "#FF7664",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "远轨颜色",
+      "default": "#FFAACE",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "count": {
+      "type": "number",
+      "label": "轨道数量",
+      "default": 6,
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "半径",
+      "default": 262,
+      "min": 90,
+      "max": 320,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "线宽",
+      "default": 2.4,
+      "min": 0.5,
+      "max": 10,
+      "step": 0.1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "shape": {
+      "type": "select",
+      "label": "轨道形状",
+      "default": "ellipse",
+      "options": [
+        {
+          "value": "ellipse",
+          "label": "椭圆"
+        },
+        {
+          "value": "round",
+          "label": "圆形"
+        },
+        {
+          "value": "wave",
+          "label": "波纹"
+        }
+      ],
+      "group": "外观",
+      "unit": "",
+      "animatable": false
+    },
+    "tilt": {
+      "type": "number",
+      "label": "倾角",
+      "default": -22,
+      "min": -90,
+      "max": 90,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "glow": {
+      "type": "number",
+      "label": "发光强度",
+      "default": 90,
+      "min": 0,
+      "max": 180,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "sweep": {
+      "type": "number",
+      "label": "弧光长度",
+      "default": 62,
+      "min": 6,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "points": {
+      "type": "boolean",
+      "label": "引导光点",
+      "default": true,
+      "group": "运动",
+      "animatable": false,
+      "unit": ""
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 20991,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。亮部以 straight Alpha 保存，后期的滤色与相加结果取决于底层。"
+  ],
+  "exampleParams": {
+    "shape": "wave",
+    "color": "#EFA671"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.95,
+    "background": "#1D0913",
+    "zoom": 1.12
+  },
+  "inputs": []
+}

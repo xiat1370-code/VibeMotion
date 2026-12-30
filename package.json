@@ -1,0 +1,61 @@
+{
+  "name": "vibemotion-library",
+  "version": "3.0.0",
+  "description": "Local, deterministic motion design studio and portable preset library",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "vibemotion": "packages/cli/index.mjs"
+  },
+  "scripts": {
+    "setup": "node scripts/platform.mjs setup",
+    "doctor": "node scripts/doctor.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node scripts/start.mjs",
+    "cli": "node packages/cli/index.mjs",
+    "mcp": "node packages/mcp-server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "qa": "node scripts/platform.mjs qa interactions.mjs",
+    "qa:studio": "node scripts/platform.mjs qa studio.mjs",
+    "qa:params": "node scripts/platform.mjs qa parameters.mjs",
+    "qa:catalog": "node scripts/platform.mjs matrix catalog",
+    "qa:media": "node scripts/platform.mjs qa media.mjs",
+    "qa:performance": "node scripts/platform.mjs qa performance.mjs",
+    "qa:agents": "node scripts/platform.mjs qa agents.mjs",
+    "qa:v3": "npm run build && node scripts/platform.mjs matrix",
+    "desktop": "npm run build && node scripts/platform.mjs desktop",
+    "release": "node scripts/platform.mjs release",
+    "pack:mac": "npm run build && node scripts/platform.mjs pack-mac",
+    "release:mac": "npm run build && node scripts/platform.mjs release-mac",
+    "pack:source": "node scripts/platform.mjs source",
+    "qa:mac": "node scripts/platform.mjs qa-mac"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "ipaddr.js": "1.9.1",
+    "lucide-react": "1.96.0",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rolldown": "1.6.0",
+    "three": "0.188.0",
+    "zod": "4.6.7"
+  },
+  "optionalDependencies": {
+    "@ffprobe-installer/win32-x64": "5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

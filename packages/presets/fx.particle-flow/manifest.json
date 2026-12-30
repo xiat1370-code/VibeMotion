@@ -1,0 +1,206 @@
+{
+  "protocol": 1,
+  "id": "fx.particle-flow",
+  "version": "1.0.0",
+  "name": "粒子流场",
+  "description": "数千颗发光微粒沿起伏的噪声流线穿过画布，形成具有深度的丝带。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "背景",
+      "光效",
+      "点缀"
+    ],
+    "style": [
+      "粒子",
+      "流体",
+      "梦幻"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "星河",
+      "流场",
+      "粒子",
+      "波浪",
+      "星云",
+      "噪声",
+      "轨迹",
+      "flow",
+      "particle",
+      "field",
+      "currents",
+      "noise",
+      "dust",
+      "trails",
+      "ribbon"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "type": "color",
+      "label": "近端颜色",
+      "default": "#69FFE0",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "远端颜色",
+      "default": "#2795FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "density": {
+      "type": "number",
+      "label": "粒子密度",
+      "default": 10000,
+      "min": 500,
+      "max": 18000,
+      "step": 250,
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "颗粒大小",
+      "default": 1.8,
+      "min": 0.2,
+      "max": 4,
+      "step": 0.05,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "lines": {
+      "type": "number",
+      "label": "流带数量",
+      "default": 5,
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "angle": {
+      "type": "number",
+      "label": "方向",
+      "default": -18,
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "amplitude": {
+      "type": "number",
+      "label": "波幅",
+      "default": 142,
+      "min": 0,
+      "max": 320,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "noise": {
+      "type": "number",
+      "label": "扰动",
+      "default": 46,
+      "min": 0,
+      "max": 150,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "trail": {
+      "type": "number",
+      "label": "拖尾",
+      "default": 18,
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "glitter": {
+      "type": "boolean",
+      "label": "闪烁高光",
+      "default": true,
+      "group": "运动",
+      "animatable": false,
+      "unit": ""
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 76035,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [],
+  "exampleParams": {
+    "color": "#E7FF94",
+    "angle": 18,
+    "lines": 3
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.15,
+    "background": "#031720",
+    "zoom": 0.96
+  },
+  "inputs": []
+}

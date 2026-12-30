@@ -1,0 +1,230 @@
+{
+  "protocol": 1,
+  "id": "fx.liquid-pearl",
+  "version": "1.0.0",
+  "name": "液态珠光",
+  "description": "多颗半透明液珠随指针聚合、拉丝和分离，表面法线驱动双色反射与细亮的珠光边缘。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "背景",
+      "材质",
+      "交互"
+    ],
+    "style": [
+      "流体",
+      "全息"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2",
+      "JavaScript"
+    ],
+    "keywords": [
+      "气泡",
+      "液体",
+      "水银",
+      "果冻",
+      "合并",
+      "水滴",
+      "珠光",
+      "金属",
+      "metaballs",
+      "liquid",
+      "gradient",
+      "pearl",
+      "goo",
+      "gel"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [],
+  "fonts": [
+    "不使用字体"
+  ],
+  "parameterSchema": {
+    "color": {
+      "type": "color",
+      "label": "正面颜色",
+      "default": "#81EBF7",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "edge": {
+      "type": "color",
+      "label": "侧面颜色",
+      "default": "#8452FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "hot": {
+      "type": "color",
+      "label": "反光颜色",
+      "default": "#FFB4DB",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "count": {
+      "type": "number",
+      "label": "液珠数量",
+      "default": 7,
+      "min": 3,
+      "max": 10,
+      "step": 1,
+      "unit": "颗",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "液珠半径",
+      "default": 110,
+      "min": 62,
+      "max": 154,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "cohesion": {
+      "type": "number",
+      "label": "黏合强度",
+      "default": 61,
+      "min": 0,
+      "max": 120,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "spacing": {
+      "type": "number",
+      "label": "分布宽度",
+      "default": 82,
+      "min": 25,
+      "max": 109,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "pointer": {
+      "type": "number",
+      "label": "指针响应",
+      "default": 54,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "sheen": {
+      "type": "number",
+      "label": "反射强度",
+      "default": 84,
+      "min": 20,
+      "max": 136,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "opacity": {
+      "type": "number",
+      "label": "内部不透明度",
+      "default": 94,
+      "min": 40,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "反向漂移",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。反射是程序化灯光，镜面上不会出现后期合成时提供的新背景。"
+  ],
+  "exampleParams": {
+    "hot": "#E6FFE2",
+    "color": "#FF9CC7",
+    "edge": "#D64D8A",
+    "count": 5
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.39,
+    "background": "#101027",
+    "zoom": 1.03
+  },
+  "inputs": []
+}

@@ -1,0 +1,258 @@
+{
+  "protocol": 1,
+  "id": "scene.product-orbit",
+  "version": "1.0.0",
+  "name": "产品环绕",
+  "description": "程序化建模的随身声音控制器，具备材质、灯光、旋钮与环绕相机。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "产品",
+      "展示",
+      "片头"
+    ],
+    "style": [
+      "工业",
+      "空间",
+      "写实"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2"
+    ],
+    "keywords": [
+      "产品展示",
+      "模型",
+      "3D",
+      "材质",
+      "几何",
+      "旋转",
+      "工业设计",
+      "环绕",
+      "相机",
+      "product",
+      "orbit",
+      "model",
+      "glb",
+      "geometry",
+      "camera",
+      "hardware",
+      "audio"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [
+    "可选的用户 GLB 几何模型"
+  ],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "type": "color",
+      "label": "机身颜色",
+      "default": "#D5D6DA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "点缀颜色",
+      "default": "#FC6336",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "finish": {
+      "type": "number",
+      "label": "金属质感",
+      "default": 58,
+      "min": 0,
+      "max": 96,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "roughness": {
+      "type": "number",
+      "label": "粗糙度",
+      "default": 32,
+      "min": 8,
+      "max": 96,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "light": {
+      "type": "number",
+      "label": "灯光强度",
+      "default": 108,
+      "min": 30,
+      "max": 200,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "mode": {
+      "type": "select",
+      "label": "运镜",
+      "default": "swing",
+      "options": [
+        {
+          "value": "swing",
+          "label": "弧线摇移"
+        },
+        {
+          "value": "orbit",
+          "label": "整周环绕"
+        },
+        {
+          "value": "front",
+          "label": "正面推近"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "easing": {
+      "type": "select",
+      "label": "缓动",
+      "default": "sine",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "angle": {
+      "type": "number",
+      "label": "水平角",
+      "default": -18,
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "elevation": {
+      "type": "number",
+      "label": "俯仰角",
+      "default": 18,
+      "min": -48,
+      "max": 60,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "zoom": {
+      "type": "number",
+      "label": "镜头大小",
+      "default": 90,
+      "min": 40,
+      "max": 130,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。模型槽接受 8 MB 内、最多 20 万三角形的独立 GLB 2.0，无外部资源、压缩、蒙皮、动画或纹理。",
+    "每个方案共享一个用户模型槽，使用可调的工作台材质。默认不包含外来商标或商业模型。"
+  ],
+  "exampleParams": {
+    "color": "#56617B",
+    "accent": "#A9F9CB",
+    "mode": "orbit"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.54,
+    "background": "#181A20",
+    "zoom": 1.18
+  },
+  "inputs": [
+    "model"
+  ]
+}

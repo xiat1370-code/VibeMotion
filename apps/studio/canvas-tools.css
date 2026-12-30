@@ -1,0 +1,26 @@
+.resource-list>section{padding-block:12px;border-block-start:1px solid var(--stroke);display:grid;gap:10px}
+.asset-line,.asset-card,.resource-list .notice{display:flex;align-items:center;gap:12px;min-width:0}
+.asset-line{justify-content:space-between}
+.asset-card>svg,.asset-card>img{width:68px;height:48px;background:var(--base);border-radius:7px;object-fit:contain;flex:none}
+.asset-card>svg{padding:12px;color:var(--muted)}
+.asset-card>div{display:grid;gap:4px;min-width:0;flex:1;overflow-wrap:anywhere}
+.asset-line small,.asset-card small,.resource-list small{color:var(--muted)}
+.resource-list summary{cursor:pointer;color:var(--highlight);padding:6px 0}
+.resource-list details,.resource-list .notice{overflow-wrap:anywhere}
+.resource-list .notice>div{min-width:0}
+.vm-guides,.vm-guides>i{position:absolute;inset:0;pointer-events:none;user-select:none}
+.vm-guides{overflow:hidden}
+.guide-thirds{--g:linear-gradient(to right,transparent calc(100% - 1px),#d6f8ff99 0);background:var(--g) 0 0/33.33333% 100%,linear-gradient(to top,#d6f8ff99 1px,transparent 1px) 0 0/100% 33.33333%}
+.guide-centers{background:linear-gradient(90deg,transparent calc(50% - .5px),#c7afff99 0 calc(50% + .5px),transparent 0),linear-gradient(0deg,transparent calc(50% - .5px),#c7afff99 0 calc(50% + .5px),transparent 0)}
+.vm-guides>.guide-safe{box-shadow:0 0 0 .5px #08091251;border:1px dashed #ffffffa8}
+.vm-guides>.guide-safe.action{inset:5%}
+.vm-guides>.guide-safe.title{inset:10%;border-color:#ffde97cf}
+.vm-guides small{width:max-content;white-space:nowrap;position:absolute;color:#f7f7ff;background:#131523b8;font-size:10px;padding:0 4px;border-radius:3px;font-variant-numeric:tabular-nums}
+.ruler-x{top:2px}
+.ruler-y{left:2px}
+.stage .popover{max-height:min(65dvh,465px);overflow:auto;overscroll-behavior:contain}
+.stage .popover hr{width:100%;border:none;border-top:1px solid var(--edge);margin:3px 0}
+.stage .popover button{min-height:33px;flex:none}
+.stage .popover button[aria-pressed=true]{color:var(--highlight)}
+.transform-box:focus-visible{outline-offset:-2px}
+@media(max-width:480px){.asset-card{flex-wrap:wrap;gap:6px}.asset-card>svg,.asset-card>img{width:40px;height:40px}.asset-card>svg{padding:8px}.project-transfer button.primary{height:32px}}

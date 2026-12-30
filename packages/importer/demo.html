@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>Orbit · 动效练习场</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:32px 46px 40px;background:radial-gradient(ellipse at 15% 85%,#1d1c30,transparent 54%),#101016;color:#fcfcff;font:16px 'Segoe UI','Microsoft YaHei',sans-serif}header,.heading{display:flex;align-items:center;justify-content:space-between}
+h1{font-size:30px;margin:34px 0 20px;letter-spacing:-1px}header strong{font-size:19px;letter-spacing:-.6px}header span,.tip{color:#aaaaba;font-size:14px}main{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+section{height:176px;display:grid;place-items:center;position:relative;border-radius:18px;border:1px solid #ffffff17;background:#ffffff04}
+small{position:absolute;left:18px;bottom:12px;color:#a8a7b7;font-size:12px}
+#launch{font:600 21px 'Segoe UI';color:#17142a;background:#c2ff8e;border:0;border-radius:44px;width:194px;height:62px;animation:float 2.4s infinite ease-in-out,tint 3s infinite ease-in-out;transition:transform .35s ease,box-shadow .3s}
+#launch:hover{transform:scale(1.12);box-shadow:0 0 24px #c6ff9f88}
+#word{font:bold 52px 'Segoe UI';letter-spacing:-2px;animation:spread 2.8s ease-in-out infinite;color:#c9a6ff}
+#orbit{height:80px;width:80px;border-radius:26px;background:linear-gradient(125deg,#ffdc73 0%,#ff776b 52%,#c453fa 100%);animation:spin 4s linear infinite,breathe 2s ease-in-out infinite}
+#meter{height:16px;width:240px;border-radius:20px;background:#353644;overflow:hidden}
+#meter div{height:16px;border-radius:20px;background:linear-gradient(90deg,#83acff,#5ff5ec);transform-origin:0% 50%;animation:load 2.2s infinite cubic-bezier(.45,0,.2,1)}
+@keyframes float{0%,100%{transform:translateY(9px)}50%{transform:translateY(-10px)}}
+@keyframes tint{0%,100%{background-color:#c2ff8e}50%{background-color:#68ecf1}}
+@keyframes spread{0%,100%{letter-spacing:-2px;opacity:.55;transform:translateY(8px)}45%,65%{letter-spacing:7px;opacity:1;transform:translateY(-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes breathe{0%,100%{border-radius:22px}50%{border-radius:50%}}
+@keyframes load{0%{transform:scaleX(.05)}65%,100%{transform:scaleX(1)}}
+</style></head><body><header><strong>◍ &nbsp; Orbit Studio</strong><span>VibeMotion &nbsp; / &nbsp; 本地示例</span></header>
+<div class="heading"><h1>试试拾取这里的动效</h1><span class="tip">点击目标后，可单独勾选其中一种运动</span></div>
+<main>
+<section><button id="launch">Explore ↗</button><small>01　悬浮按钮</small></section>
+<section><div id="word">SHIFT</div><small>02　排版</small></section>
+<section><div id="orbit"></div><small>03　旋转几何</small></section>
+<section><div id="meter"><div id="fill"></div></div><small>04　进度指示</small></section>
+</main></body></html>

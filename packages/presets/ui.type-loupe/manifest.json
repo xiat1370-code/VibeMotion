@@ -1,0 +1,251 @@
+{
+  "protocol": 1,
+  "id": "ui.type-loupe",
+  "version": "1.0.0",
+  "name": "跟随放大镜",
+  "description": "圆形玻璃镜沿指针移动，在镜内重新排版放大文字和网格，刻度、十字准星与高光随镜片一起移动。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "产品展示",
+      "标注",
+      "交互"
+    ],
+    "style": [
+      "精密",
+      "排版"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "放大",
+      "镜头",
+      "细节",
+      "指针",
+      "聚焦",
+      "检查",
+      "loupe",
+      "lens",
+      "hover",
+      "zoom",
+      "magnifier",
+      "type"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "文字",
+      "default": "Focus.",
+      "maxLength": 36,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 188,
+      "min": 38,
+      "max": 300,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 700,
+      "min": 400,
+      "max": 700,
+      "step": 50,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "panel": {
+      "type": "color",
+      "label": "面板颜色",
+      "default": "#103933",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "文字颜色",
+      "default": "#CAFFAF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "tint": {
+      "type": "color",
+      "label": "镜内文字",
+      "default": "#12342E",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "lens": {
+      "type": "color",
+      "label": "镜片底色",
+      "default": "#C9FA9D",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "镜片半径",
+      "default": 161,
+      "min": 88,
+      "max": 203,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "zoom": {
+      "type": "number",
+      "label": "放大倍率",
+      "default": 1.64,
+      "min": 1.05,
+      "max": 2.8,
+      "step": 0.01,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "grid": {
+      "type": "number",
+      "label": "网格间距",
+      "default": 32,
+      "min": 17,
+      "max": 68,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "reach": {
+      "type": "number",
+      "label": "跟随范围",
+      "default": 83,
+      "min": 38,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "marks": {
+      "type": "boolean",
+      "label": "十字刻度",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "镜片只放大当前组件的矢量文字和网格，不会采集桌面、网页或其他图层的内容。"
+  ],
+  "exampleParams": {
+    "text": "聚焦",
+    "panel": "#162541",
+    "lens": "#F1A4CA",
+    "zoom": 2
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.48,
+    "background": "#0B1F1C",
+    "zoom": 1
+  },
+  "inputs": []
+}

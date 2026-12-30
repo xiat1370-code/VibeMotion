@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "name": "Prism · 流光",
+  "canvasSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "timeline": {
+    "fps": 30,
+    "duration": 3,
+    "workArea": [
+      0.25,
+      2.5
+    ]
+  },
+  "layers": [
+    {
+      "uid": "light",
+      "id": "fx.energy-beam",
+      "version": "1.1.0",
+      "params": {
+        "color": "#714DF9",
+        "accent": "#e2fbff",
+        "width": 6,
+        "glow": 115,
+        "angle": -14,
+        "strands": 12,
+        "speed": 1,
+        "easing": "smooth",
+        "pulse": 2,
+        "curve": 80,
+        "sparks": true,
+        "halo": 100,
+        "sparkCount": 260,
+        "scatter": 100,
+        "pulseSize": 100,
+        "reverse": false,
+        "twist": 100
+      },
+      "seed": 27183,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "scale": 1,
+      "opacity": 0,
+      "start": 0,
+      "end": 3,
+      "visible": true,
+      "triggerCurve": "sweep",
+      "name": "光带",
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 0,
+            "ease": "out"
+          },
+          {
+            "at": 0.145,
+            "value": 1
+          },
+          {
+            "at": 0.882,
+            "value": 1,
+            "ease": "in"
+          },
+          {
+            "at": 1,
+            "value": 0
+          }
+        ],
+        "params.color": [
+          {
+            "at": 0,
+            "value": "#7551fc"
+          },
+          {
+            "at": 0.5,
+            "value": "#5963ff"
+          },
+          {
+            "at": 1,
+            "value": "#7551fc"
+          }
+        ]
+      }
+    },
+    {
+      "uid": "prism",
+      "id": "ui.liquid-glass-card",
+      "version": "1.1.0",
+      "params": {
+        "text": "Prism",
+        "subtitle": "VIBEMOTION   /   02",
+        "font": "space",
+        "size": 98,
+        "color": "#c0cdff",
+        "accent": "#F6FBFF",
+        "width": 688,
+        "radius": 64,
+        "speed": 1,
+        "refract": 43,
+        "light": 87,
+        "dispersion": 44,
+        "frost": 17,
+        "tilt": 38,
+        "weight": 600,
+        "subtitleSize": 20,
+        "tracking": 3,
+        "height": 380,
+        "thickness": 35,
+        "film": 100,
+        "ripples": 100,
+        "lightAngle": -126,
+        "showMark": true
+      },
+      "seed": 27183,
+      "position": {
+        "x": 0,
+        "y": -4
+      },
+      "scale": 1,
+      "opacity": 0,
+      "start": 0,
+      "end": 3,
+      "visible": true,
+      "triggerCurve": "sweep",
+      "name": "棱镜",
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 0,
+            "ease": "out"
+          },
+          {
+            "at": 0.145,
+            "value": 1
+          },
+          {
+            "at": 0.882,
+            "value": 1,
+            "ease": "in"
+          },
+          {
+            "at": 1,
+            "value": 0
+          }
+        ],
+        "params.refract": [
+          {
+            "at": 0,
+            "value": 8,
+            "ease": "sine"
+          },
+          {
+            "at": 0.5,
+            "value": 106,
+            "ease": "sine"
+          },
+          {
+            "at": 1,
+            "value": 8
+          }
+        ],
+        "params.radius": [
+          {
+            "at": 0,
+            "value": 26,
+            "ease": "smooth"
+          },
+          {
+            "at": 0.54,
+            "value": 75,
+            "ease": "smooth"
+          },
+          {
+            "at": 1,
+            "value": 26
+          }
+        ]
+      }
+    },
+    {
+      "uid": "button",
+      "id": "ui.orbit-launch",
+      "version": "1.0.0",
+      "params": {
+        "size": 96,
+        "speed": 1,
+        "strength": 100,
+        "period1": 2400,
+        "period2": 3000,
+        "period3": 350,
+        "text": "Explore ↗",
+        "typeface": "space",
+        "font": 21,
+        "weight": 600,
+        "spacing": 0,
+        "ink": "#17142a",
+        "fill": "#b9ffa6",
+        "radius": 44
+      },
+      "seed": 1,
+      "position": {
+        "x": 0,
+        "y": 34
+      },
+      "scale": 1,
+      "opacity": 0,
+      "start": 0,
+      "end": 3,
+      "visible": true,
+      "triggerCurve": "sweep",
+      "name": "拾取按钮",
+      "motion": {
+        "trigger": "timeline"
+      },
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 0,
+            "ease": "out"
+          },
+          {
+            "at": 0.145,
+            "value": 1
+          },
+          {
+            "at": 0.882,
+            "value": 1,
+            "ease": "in"
+          },
+          {
+            "at": 1,
+            "value": 0
+          }
+        ],
+        "y": [
+          {
+            "at": 0,
+            "value": 38,
+            "ease": [
+              0.12,
+              0.55,
+              0.25,
+              1
+            ]
+          },
+          {
+            "at": 0.33,
+            "value": 34
+          },
+          {
+            "at": 0.78,
+            "value": 34,
+            "ease": "in"
+          },
+          {
+            "at": 1,
+            "value": 38
+          }
+        ]
+      }
+    }
+  ],
+  "backgroundMode": "color",
+  "backgroundColor": "#101221",
+  "assets": {}
+}

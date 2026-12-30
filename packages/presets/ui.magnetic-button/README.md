@@ -1,0 +1,34 @@
+# 磁吸按钮 · ui.magnetic-button@1.0.0
+
+随指针产生磁吸位移与形变，按下后弹性回位，支持触控和键盘。
+
+指针移入时按钮会被吸引。点击、触控、聚焦后使用空格或 Enter 都能触发。可在画布上监听 vibemotion:activate 事件，在宿主页面执行自己的业务逻辑。离线使用弹性点击曲线，在一轮的 43% 处达到最大按压。
+
+## 试用
+
+在工作台搜索「磁吸按钮」。使用命令行时从项目根目录执行以下命令，输出目录需要尚未存在。
+
+```powershell
+node packages/cli/index.mjs export ui.magnetic-button@1.0.0 --out local/exports/ui.magnetic-button-demo --params '{"text":"即刻探索","color":"#FFEEA0"}'
+```
+
+打开生成目录的 index.html 即可预览。按空格暂停或继续。导出包里的 README 介绍了网页嵌入方法。组件以 1280 × 720 为设计坐标，按画布等比缩放。
+
+## 参数
+
+| 字段 | 含义 | 默认值 | 范围或选项 |
+|---|---|---|---|
+| text | 按钮文字 | Explore | 最多 20 个字符 |
+| font | 字体 | space | space（Space Grotesk）、sans（系统黑体）、serif（经典衬线）、heavy（粗黑体）、mono（等宽字体） |
+| size | 字号 | 63px | 24 – 100，步长 1 |
+| color | 按钮底色 | #C2FF5B | #RRGGBB |
+| accent | 前景颜色 | #14210C | #RRGGBB |
+| width | 按钮宽度 | 554px | 280 – 880，步长 2 |
+| roundness | 圆角 | 100% | 0 – 100，步长 1 |
+| outline | 磁场轮廓 | true | true / false |
+| speed | 速度 | 1× | 0.25 – 3，步长 0.05 |
+| strength | 磁吸强度 | 75% | 0 – 140，步长 1 |
+| bounce | 回弹强度 | 62% | 0 – 120，步长 1 |
+
+触发方式为 time / hover / click，默认 3 秒，30 fps，随机种子 27183。示例配置见 example.json，离线定位用例见 test.json。
+

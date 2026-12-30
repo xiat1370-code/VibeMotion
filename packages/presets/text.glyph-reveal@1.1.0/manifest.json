@@ -1,0 +1,400 @@
+{
+  "protocol": 1,
+  "id": "text.glyph-reveal",
+  "version": "1.1.0",
+  "name": "逐字揭示",
+  "description": "完整字形依次进场，支持遮罩揭示、双色叠影、多行排版与独立进退场。",
+  "category": "text",
+  "tags": {
+    "usage": [
+      "标题",
+      "字幕",
+      "转场"
+    ],
+    "style": [
+      "简约",
+      "排版"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "字形",
+      "文字",
+      "遮罩",
+      "揭示",
+      "入场",
+      "开场",
+      "标题",
+      "title",
+      "reveal",
+      "kinetic",
+      "typography",
+      "glyph",
+      "mask",
+      "text",
+      "stagger"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "文字",
+      "default": "Reveal.",
+      "maxLength": 160,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": "",
+      "multiline": true
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ],
+      "group": "内容",
+      "unit": "",
+      "animatable": false
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 258,
+      "min": 48,
+      "max": 350,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "文字颜色",
+      "default": "#F8FAF7",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "字影颜色",
+      "default": "#ACF5C5",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 700,
+      "min": 300,
+      "max": 700,
+      "step": 50,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "tracking": {
+      "type": "number",
+      "label": "字间距",
+      "default": -6,
+      "min": -12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "easing": {
+      "type": "select",
+      "label": "缓动",
+      "default": "out",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "direction": {
+      "type": "select",
+      "label": "揭示方向",
+      "default": "up",
+      "options": [
+        {
+          "value": "up",
+          "label": "向上"
+        },
+        {
+          "value": "down",
+          "label": "向下"
+        },
+        {
+          "value": "left",
+          "label": "向左"
+        },
+        {
+          "value": "right",
+          "label": "向右"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "stagger": {
+      "type": "number",
+      "label": "字符间隔",
+      "default": 55,
+      "min": 0,
+      "max": 250,
+      "step": 5,
+      "unit": "ms",
+      "group": "运动",
+      "animatable": true
+    },
+    "echo": {
+      "type": "boolean",
+      "label": "双色叠影",
+      "default": true,
+      "group": "运动",
+      "animatable": false,
+      "unit": ""
+    },
+    "leading": {
+      "type": "number",
+      "label": "行距",
+      "default": 115,
+      "min": 85,
+      "max": 210,
+      "step": 1,
+      "group": "内容",
+      "unit": "%",
+      "animatable": true
+    },
+    "align": {
+      "type": "select",
+      "default": "center",
+      "options": [
+        {
+          "label": "左对齐",
+          "value": "left"
+        },
+        {
+          "label": "居中",
+          "value": "center"
+        },
+        {
+          "label": "右对齐",
+          "value": "right"
+        }
+      ],
+      "group": "内容",
+      "label": "对齐",
+      "unit": "",
+      "animatable": false
+    },
+    "gradient": {
+      "type": "boolean",
+      "label": "渐变填充",
+      "default": false,
+      "group": "文字效果",
+      "unit": "",
+      "animatable": false
+    },
+    "endColor": {
+      "type": "color",
+      "label": "渐变末色",
+      "default": "#9074ff",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "outline": {
+      "type": "number",
+      "label": "描边",
+      "default": 0,
+      "min": 0,
+      "max": 14,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "outlineColor": {
+      "type": "color",
+      "label": "描边颜色",
+      "default": "#7351cf",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "shadow": {
+      "type": "number",
+      "label": "阴影",
+      "default": 0,
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "shadowColor": {
+      "type": "color",
+      "label": "阴影颜色",
+      "default": "#311c65",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "glow": {
+      "type": "number",
+      "label": "发光",
+      "default": 0,
+      "min": 0,
+      "max": 36,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "glowColor": {
+      "type": "color",
+      "label": "发光颜色",
+      "default": "#a892ff",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "mask": {
+      "type": "boolean",
+      "label": "遮罩揭示",
+      "default": false,
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "travel": {
+      "type": "number",
+      "label": "位移幅度",
+      "default": 100,
+      "min": 0,
+      "max": 200,
+      "step": 1,
+      "group": "运动",
+      "unit": "%",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 3,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [],
+  "exampleParams": {
+    "text": "潮汐",
+    "direction": "left"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.56,
+    "background": "#09211E",
+    "zoom": 1.16
+  },
+  "inputs": []
+}

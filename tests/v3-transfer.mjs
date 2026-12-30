@@ -1,0 +1,76 @@
+import {testStudio} from './v2-browser.mjs'
+import {projectOf,keyOf} from '../packages/renderer/project.mjs'
+import {makeSource} from '../packages/exporter/source.mjs'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const svg='<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><style>@keyframes own {0%,100%{opacity:.1}50%{opacity:1}} circle{animation:own 2s infinite}</style><circle fill="#4aedd5" cx="12" cy="12" r="7"/></svg>'
+await testStudio('v3-transfer',async({page,button,field,click,fill,http,step,snap,wait,dialog})=>{
+  page.setDefaultTimeout(25000)
+  async function drop(file,text,type='application/octet-stream'){
+    await page.evaluate(({file,text,type})=>{
+      const d=new DataTransfer()
+      if(file)d.items.add(new File([text],file,{type}))
+      else d.setData('text/uri-list',text)
+      document.querySelector('.app').dispatchEvent(new DragEvent('drop',{dataTransfer:d,bubbles:true,cancelable:true}))
+    },{file,text,type})
+  }
+  await drop('','https://github.com/n3r4zzurr0/svg-spinners')
+  assert.equal(await field('GitHub 地址').inputValue(),'https://github.com/n3r4zzurr0/svg-spinners')
+  await click('关闭窗口')
+  await drop('自制.svg',svg,'image/svg+xml')
+  assert.match(await dialog.innerText(),/自制.svg/)
+  await click('关闭窗口')
+  step('拖入 GitHub 链接或 SVG 自动选择来源，确认前不发起请求')
+  await click('预览 液态玻璃');await fill('卡片标题','屏幕测试')
+  await click('我的项目');await click('分享项目包')
+  await snap('write')
+  const [dl]=await Promise.all([page.waitForEvent('download'),click('下载项目包')])
+  assert.match(dl.suggestedFilename(),/\.vibemotion$/)
+  const text=fs.readFileSync(await dl.path(),'utf8')
+  const raw=JSON.parse(text)
+  assert.equal(raw.format,'VibeMotion.Project')
+  assert.deepEqual(Object.keys(raw).sort(),['format','packages','project','schema','versions'])
+  assert.equal(raw.packages.length,0)
+  assert.deepEqual(Object.keys(raw.versions),[keyOf(raw.project.layers[0])])
+  await fill('卡片标题','接收方')
+  await drop('work.vibemotion',text);await click('另存并打开')
+  await button('保存项目').waitFor()
+  assert.equal(await field('卡片标题').inputValue(),'屏幕测试')
+  assert((await http('projects')).length===1)
+  assert((await http('workspace',{op:'drafts'})).length>=1)
+  step('已下载真实项目包，拖入后加载并另存。原有草稿保留，未携带个人库资料')
+  const send=async op=>http('import',{...op})
+  const {id,view}=await send({op:'open',source:'files',files:[{name:'pulse.svg',content:svg}]})
+  const label=view.list.find(t=>t.label.startsWith('svg'))
+  const result=await send({op:'view',id,action:{kind:'pick',id:label.id}})
+  const review=await send({op:'review',id,options:{category:'fx',name:'隔离收件测试'},selected:result.effects.map((_,i)=>i)})
+  await send({op:'close',id})
+  const {manifest,key,hash,files}=review
+  const data={format:raw.format,schema:1,project:projectOf(manifest),versions:{[key]:hash},packages:[{ref:key,hash,files}]}
+  const read=(data,approve)=>http('collection',{op:'openShare',data,approve})
+  const before=(await http('registry')).presets.length
+  const r=await read(data)
+  assert.deepEqual(r.install,[key])
+  await assert.rejects(read(data,'wrong'),/发生变化/)
+  const bad=structuredClone(data);bad.packages[0].files['README.md']+='bad'
+  await assert.rejects(read(bad),/指纹/)
+  await assert.rejects(read({...data,project:raw.project}),/未引用|版本/)
+  assert.equal((await http('registry')).presets.length,before)
+  await drop('with-preset.vibemotion',JSON.stringify(data))
+  await field('确认项目授权').waitFor();await snap('read')
+  assert.ok(await button('另存并打开').isDisabled())
+  await field('确认项目授权').check();await click('另存并打开')
+  await page.locator('dialog[open]').waitFor({state:'detached'})
+  await wait(450)
+  assert.equal((await http('registry')).presets.length,before+1)
+  await field('整体尺寸').waitFor()
+  assert.equal((await http('projects')).length,2)
+  const fresh=await http('collection',{op:'share',project:data.project})
+  assert.deepEqual(fresh.packages[0].files,files)
+  assert.deepEqual((await read(fresh)).install,[])
+  await assert.rejects(read(bad),/指纹/)
+  const altered=structuredClone(data);altered.packages[0].hash='0'.repeat(64)
+  await assert.rejects(read(altered),/内容不同/)
+  await makeSource(data.project)
+  step('含新组件的单项目包在空库预检、确认授权、安装、另存、继续调参及再次打包，篡改和额外依赖被拒绝')
+})

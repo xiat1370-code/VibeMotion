@@ -1,0 +1,238 @@
+{
+  "protocol": 1,
+  "id": "scene.scroll-reveal",
+  "version": "1.0.0",
+  "name": "滚动叙事",
+  "description": "滚动穿过三个程序化景观章节，远山、太阳、波纹和标题按景深错开。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "滚动",
+      "叙事",
+      "海报"
+    ],
+    "style": [
+      "插画",
+      "自然",
+      "电影"
+    ],
+    "trigger": [
+      "time",
+      "scroll"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "叙事",
+      "章节",
+      "滚动",
+      "卷动",
+      "风景",
+      "太阳",
+      "视差",
+      "首页",
+      "页面",
+      "scroll",
+      "narrative",
+      "landscape",
+      "reveal",
+      "story",
+      "parallax",
+      "chapters"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "章节标题",
+      "default": "Dawn|Tide|Dusk",
+      "maxLength": 80,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "serif",
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ],
+      "group": "内容",
+      "unit": "",
+      "animatable": false
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 126,
+      "min": 42,
+      "max": 175,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "日出",
+      "default": "#FF935E",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "海潮",
+      "default": "#50D4CC",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "evening": {
+      "type": "color",
+      "label": "暮色",
+      "default": "#A68DFA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "parallax": {
+      "type": "number",
+      "label": "视差",
+      "default": 70,
+      "min": 0,
+      "max": 150,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "easing": {
+      "type": "select",
+      "label": "缓动",
+      "default": "smooth",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "stars": {
+      "type": "boolean",
+      "label": "暮色星点",
+      "default": true,
+      "group": "外观",
+      "animatable": false,
+      "unit": ""
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "scroll"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 9710,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [],
+  "exampleParams": {
+    "text": "晨光|潮汐|暮色",
+    "parallax": 96
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.66,
+    "background": "#141314",
+    "zoom": 1.05
+  },
+  "inputs": []
+}

@@ -1,0 +1,59 @@
+name: VibeMotion macOS
+# Manual build only. No publish permission and no signing secrets.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15
+            arch: arm64
+          - os: macos-15-intel
+            arch: x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+          architecture: ${{ matrix.arch }}
+          package-manager-cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check processor and install locked dependencies
+        run: |
+          test "$(node -p process.arch)" = "${{ matrix.arch }}"
+          npm ci --include=dev --include=optional --ignore-scripts
+          node scripts/notices.mjs
+          npm test
+      - name: Prepare the local capture and encoding tools
+        run: |
+          npm run setup
+          npm run doctor
+      - name: Build, sign locally and start the app with a temporary profile
+        run: |
+          npm run release:mac -- --arch "${{ matrix.arch }}"
+          npm run qa:mac -- --arch "${{ matrix.arch }}"
+      - name: Verify read-only DMG, standalone code, CLI, MCP, picker, MOV, MP4 and PNG
+        run: npm run qa:mac -- --media --dmg release/*/*-macOS-${{ matrix.arch }}.dmg
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: VibeMotion-macOS-${{ matrix.arch }}
+          path: |
+            release/*/*-macOS-${{ matrix.arch }}.dmg
+            release/*/*-macOS-${{ matrix.arch }}.dmg.sha256
+            release/*/*-macOS-${{ matrix.arch }}.zip
+            release/*/*-macOS-${{ matrix.arch }}.zip.sha256
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

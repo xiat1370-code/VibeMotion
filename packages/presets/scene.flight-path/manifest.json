@@ -1,0 +1,285 @@
+{
+  "protocol": 1,
+  "id": "scene.flight-path",
+  "version": "1.0.0",
+  "name": "航线地图",
+  "description": "点阵陆地上方的飞机沿贝塞尔航线前进，已飞航程和虚线计划路径分色显示，起终点各有独立标注。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "旅行",
+      "叙事",
+      "数据"
+    ],
+    "style": [
+      "极简",
+      "信息图"
+    ],
+    "trigger": [
+      "time",
+      "scroll"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "旅行",
+      "飞机",
+      "航线",
+      "航班",
+      "路径",
+      "轨迹",
+      "导航",
+      "位置",
+      "map",
+      "flight",
+      "route",
+      "destination",
+      "travel",
+      "path"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "from": {
+      "type": "text",
+      "label": "出发地",
+      "default": "WEST",
+      "maxLength": 17,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "to": {
+      "type": "text",
+      "label": "目的地",
+      "default": "EAST",
+      "maxLength": 17,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 39,
+      "min": 26,
+      "max": 53,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "land": {
+      "type": "color",
+      "label": "陆地区域",
+      "default": "#5794BA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "route": {
+      "type": "color",
+      "label": "航线颜色",
+      "default": "#F9CD60",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "plane": {
+      "type": "color",
+      "label": "飞机颜色",
+      "default": "#F8FBFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "plate": {
+      "type": "color",
+      "label": "标注底色",
+      "default": "#132E43",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "step": {
+      "type": "number",
+      "label": "点阵间隔",
+      "default": 13,
+      "min": 10,
+      "max": 23,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "height": {
+      "type": "number",
+      "label": "弧线高度",
+      "default": 194,
+      "min": 52,
+      "max": 259,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "startX": {
+      "type": "number",
+      "label": "出发点 X",
+      "default": -312,
+      "min": -449,
+      "max": -100,
+      "step": 1,
+      "unit": "px",
+      "group": "布局",
+      "animatable": true
+    },
+    "startY": {
+      "type": "number",
+      "label": "出发点 Y",
+      "default": -30,
+      "min": -106,
+      "max": 115,
+      "step": 1,
+      "unit": "px",
+      "group": "布局",
+      "animatable": true
+    },
+    "endX": {
+      "type": "number",
+      "label": "终点 X",
+      "default": 348,
+      "min": 100,
+      "max": 449,
+      "step": 1,
+      "unit": "px",
+      "group": "布局",
+      "animatable": true
+    },
+    "endY": {
+      "type": "number",
+      "label": "终点 Y",
+      "default": 23,
+      "min": -106,
+      "max": 115,
+      "step": 1,
+      "unit": "px",
+      "group": "布局",
+      "animatable": true
+    },
+    "planeSize": {
+      "type": "number",
+      "label": "飞机尺寸",
+      "default": 88,
+      "min": 50,
+      "max": 150,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "反向航行",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "scroll"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "点阵大陆是虚构的示意图，名称与坐标分别编辑，不提供定位、航班查询或真实地理导航。"
+  ],
+  "exampleParams": {
+    "from": "出发地",
+    "to": "目的地",
+    "route": "#6DFFDC",
+    "startY": 54,
+    "endY": -60
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 3.39,
+    "background": "#091727",
+    "zoom": 1.06
+  },
+  "inputs": []
+}

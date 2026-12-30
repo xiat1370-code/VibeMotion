@@ -1,0 +1,17 @@
+VibeMotion @VERSION@  ·  macOS @ARCH@
+适用于 macOS 13 或更新系统，当前为本地预览版。
+
+1. 在苹果菜单的「关于本机」查看芯片。M 系列用 arm64，Intel 用 x64。
+2. 向提供者核对 ZIP 的 SHA-256。双击 ZIP 解压，保持文件在一起。不要再解开 payload.zip。
+3. 双击 Install.command。程序校验安装包、在本机签名并自检，通过后安装到个人主目录的「应用程序」内，首次自动打开。无需管理员权限、Homebrew 或开发环境。
+4. 可以先选「稍后再说」试用 42 个组件。网页拾取、导入验证和视频导出需额外工具。在「VibeMotion → 检查导入与导出工具」中选择下载缺失项，或使用已有 Chrome 和 FFmpeg。
+
+请保留 macOS 安全保护。此预览包未获 Apple Developer ID 签名和公证。仅在确认来源及校验值、且设备策略允许的情况下，如出现无法验证开发者的提示，可按 Apple 官方指引在「系统设置 → 隐私与安全性」单独批准该文件。如果提示恶意软件、包已损坏或校验失败，请停止安装，不要解除隔离。
+https://support.apple.com/zh-cn/102445
+
+新版本将备份同一位置的旧应用。换机请先退出并备份整个数据目录。
+应用  ~/Applications/VibeMotion.app
+作品  ~/Library/Application Support/VibeMotion/local
+在 Finder 按 Command + Shift + G 可直接前往以上路径。
+
+如果是从 GitHub 下载的源码，请看项目的 macos/README.md。源码 ZIP 和此安装包用途不同。

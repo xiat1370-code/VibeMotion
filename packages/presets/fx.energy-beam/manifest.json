@@ -1,0 +1,232 @@
+{
+  "protocol": 1,
+  "id": "fx.energy-beam",
+  "version": "1.0.0",
+  "name": "能量光束",
+  "description": "沿曲线推进的高亮脉冲，叠加纤细光丝、渐隐辉光与飞溅火花。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "光效",
+      "转场",
+      "点缀"
+    ],
+    "style": [
+      "霓虹",
+      "科技",
+      "粒子"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "能量线条",
+      "光线",
+      "扫光",
+      "霓虹",
+      "发光",
+      "laser",
+      "streak",
+      "light",
+      "energy",
+      "beam",
+      "rays",
+      "glow",
+      "flare"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "type": "color",
+      "label": "光束颜色",
+      "default": "#8864FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "核心颜色",
+      "default": "#E8F9FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "光束宽度",
+      "default": 5,
+      "min": 1,
+      "max": 24,
+      "step": 0.5,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "glow": {
+      "type": "number",
+      "label": "发光强度",
+      "default": 90,
+      "min": 0,
+      "max": 160,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "angle": {
+      "type": "number",
+      "label": "倾角",
+      "default": -12,
+      "min": -90,
+      "max": 90,
+      "step": 1,
+      "unit": "°",
+      "group": "外观",
+      "animatable": true
+    },
+    "strands": {
+      "type": "number",
+      "label": "光丝数量",
+      "default": 12,
+      "min": 1,
+      "max": 32,
+      "step": 1,
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "easing": {
+      "type": "select",
+      "label": "缓动",
+      "default": "smooth",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "pulse": {
+      "type": "number",
+      "label": "脉冲数",
+      "default": 2,
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "curve": {
+      "type": "number",
+      "label": "弯曲强度",
+      "default": 68,
+      "min": 0,
+      "max": 220,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "sparks": {
+      "type": "boolean",
+      "label": "飞溅火花",
+      "default": true,
+      "group": "运动",
+      "animatable": false,
+      "unit": ""
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 3,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "透明输出保留亮度和柔边。后期软件的滤色或相加混合会根据底图改变最终亮度。"
+  ],
+  "exampleParams": {
+    "color": "#0ACEEE",
+    "angle": 10
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.66,
+    "background": "#0C071C",
+    "zoom": 1
+  },
+  "inputs": []
+}

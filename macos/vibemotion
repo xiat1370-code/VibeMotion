@@ -1,0 +1,15 @@
+#!/bin/bash
+# The packaged desktop client carries its own Node runtime.
+set -euo pipefail
+cd -P "$(dirname "$0")/.."
+export VM_DATA_ROOT="$HOME/Library/Application Support/VibeMotion"
+export ELECTRON_RUN_AS_NODE=1
+unset NODE_OPTIONS NODE_PATH
+runtime="$PWD/../../MacOS/VibeMotion"
+entry=packages/cli/index.mjs
+case "${1:-}" in
+  mcp) entry=packages/mcp-server/index.mjs; shift ;;
+  doctor) entry=scripts/doctor.mjs; shift ;;
+  setup) entry=macos/tools.mjs; shift; set -- --install ;;
+esac
+exec "$runtime" "$PWD/$entry" "$@"

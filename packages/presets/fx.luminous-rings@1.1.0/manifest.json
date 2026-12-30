@@ -1,0 +1,278 @@
+{
+  "protocol": 1,
+  "id": "fx.luminous-rings",
+  "version": "1.1.0",
+  "name": "发光轨道",
+  "description": "倾斜轨道在空间中互相穿越，沿每条轨道移动的弧光牵引一串光点。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "光效",
+      "点缀",
+      "背景"
+    ],
+    "style": [
+      "科幻",
+      "霓虹",
+      "空间"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL"
+    ],
+    "keywords": [
+      "发光环",
+      "光圈",
+      "光环",
+      "环形",
+      "轨道",
+      "行星",
+      "圆圈",
+      "粒子",
+      "orbit",
+      "ring",
+      "neon",
+      "luminous",
+      "ellipse",
+      "orbital",
+      "shader",
+      "轨道间距",
+      "扇形展开",
+      "每轮旋转",
+      "反向旋转",
+      "光点尺寸"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "label": "近轨颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#FF7664",
+      "unit": "",
+      "animatable": true
+    },
+    "accent": {
+      "label": "远轨颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#FFAACE",
+      "unit": "",
+      "animatable": true
+    },
+    "count": {
+      "label": "轨道数量",
+      "group": "外观",
+      "type": "number",
+      "default": 6,
+      "unit": "",
+      "animatable": true,
+      "min": 1,
+      "max": 12,
+      "step": 1
+    },
+    "radius": {
+      "label": "半径",
+      "group": "外观",
+      "type": "number",
+      "default": 262,
+      "unit": "px",
+      "animatable": true,
+      "min": 90,
+      "max": 320,
+      "step": 1
+    },
+    "width": {
+      "label": "线宽",
+      "group": "外观",
+      "type": "number",
+      "default": 2.4,
+      "unit": "px",
+      "animatable": true,
+      "min": 0.5,
+      "max": 10,
+      "step": 0.1
+    },
+    "shape": {
+      "label": "轨道形状",
+      "group": "外观",
+      "type": "select",
+      "default": "ellipse",
+      "unit": "",
+      "animatable": false,
+      "options": [
+        {
+          "value": "ellipse",
+          "label": "椭圆"
+        },
+        {
+          "value": "round",
+          "label": "圆形"
+        },
+        {
+          "value": "wave",
+          "label": "波纹"
+        }
+      ]
+    },
+    "tilt": {
+      "label": "倾角",
+      "group": "运动",
+      "type": "number",
+      "default": -22,
+      "unit": "°",
+      "animatable": true,
+      "min": -90,
+      "max": 90,
+      "step": 1
+    },
+    "speed": {
+      "label": "速度",
+      "group": "运动",
+      "type": "number",
+      "default": 1,
+      "unit": "×",
+      "animatable": true,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05
+    },
+    "glow": {
+      "label": "发光强度",
+      "group": "运动",
+      "type": "number",
+      "default": 90,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 180,
+      "step": 1
+    },
+    "sweep": {
+      "label": "弧光长度",
+      "group": "运动",
+      "type": "number",
+      "default": 62,
+      "unit": "%",
+      "animatable": true,
+      "min": 6,
+      "max": 100,
+      "step": 1
+    },
+    "points": {
+      "label": "引导光点",
+      "group": "运动",
+      "type": "boolean",
+      "default": true,
+      "unit": "",
+      "animatable": false
+    },
+    "distance": {
+      "label": "轨道间距",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 165,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "fan": {
+      "label": "扇形展开",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 230,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "turns": {
+      "label": "每轮旋转",
+      "type": "number",
+      "default": 1,
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "unit": "圈",
+      "group": "运动",
+      "animatable": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "反向旋转",
+      "group": "外观",
+      "default": false,
+      "unit": "",
+      "animatable": false
+    },
+    "bead": {
+      "label": "光点尺寸",
+      "type": "number",
+      "default": 100,
+      "min": 12,
+      "max": 320,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 20991,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。亮部以 straight Alpha 保存，后期的滤色与相加结果取决于底层。"
+  ],
+  "exampleParams": {
+    "shape": "wave",
+    "color": "#EFA671"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.95,
+    "background": "#1D0913",
+    "zoom": 1.12
+  },
+  "inputs": []
+}

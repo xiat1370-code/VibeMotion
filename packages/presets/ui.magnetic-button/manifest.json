@@ -1,0 +1,226 @@
+{
+  "protocol": 1,
+  "id": "ui.magnetic-button",
+  "version": "1.0.0",
+  "name": "磁吸按钮",
+  "description": "随指针产生磁吸位移与形变，按下后弹性回位，支持触控和键盘。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "按钮",
+      "交互",
+      "引导"
+    ],
+    "style": [
+      "极简",
+      "弹性",
+      "现代"
+    ],
+    "trigger": [
+      "time",
+      "hover",
+      "click"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "磁力",
+      "交互",
+      "悬停",
+      "可点击",
+      "操作",
+      "按钮",
+      "CTA",
+      "magnetic",
+      "button",
+      "interaction",
+      "hover",
+      "focus",
+      "pointer",
+      "click",
+      "bounce"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "按钮文字",
+      "default": "Explore",
+      "maxLength": 20,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ],
+      "group": "内容",
+      "unit": "",
+      "animatable": false
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 63,
+      "min": 24,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "按钮底色",
+      "default": "#C2FF5B",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "前景颜色",
+      "default": "#14210C",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "按钮宽度",
+      "default": 554,
+      "min": 280,
+      "max": 880,
+      "step": 2,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "roundness": {
+      "type": "number",
+      "label": "圆角",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "outline": {
+      "type": "boolean",
+      "label": "磁场轮廓",
+      "default": true,
+      "group": "外观",
+      "animatable": false,
+      "unit": ""
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "strength": {
+      "type": "number",
+      "label": "磁吸强度",
+      "default": 75,
+      "min": 0,
+      "max": 140,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "bounce": {
+      "type": "number",
+      "label": "回弹强度",
+      "default": 62,
+      "min": 0,
+      "max": 120,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover",
+    "click"
+  ],
+  "defaultDuration": 3,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [],
+  "exampleParams": {
+    "text": "即刻探索",
+    "color": "#FFEEA0"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.66,
+    "background": "#111B0E",
+    "zoom": 1.48
+  },
+  "inputs": []
+}

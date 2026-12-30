@@ -1,0 +1,10 @@
+.live-control{position:relative}
+.live-control.on{background:var(--tint);color:var(--highlight)}
+.live-control>i{position:absolute;top:4px;right:3px;width:7px;height:7px;border-radius:50%;background:#84ebb6;box-shadow:0 0 0 2px var(--tint)}
+.live-panel h3,.live-command{display:flex;align-items:center;gap:10px}
+.live-panel small{color:var(--soft);line-height:1.65}
+.live-panel p{overflow-wrap:anywhere}
+.live-command{padding:10px 12px;background:var(--base);border-radius:8px;overflow-wrap:anywhere;flex-wrap:wrap}
+.live-command .copy-button{margin-left:auto}
+@media(max-width:960px){.topbar .live-control:not(.on){display:none}}
+@media(max-width:430px){.topbar:has(.live-control.on) .jobs-button{display:none}}

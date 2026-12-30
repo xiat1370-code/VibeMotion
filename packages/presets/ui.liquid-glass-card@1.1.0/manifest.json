@@ -1,0 +1,373 @@
+{
+  "protocol": 1,
+  "id": "ui.liquid-glass-card",
+  "version": "1.1.0",
+  "name": "液态玻璃",
+  "description": "实时采样下方已知图层，透过弧形边缘折射画面，指针驱动光泽与色散。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "卡片",
+      "交互",
+      "标题"
+    ],
+    "style": [
+      "玻璃",
+      "流体",
+      "极简"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "WebGL2",
+      "GLSL",
+      "Three.js",
+      "Canvas2D"
+    ],
+    "keywords": [
+      "液态玻璃",
+      "折射",
+      "透明",
+      "高光",
+      "背景依赖",
+      "卡片",
+      "liquid",
+      "glass",
+      "refraction",
+      "frost",
+      "caustics",
+      "shader",
+      "lens",
+      "card",
+      "字重",
+      "副标题字号",
+      "副标题字距",
+      "卡片高度",
+      "玻璃厚度",
+      "玻璃底色浓度",
+      "表面波动",
+      "光源方向",
+      "角落图标"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [
+    "可选的用户 PNG/JPG/WebP 背景"
+  ],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "卡片标题",
+      "group": "内容",
+      "type": "text",
+      "default": "Prism",
+      "unit": "",
+      "animatable": false,
+      "maxLength": 24
+    },
+    "subtitle": {
+      "label": "副标题",
+      "group": "内容",
+      "type": "text",
+      "default": "LIQUID EDITION",
+      "unit": "",
+      "animatable": false,
+      "maxLength": 32
+    },
+    "font": {
+      "label": "字体",
+      "group": "内容",
+      "type": "select",
+      "default": "space",
+      "unit": "",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "label": "字号",
+      "group": "内容",
+      "type": "number",
+      "default": 92,
+      "unit": "px",
+      "animatable": true,
+      "min": 44,
+      "max": 138,
+      "step": 1
+    },
+    "color": {
+      "label": "玻璃色调",
+      "group": "外观",
+      "type": "color",
+      "default": "#B8D4FF",
+      "unit": "",
+      "animatable": true
+    },
+    "accent": {
+      "label": "文字颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#F6FBFF",
+      "unit": "",
+      "animatable": true
+    },
+    "width": {
+      "label": "卡片宽度",
+      "group": "外观",
+      "type": "number",
+      "default": 690,
+      "unit": "px",
+      "animatable": true,
+      "min": 440,
+      "max": 890,
+      "step": 2
+    },
+    "radius": {
+      "label": "圆角",
+      "group": "外观",
+      "type": "number",
+      "default": 64,
+      "unit": "px",
+      "animatable": true,
+      "min": 18,
+      "max": 156,
+      "step": 1
+    },
+    "speed": {
+      "label": "速度",
+      "group": "运动",
+      "type": "number",
+      "default": 1,
+      "unit": "×",
+      "animatable": true,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05
+    },
+    "refract": {
+      "label": "折射位移",
+      "group": "运动",
+      "type": "number",
+      "default": 43,
+      "unit": "px",
+      "animatable": true,
+      "min": 0,
+      "max": 130,
+      "step": 1
+    },
+    "light": {
+      "label": "高光强度",
+      "group": "运动",
+      "type": "number",
+      "default": 94,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 160,
+      "step": 1
+    },
+    "dispersion": {
+      "label": "色散",
+      "group": "运动",
+      "type": "number",
+      "default": 44,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 120,
+      "step": 1
+    },
+    "frost": {
+      "label": "磨砂程度",
+      "group": "外观",
+      "type": "number",
+      "default": 22,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "tilt": {
+      "label": "跟随强度",
+      "group": "运动",
+      "type": "number",
+      "default": 62,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 110,
+      "step": 1
+    },
+    "weight": {
+      "label": "字重",
+      "type": "number",
+      "default": 600,
+      "min": 300,
+      "max": 700,
+      "step": 10,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "subtitleSize": {
+      "label": "副标题字号",
+      "type": "number",
+      "default": 20,
+      "min": 10,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "tracking": {
+      "label": "副标题字距",
+      "type": "number",
+      "default": 3,
+      "min": -1,
+      "max": 10,
+      "step": 0.5,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "height": {
+      "label": "卡片高度",
+      "type": "number",
+      "default": 396,
+      "min": 300,
+      "max": 522,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "thickness": {
+      "label": "玻璃厚度",
+      "type": "number",
+      "default": 24,
+      "min": 3,
+      "max": 92,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "film": {
+      "label": "玻璃底色浓度",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 190,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "ripples": {
+      "label": "表面波动",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 280,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "lightAngle": {
+      "label": "光源方向",
+      "type": "number",
+      "default": -126,
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "showMark": {
+      "type": "boolean",
+      "label": "角落图标",
+      "group": "外观",
+      "default": true,
+      "unit": "",
+      "animatable": false
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 4,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": true,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。独立透明素材只包含高光、边缘、文字和纹理，无法折射后期新加的视频。",
+    "要保留用户底图的真实折射，请选择带底图的 H.264 完整合成。透明输出可在合成内折射已有下层，忽略编辑用底图。"
+  ],
+  "exampleParams": {
+    "text": "流光",
+    "refract": 65
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.04,
+    "background": "#080D21",
+    "zoom": 1.32
+  },
+  "inputs": [
+    "backdrop"
+  ]
+}

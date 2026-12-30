@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.command text eol=lf
+macos/vibemotion text eol=lf
+packages/presets/** -text
+docs/third-party/** -text
+*.png binary
+*.icns binary
+*.ico binary
+*.zip binary
+*.woff2 binary

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src data:">
+<title>VibeMotion 桌面版 · 使用与内测</title>
+<style>
+:root{color-scheme:dark;--accent:#c6adff;--dim:#b9bac6;--line:#33343d;color:#f6f6f9;background:#141519;font:16px/1.84 "Segoe UI","Microsoft YaHei UI",sans-serif}
+*{box-sizing:border-box}body{max-width:1110px;margin:auto;padding:26px 42px}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:0 0 22px}
+header span{margin-left:auto;color:var(--dim);font-size:14px}header b{font-size:20px;letter-spacing:-.6px}main{display:grid;grid-template-columns:216px minmax(0,1fr);gap:48px}
+nav{display:flex;flex-direction:column;position:sticky;top:24px;align-self:start;padding-top:31px;gap:6px;font-size:15px}
+a{color:var(--accent);text-underline-offset:5px}nav a{color:var(--dim);text-decoration:none;padding:5px 0}nav a span{display:inline-block;width:2.6em;color:var(--accent);font:13px/1.7 Consolas,monospace}
+a:focus-visible{outline:2px solid var(--accent)}a:hover{color:white;text-decoration:underline}h1,h2,h3{line-height:1.44}h1{font-size:clamp(28px,3.2vw,40px);margin:6px 0 17px;letter-spacing:-.8px}h2{font-size:25px;margin:0 0 20px}h3{font-size:18px;margin:24px 0 4px}
+section{padding:38px 0;border-bottom:1px solid var(--line)}p,li,dd{color:var(--dim);margin:10px 0}ol,ul{padding-left:23px}li{padding-left:4px}li::marker,em{color:var(--accent);font-style:normal}b,strong{font-weight:630;color:#fafaff}
+code,kbd{font: .93em/1.7 Consolas,"Microsoft YaHei UI",monospace;overflow-wrap:anywhere;background:#272830;color:#eee9fc;border-radius:5px;padding:2px 6px}
+aside{padding:10px 18px;background:#211e2c;border-left:3px solid var(--accent);margin-top:20px;font-size:15px}
+dl{display:grid;grid-template-columns:136px minmax(0,1fr)}dt,dd{margin:0;padding:12px 0;border-top:1px solid var(--line)}
+label{display:flex;align-items:flex-start;gap:11px;cursor:pointer;color:var(--dim);padding:9px 0}label:has(input:checked){color:#abebcc}input{width:18px;height:18px;flex:none;margin-top:5px;accent-color:var(--accent)}textarea{display:block;width:100%;resize:vertical;background:#202126;border:1px solid #51515e;border-radius:8px;color:#eee;padding:14px;font-family:inherit;font-size:15px;line-height:1.7}footer{color:var(--dim);font-size:14px;padding:24px 0}
+@media(max-width:790px){body{padding:18px 20px}main{display:block}nav{position:static;display:grid;grid-template-columns:1fr 1fr;font-size:14px;gap:2px}header span{font-size:11px}header{gap:7px}dl{grid-template-columns:1fr}dd{border:0;padding-top:0}section{padding:24px 0}}
+@media print{nav{display:none}main{display:block}:root{font-size:12pt;color:black;background:white}*{color:black!important;background:white!important}h2{break-after:avoid}}
+</style></head><body>
+<header><svg width="36" height="32" viewBox="0 0 37 32" aria-hidden="true"><path fill="#d2c1ff" d="M1 6Q0 3 4 3h5q2 0 3 3l6 14-7 8Z"/><path fill="#ae8bff" d="M11 25 21 4h8L18 27q-3 5-7-2M22 23 31 3h6L26 23Z"/></svg><b>VibeMotion</b><span data-mac="VibeMotion 3.0　/　macOS">3.0 预览版 2　/　Windows x64</span></header>
+<main><nav aria-label="使用说明">
+<a href="#start"><span>01</span>打开工作台</a><a href="#glass"><span>02</span>做一张液态玻璃卡</a><a href="#timeline"><span>03</span>时间与图层</a><a href="#import"><span>04</span>添加喜欢的动效</a><a href="#share"><span>05</span>保存与分享</a><a href="#export"><span>06</span>导出与透明度</a><a href="#agent"><span>07</span>本地 Agent</a><a href="#issues"><span>08</span>问题排查</a><a href="#test"><span>09</span>内测清单</a>
+</nav><article>
+<section id="start"><em>初次使用</em><h1>从一张会动的卡片开始</h1>
+<p>本版有 <b>42 个内置组件</b>，包括 12 个文字、10 个交互、11 个光效和 9 个场景。点「上新」单独看新增的 30 个，试试搜索「手绘划重点」改成你的文案，或在「浮动图标栏」上滑动鼠标。想试立体效果，搜「镜面扭结」。点「全部组件」回到完整列表。</p>
+<p data-mac="Mac 安装包按芯片区分。M 系列选择 Apple 芯片（arm64），Intel 选择 x64。解压后运行 Install.command。DMG 版请将 VibeMotion 拖入应用程序后再打开。">安装版双击安装程序，为当前用户选择一个新目录。免安装版先<b>完整解压 ZIP</b>，再双击 <code>VibeMotion.exe</code>。不要在压缩包中运行，也不要只复制单独的 EXE。</p>
+<p data-mac="Mac 客户端自带工作台和 Node。点左上方 VibeMotion → 检查导入与导出工具，可按需安装缺失的渲染浏览器、FFmpeg 和 ffprobe。源码版运行 npm run setup。">工作台在独立窗口中运行。使用 Windows 10 或 11 x64、.NET Framework 4.8 和 Microsoft Edge WebView2。导入、离线渲染和组件验证还需要本机的 Edge 或 Chrome。已内置 Node、FFmpeg 和 ffprobe，无需开发环境。</p>
+<aside>这是未签名的内测版。先向提供方核对文件来源和 SHA-256。请遵守设备管理策略，遇到拦截时不要关闭安全防护。正常编辑和导出不用登录，访问外部网页或仓库才需要相应网络。</aside></section>
+<section id="glass"><h2>用两分钟做一张液态玻璃卡</h2><ol>
+<li>左上方搜索 <b>液态玻璃</b>，点击卡片。按 <kbd>空格</kbd> 播放或暂停。输入文字时空格只会输入空白。</li>
+<li>在右边点击 <b>加载折射试片</b>。把卡片标题换成自己的文字，再把<b>折射位移</b>从 43 改到 95，观察卡片边缘和底图。</li>
+<li>按住 <b>按住对比</b> 看同一帧的初始参数，松开返回。点击「已改」只看改过的参数。「快照」可保存参数、文字、种子和参数关键帧。</li>
+<li>想换一种配色可点「灵感」。旁边的设置可以排除某些参数。<kbd>Ctrl Z</kbd> 撤销，<kbd>Ctrl Shift Z</kbd> 重做。</li>
+<li>点「保存变体」起一个名字。勾选同步到个人库，之后便能直接复用。</li>
+</ol></section>
+<section id="timeline"><h2>让 4 秒动作铺满 12 秒</h2>
+<p>把鼠标放在画布和播放栏之间的横线上，上下拖动调节时间线高度。两侧分界线也能拖动。双击分界线恢复默认，布局菜单可收起侧栏。</p>
+<p>点击时间线右上角的「分辨率 · 帧率 · 秒数」，把方案改成 12 秒。想保持原速，选原速循环。4 秒的动作会播放 3 遍。只有选择「等比变速」时才会把一遍动作放慢到 12 秒。</p>
+<dl><dt>时间线片段</dt><dd>拖片段移动起点。拖边缘调整可见长度，Alt 拖边缘裁剪，Shift 拖边缘变速。早于结尾结束的图层可单独调整结束时间。</dd>
+<dt>关键帧</dt><dd>先定位，再点击参数左边的菱形。移动播放头后改变参数会添加下一个关键帧。当前循环共用同一组参数关键帧。</dd>
+<dt>图层</dt><dd>点卡片旁的加号叠加到眼前的画布。图层栏可调上下顺序、起止、位置、大小和透明度。试用另一张卡片时，用顶部提示条返回原项目或明确叠加到原项目。</dd>
+<dt>微调位置</dt><dd>点击画布上方移动图标，拖动或按方向键移动 1 像素，Shift 加方向键移动 10 像素。按住 Alt 临时关闭中心吸附。</dd>
+<dt>辅助线</dt><dd>画布比例菜单里有三分线、安全区和标尺。按 G 开关三分线和中心线。辅助线只用于编辑。</dd></dl></section>
+<section id="import"><h2>把喜欢的动效加进来</h2>
+<p>点击组件库的 <b>导入</b>，或把文件和链接拖到工作台。第一次建议在网页链接下打开内置练习页。</p>
+<h3>网页上只要某个动效</h3>
+<p>输入公开网页地址，打开后切换到拾取。可以点选画面，也可以从候选列表选择。先试整个组合，再按需要选择子元素。调整参数后检查入库内容，核对授权再保存。</p>
+<h3>GitHub 仓库或 ZIP 里有很多文件</h3>
+<p>粘贴公开仓库链接，例如 <code>https://github.com/n3r4zzurr0/svg-spinners</code>。动效预览会合并部分重复实现，点画面播放，点编辑调整参数。可勾选最多 12 项一起预检。源码文件模式可以手选 HTML、CSS、SVG 或协议包。</p>
+<p data-mac="先在「网页链接」中打开练习页，或在「本地文件」选择 SVG 和许可。选择完整 SVG 可以一起保留所有子元素。">离线练习可选「本地文件」中的文件夹上传，选中「练习素材 / 三点弹跳」这个文件夹即可。Windows 选文件夹窗口只列子目录，看不到里面的文件是正常的。在拾取列表选择完整 SVG 可以一起保留三个点。</p>
+<aside>仅在得到授权时使用和分享。默认不执行远端网页脚本。复杂 WebGL、视频、Canvas、依赖登录或完整框架工程可能只能作参考。预检检查运动可见性、调参、透明像素和重复取帧，不能保证与原网站逐像素一致。请先预览实际效果。</aside></section>
+<section id="share"><h2>下次继续编辑，或交给朋友</h2>
+<dl><dt>保存</dt><dd><kbd>Ctrl S</kbd> 保存。第一次保存需要取名。已保存项目可以继续更新，在「我的项目」查看历史。<kbd>Ctrl Shift S</kbd> 另存一份。</dd>
+<dt>草稿</dt><dd>编辑后稍候，顶部会显示草稿状态。重新打开可以恢复。草稿在本机，重要修改请主动保存。</dd>
+<dt>分享一个项目</dt><dd>在「我的项目」点击「分享项目包」。文件扩展名为 .vibemotion。分享前检查标题、隐藏层、素材和许可。对方可以拖入应用，核对清单后另存打开。</dd>
+<dt>搬迁个人库</dt><dd>组件库右上方点文件夹图标，选择备份。在新工作台的个人库恢复此备份。单独保存的项目、草稿、参数快照不在个人库备份里。</dd>
+<dt>素材</dt><dd>可以拖入 PNG、JPG、WebP 或 GLB。打开「我的项目 / 项目素材」更换、移除或清理未使用的文件。不会删除原始文件。系统字体由目标电脑提供。</dd></dl>
+<p>内测时把原始安装包或免安装 ZIP 发给朋友。请不要把已经使用过的应用文件夹整份发出，里面可能有个人项目、浏览器缓存和导出文件。</p></section>
+<section id="export"><h2>导给网页还是剪辑软件</h2>
+<dl><dt>网页</dt><dd>右侧「源码」选择范围，导出独立源码。打开生成目录的 index.html，检查文字、颜色和动作。请保留随附的授权文件。</dd>
+<dt>透明素材</dt><dd>点击右上角导出，选择 ProRes 4444 MOV 或 RGBA PNG 序列。想仅导出一个图层可以选择该层，或按工作区输出。先用小尺寸短片确认，再输出正式分辨率。</dd>
+<dt>带背景视频</dt><dd>MP4 不带 Alpha。选好背景和循环次数，检查总帧数。队列支持取消和重试。高分辨率或复杂折射可能需要更长时间。</dd></dl>
+<aside><b>如何判断透明导出正确</b><br>把素材放在两种颜色的底图上，检查未覆盖处、半透明边缘和高光。普通播放器显示黑底不代表缺少 Alpha。棋盘格不会写入导出。液态玻璃只能折射渲染时已存在的内容。后期再加的视频无法自动产生新的折射，要烘焙折射请先放入真实底图并导出带背景成片。</aside></section>
+<section id="agent"><h2>可选的本地 Agent 控制</h2>
+<p>让你已有的 Agent 检索组件、导出源码或排队渲染，可使用 CLI 或 MCP。点击顶部插头图标，选择「开启本次会话」，还可允许读取当前画布和选中层参数、修改参数、叠加、定位、播放和撤销。关闭窗口后授权失效。</p>
+<p data-mac="只对信任的本机 Agent 开启。客户端点 VibeMotion → 复制 MCP 配置，再自行合并到客户端设置。移动应用后请重新复制。源码版见 docs/AGENT.md。">仅在信任本机调用方时开启。实时控制会提供画布名称和选中层文字。配置步骤在 <b>工具 / Agent 使用说明.md</b>。生成配置后需要自己合并进客户端，不会自动修改任何 Agent 设置。</p></section>
+<section id="issues"><h2>遇到问题先看这里</h2><ul>
+<li data-mac="启动失败　确认系统为 macOS 13 或更新版本，安装包与芯片匹配。请核对来源和 SHA-256。若设备策略阻止打开，请联系管理员或从源码构建。"><b>启动失败</b>　确认完整解压到本机可写目录。运行「工具 / 内测自检.cmd」，根据报告检查缺失的文件或运行环境。不要把程序放在只读目录。</li>
+<li><b>预览卡顿</b>　把播放栏右侧的预览画质调低到 360p。暂停不需要的播放，预览画质不限制最后导出的分辨率。最小化可使预览休眠。</li>
+<li><b>空格输入了空白</b>　先点画布，把光标移出输入框。暂停时可用左右方向键逐帧检查。变换模式下先退出变换。</li>
+<li><b>网页超时、缺样式</b>　检查站点能否公开访问。可改为导入本地 HTML 和样式文件、SVG 或 ZIP，不要提交登录令牌和私密地址。</li>
+<li data-mac="找回数据　客户端点 VibeMotion → 打开数据目录。默认在 ~/Library/Application Support/VibeMotion/local，导出位于 exports。源码版用项目里的 local。退出后完整备份 local。"><b>找回数据</b>　安装目录下 <code>app/local</code> 存放项目、个人库和导出，<code>app/local/exports</code> 是默认导出目录。完整迁移前先退出并等导出结束，备份整个 local 文件夹。</li>
+<li data-mac="卸载　先退出并等待导出完成，将 VibeMotion.app 移至废纸篓。作品和工具留在用户资料库，删除前请先备份。"><b>卸载</b>　先关工作台、Agent 及导出任务。安装版运行安装目录里的「卸载 VibeMotion.exe」。会保留用户文件、缓存和卸载工具。免安装版没有系统安装记录。移除剩余目录前请确认已备份。</li></ul></section>
+<section id="test"><h2>内测清单</h2><p>检查后勾选。这页不会上传数据。关闭或刷新页面前，请先把反馈文字复制下来，再单独发给邀请你测试的人。</p>
+<label><input type="checkbox">双击程序能看到独立窗口。重复启动会回到已打开的窗口。</label>
+<label><input type="checkbox">第一次按空格可以播放或暂停，输入标题时能正常打空格。</label>
+<label><input type="checkbox">调整时间线高度，改成 12 秒，原速播放 3 遍的节奏正确。</label>
+<label><input type="checkbox">能看到液态玻璃参数变化。按住对比、撤销、保存快照都有效。</label>
+<label><input type="checkbox">能从练习文件或仓库选一个效果，检查预览、参数和许可。</label>
+<label><input type="checkbox">另外加一层，保存后重开，时间、图层和文字保留。</label>
+<label><input type="checkbox">能导出小段透明素材，并在剪辑软件里叠到不同底色检查。</label>
+<label><input type="checkbox">能分享当前项目，重新拖进去，另存后继续编辑。</label>
+<label for="feedback"><b>反馈记录</b></label>
+<textarea id="feedback" rows="8" spellcheck="false">VibeMotion 3.0 预览版 2
+系统版本与显卡　
+屏幕分辨率与缩放　
+操作步骤　
+预期结果　
+实际结果与报错　
+是否每次出现　
+截图或录屏（请遮住私人信息）　</textarea>
+</section>
+<footer data-mac="VibeMotion　·　macOS 预览　·　离线使用说明">VibeMotion　·　Windows x64 内测　·　离线使用说明</footer>
+</article></main></body></html>

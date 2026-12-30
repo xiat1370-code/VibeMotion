@@ -1,0 +1,366 @@
+{
+  "format": "VibeMotion.Collection",
+  "schema": 1,
+  "created": "2026-12-28T05:49:09.083Z",
+  "records": [
+    {
+      "head": {
+        "name": "Prism · 流光",
+        "folder": "练习页",
+        "tags": [
+          "液态玻璃",
+          "多层",
+          "关键帧"
+        ],
+        "notes": "",
+        "category": "ui",
+        "star": false,
+        "archived": false,
+        "id": "bb9a54b4-c6ff-4d65-ac9a-10665e334003",
+        "kind": "project",
+        "created": "2026-12-28T05:49:09.048Z",
+        "modified": "2026-12-28T05:49:09.048Z",
+        "rev": 1
+      },
+      "revisions": [
+        {
+          "rev": 1,
+          "created": "2026-12-28T05:49:09.048Z",
+          "source": {
+            "kind": "工作台",
+            "label": "自定义预设",
+            "license": "未知",
+            "signature": "",
+            "warnings": []
+          },
+          "project": {
+            "schemaVersion": 1,
+            "name": "Prism · 流光",
+            "canvasSize": {
+              "width": 1920,
+              "height": 1080
+            },
+            "timeline": {
+              "fps": 30,
+              "duration": 3,
+              "workArea": [
+                0.25,
+                2.5
+              ]
+            },
+            "layers": [
+              {
+                "uid": "light",
+                "id": "fx.energy-beam",
+                "version": "1.1.0",
+                "params": {
+                  "color": "#714DF9",
+                  "accent": "#e2fbff",
+                  "width": 6,
+                  "glow": 115,
+                  "angle": -14,
+                  "strands": 12,
+                  "speed": 1,
+                  "easing": "smooth",
+                  "pulse": 2,
+                  "curve": 80,
+                  "sparks": true,
+                  "halo": 100,
+                  "sparkCount": 260,
+                  "scatter": 100,
+                  "pulseSize": 100,
+                  "reverse": false,
+                  "twist": 100
+                },
+                "seed": 27183,
+                "position": {
+                  "x": 0,
+                  "y": 0
+                },
+                "scale": 1,
+                "opacity": 0,
+                "start": 0,
+                "end": 3,
+                "visible": true,
+                "triggerCurve": "sweep",
+                "name": "光带",
+                "tracks": {
+                  "opacity": [
+                    {
+                      "at": 0,
+                      "value": 0,
+                      "ease": "out"
+                    },
+                    {
+                      "at": 0.145,
+                      "value": 1
+                    },
+                    {
+                      "at": 0.882,
+                      "value": 1,
+                      "ease": "in"
+                    },
+                    {
+                      "at": 1,
+                      "value": 0
+                    }
+                  ],
+                  "params.color": [
+                    {
+                      "at": 0,
+                      "value": "#7551fc"
+                    },
+                    {
+                      "at": 0.5,
+                      "value": "#5963ff"
+                    },
+                    {
+                      "at": 1,
+                      "value": "#7551fc"
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "prism",
+                "id": "ui.liquid-glass-card",
+                "version": "1.1.0",
+                "params": {
+                  "text": "Prism",
+                  "subtitle": "VIBEMOTION   /   02",
+                  "font": "space",
+                  "size": 98,
+                  "color": "#c0cdff",
+                  "accent": "#F6FBFF",
+                  "width": 688,
+                  "radius": 64,
+                  "speed": 1,
+                  "refract": 43,
+                  "light": 87,
+                  "dispersion": 44,
+                  "frost": 17,
+                  "tilt": 38,
+                  "weight": 600,
+                  "subtitleSize": 20,
+                  "tracking": 3,
+                  "height": 380,
+                  "thickness": 35,
+                  "film": 100,
+                  "ripples": 100,
+                  "lightAngle": -126,
+                  "showMark": true
+                },
+                "seed": 27183,
+                "position": {
+                  "x": 0,
+                  "y": -4
+                },
+                "scale": 1,
+                "opacity": 0,
+                "start": 0,
+                "end": 3,
+                "visible": true,
+                "triggerCurve": "sweep",
+                "name": "棱镜",
+                "tracks": {
+                  "opacity": [
+                    {
+                      "at": 0,
+                      "value": 0,
+                      "ease": "out"
+                    },
+                    {
+                      "at": 0.145,
+                      "value": 1
+                    },
+                    {
+                      "at": 0.882,
+                      "value": 1,
+                      "ease": "in"
+                    },
+                    {
+                      "at": 1,
+                      "value": 0
+                    }
+                  ],
+                  "params.refract": [
+                    {
+                      "at": 0,
+                      "value": 8,
+                      "ease": "sine"
+                    },
+                    {
+                      "at": 0.5,
+                      "value": 106,
+                      "ease": "sine"
+                    },
+                    {
+                      "at": 1,
+                      "value": 8
+                    }
+                  ],
+                  "params.radius": [
+                    {
+                      "at": 0,
+                      "value": 26,
+                      "ease": "smooth"
+                    },
+                    {
+                      "at": 0.54,
+                      "value": 75,
+                      "ease": "smooth"
+                    },
+                    {
+                      "at": 1,
+                      "value": 26
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "button",
+                "id": "ui.orbit-launch",
+                "version": "1.0.0",
+                "params": {
+                  "size": 96,
+                  "speed": 1,
+                  "strength": 100,
+                  "period1": 2400,
+                  "period2": 3000,
+                  "period3": 350,
+                  "text": "Explore ↗",
+                  "typeface": "space",
+                  "font": 21,
+                  "weight": 600,
+                  "spacing": 0,
+                  "ink": "#17142a",
+                  "fill": "#b9ffa6",
+                  "radius": 44
+                },
+                "seed": 1,
+                "position": {
+                  "x": 0,
+                  "y": 34
+                },
+                "scale": 1,
+                "opacity": 0,
+                "start": 0,
+                "end": 3,
+                "visible": true,
+                "triggerCurve": "sweep",
+                "name": "拾取按钮",
+                "motion": {
+                  "trigger": "timeline"
+                },
+                "tracks": {
+                  "opacity": [
+                    {
+                      "at": 0,
+                      "value": 0,
+                      "ease": "out"
+                    },
+                    {
+                      "at": 0.145,
+                      "value": 1
+                    },
+                    {
+                      "at": 0.882,
+                      "value": 1,
+                      "ease": "in"
+                    },
+                    {
+                      "at": 1,
+                      "value": 0
+                    }
+                  ],
+                  "y": [
+                    {
+                      "at": 0,
+                      "value": 38,
+                      "ease": [
+                        0.12,
+                        0.55,
+                        0.25,
+                        1
+                      ]
+                    },
+                    {
+                      "at": 0.33,
+                      "value": 34
+                    },
+                    {
+                      "at": 0.78,
+                      "value": 34,
+                      "ease": "in"
+                    },
+                    {
+                      "at": 1,
+                      "value": 38
+                    }
+                  ]
+                }
+              }
+            ],
+            "backgroundMode": "color",
+            "backgroundColor": "#101221",
+            "assets": {}
+          },
+          "note": "",
+          "thumb": "data:image/webp;base64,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"
+        }
+      ]
+    },
+    {
+      "head": {
+        "name": "星轨浮标",
+        "folder": "练习页",
+        "tags": [
+          "星轨",
+          "演示"
+        ],
+        "notes": "",
+        "category": "ui",
+        "star": false,
+        "archived": false,
+        "id": "ea619d0a-2c1c-4942-a1b3-bb4cf8c3d114",
+        "kind": "component",
+        "created": "2026-12-28T05:48:57.796Z",
+        "modified": "2026-12-28T05:48:57.796Z",
+        "rev": 1
+      },
+      "revisions": [
+        {
+          "rev": 1,
+          "created": "2026-12-28T05:48:57.796Z",
+          "source": {
+            "kind": "练习页",
+            "label": "VibeMotion · Orbit 本地练习场 · button#launch",
+            "license": "LicenseRef-Project",
+            "signature": "9f8432b80187650373fc79ac23e17074e0447a06b08ce825c33c902356850a5a",
+            "warnings": []
+          },
+          "ref": "ui.orbit-launch@1.0.0",
+          "note": "v1.0.0"
+        }
+      ]
+    }
+  ],
+  "folders": [
+    "练习页"
+  ],
+  "favorites": [],
+  "packages": [
+    {
+      "ref": "ui.orbit-launch@1.0.0",
+      "hash": "ad242227e266c4db67381238a405a6dd0624f110cbbda72d148ba1a5c152917f",
+      "files": {
+        "LICENSE.txt": "VibeMotion 自带原创示例，可以在此工作台中练习、导入和改编。\n\n来源：VibeMotion · Orbit 本地练习场 · button#launch\n许可标记：LicenseRef-Project\n保留原始许可及署名。工作台不代表来源方授予额外许可，使用、分发前请确认您已取得相应授权。\n",
+        "README.md": "# 星轨浮标\n\n来自练习页的可编辑动效，包含 float、tint、悬停反馈。\n\n来源 VibeMotion · Orbit 本地练习场 · button#launch\n\n使用 example.json 的参数和 index.mjs 的绘制工厂。完整示例可在工作台源码页导出，或运行 `vibemotion export ui.orbit-launch@1.0.0`。\n\n- 整体尺寸　438%\n- 播放速度　1×\n- 动效强度　100%\n- 1 · float 周期　2400ms\n- 2 · tint 周期　3000ms\n- 3 · 悬停反馈 周期　350ms\n- 文字　VibeMotion ↗\n- 字体　space\n- 字号　21px\n- 字重　600\n- 字距　0px\n- 文字颜色　#17142a\n- 背景颜色　#c2ff8e\n- 圆角　44px\n\n通过浏览器取样并按矢量和文字重绘，使用本机可用字体。复杂布局、滤镜、交互和外部资源可能存在差异。\n",
+        "example.json": "{\n  \"size\": 438\n}\n",
+        "index.mjs": "const model={\"nodes\":[{\"kind\":\"text\",\"parent\":-1,\"label\":\"button#launch\",\"text\":\"Explore ↗\",\"x\":0,\"y\":0,\"w\":194,\"h\":62,\"svg\":false,\"factor\":1,\"align\":\"center\",\"clip\":false,\"base\":{\"tx\":0,\"ty\":0,\"sx\":1,\"sy\":1,\"angle\":0,\"skew\":0,\"ox\":0,\"oy\":0,\"alpha\":1,\"radius\":44,\"fillA\":1,\"inkA\":1,\"strokeA\":1,\"line\":0,\"dash\":0,\"spacing\":0,\"font\":21,\"weight\":600,\"blur\":0,\"shadeA\":0,\"shadowX\":0,\"shadowY\":0,\"glow\":0,\"width\":194,\"height\":62,\"cx\":0,\"cy\":0,\"r\":0,\"rx\":0,\"x\":0,\"y\":0,\"left\":0,\"top\":0,\"fill\":\"#c2ff8e\",\"ink\":\"#17142a\",\"stroke\":\"#17142a\",\"shade\":\"#000000\"},\"dash\":[]}],\"effects\":[{\"node\":0,\"name\":\"float\",\"origin\":\"CSS\",\"trigger\":\"time\",\"ms\":2400,\"delay\":0,\"direction\":\"normal\",\"repeats\":0,\"keys\":[\"transform\"],\"values\":{\"ty\":[9,8.9595,8.8357,8.6253,8.3253,7.9335,7.4485,6.8699,6.1992,5.4395,4.5963,3.6776,2.6942,1.6594,0.5889,-0.5,-1.5889,-2.6594,-3.6942,-4.6776,-5.5963,-6.4395,-7.1992,-7.8699,-8.4485,-8.9335,-9.3253,-9.6253,-9.8357,-9.9595,-10,-9.9595,-9.8357,-9.6253,-9.3253,-8.9335,-8.4485,-7.8699,-7.1992,-6.4395,-5.5963,-4.6776,-3.6942,-2.6594,-1.5889,-0.5,0.5889,1.6594,2.6942,3.6776,4.5963,5.4395,6.1992,6.8699,7.4485,7.9335,8.3253,8.6253,8.8357,8.9595,9]}},{\"node\":0,\"name\":\"tint\",\"origin\":\"CSS\",\"trigger\":\"time\",\"ms\":3000,\"delay\":0,\"direction\":\"normal\",\"repeats\":0,\"keys\":[\"backgroundColor\"],\"values\":{\"fill\":[\"#c2ff8e\",\"#c2ff8e\",\"#c1ff8f\",\"#c0ff90\",\"#bffe92\",\"#bdfe94\",\"#bbfd96\",\"#b8fd99\",\"#b5fc9d\",\"#b1fba1\",\"#adfba5\",\"#a9faaa\",\"#a4f9af\",\"#9ff8b4\",\"#9af7ba\",\"#95f6c0\",\"#90f4c5\",\"#8bf3cb\",\"#86f2d0\",\"#81f1d5\",\"#7df0da\",\"#79f0de\",\"#75efe2\",\"#72eee6\",\"#6feee9\",\"#6dedeb\",\"#6beded\",\"#6aecef\",\"#69ecf0\",\"#68ecf1\",\"#68ecf1\",\"#68ecf1\",\"#69ecf0\",\"#6aecef\",\"#6beded\",\"#6dedeb\",\"#6feee9\",\"#72eee6\",\"#75efe2\",\"#79f0de\",\"#7df0da\",\"#81f1d5\",\"#86f2d0\",\"#8bf3cb\",\"#90f4c5\",\"#95f6c0\",\"#9af7ba\",\"#9ff8b4\",\"#a4f9af\",\"#a9faaa\",\"#adfba5\",\"#b1fba1\",\"#b5fc9d\",\"#b8fd99\",\"#bbfd96\",\"#bdfe94\",\"#bffe92\",\"#c0ff90\",\"#c1ff8f\",\"#c2ff8e\",\"#c2ff8e\"]}},{\"node\":0,\"name\":\"悬停反馈\",\"origin\":\"CSS\",\"trigger\":\"hover\",\"ms\":350,\"delay\":0,\"direction\":\"normal\",\"repeats\":1,\"keys\":[\"transform\",\"boxShadow\"],\"values\":{\"sx\":[1,1.001,1.0023,1.0039,1.006,1.0085,1.0114,1.0147,1.0183,1.0223,1.0265,1.0309,1.0354,1.04,1.0446,1.049,1.0534,1.0576,1.0616,1.0654,1.0691,1.0726,1.0759,1.079,1.0819,1.0847,1.0873,1.0897,1.0921,1.0942,1.0963,1.0982,1.1,1.1017,1.1033,1.1048,1.1062,1.1075,1.1088,1.1099,1.111,1.112,1.1129,1.1137,1.1145,1.1153,1.1159,1.1165,1.1171,1.1176,1.118,1.1184,1.1188,1.1191,1.1193,1.1195,1.1197,1.1198,1.1199,1.12,1.12],\"sy\":[1,1.001,1.0023,1.0039,1.006,1.0085,1.0114,1.0147,1.0183,1.0223,1.0265,1.0309,1.0354,1.04,1.0446,1.049,1.0534,1.0576,1.0616,1.0654,1.0691,1.0726,1.0759,1.079,1.0819,1.0847,1.0873,1.0897,1.0921,1.0942,1.0963,1.0982,1.1,1.1017,1.1033,1.1048,1.1062,1.1075,1.1088,1.1099,1.111,1.112,1.1129,1.1137,1.1145,1.1153,1.1159,1.1165,1.1171,1.1176,1.118,1.1184,1.1188,1.1191,1.1193,1.1195,1.1197,1.1198,1.1199,1.12,1.12],\"shadeA\":[0,0.0039,0.0118,0.0157,0.0275,0.0392,0.051,0.0667,0.0824,0.098,0.1176,0.1373,0.1569,0.1765,0.1961,0.2196,0.2353,0.2549,0.2745,0.2902,0.3059,0.3216,0.3373,0.349,0.3647,0.3765,0.3882,0.4,0.4078,0.4196,0.4275,0.4353,0.4431,0.451,0.4588,0.4667,0.4706,0.4784,0.4824,0.4902,0.4941,0.498,0.502,0.5059,0.5098,0.5137,0.5137,0.5176,0.5216,0.5216,0.5255,0.5255,0.5294,0.5294,0.5294,0.5294,0.5333,0.5333,0.5333,0.5333,0.5333],\"glow\":[0,0.1929,0.4549,0.7908,1.2048,1.6993,2.2751,2.9299,3.6582,4.451,5.2962,6.1795,7.0859,8.0005,8.9102,9.8043,10.6742,11.5139,12.3196,13.0888,13.8207,14.5151,15.1725,15.7941,16.381,16.9347,17.4567,17.9485,18.4116,18.8476,19.2577,19.6433,20.0057,20.346,20.6654,20.9649,21.2455,21.508,21.7534,21.9824,22.1958,22.3942,22.5784,22.7488,22.9062,23.051,23.1838,23.305,23.415,23.5143,23.6034,23.6825,23.752,23.8123,23.8636,23.9063,23.9407,23.967,23.9855,23.9964,24],\"shade\":[\"#000000\",\"#ffffff\",\"#aaffaa\",\"#bfff80\",\"#b6ff92\",\"#ccff99\",\"#c4ff9d\",\"#c3ffa5\",\"#c2ff9e\",\"#c2ffa3\",\"#c3ffa1\",\"#c5ffa0\",\"#c6ff9f\",\"#c6ff9f\",\"#c7ff9e\",\"#c4ff9f\",\"#c8ff9d\",\"#c4ffa1\",\"#c5ffa0\",\"#c4ff9f\",\"#c7ffa0\",\"#c7ff9f\",\"#c7ffa0\",\"#c6ff9e\",\"#c5ff9f\",\"#c7ff9f\",\"#c6ffa0\",\"#c6ffa0\",\"#c7ff9f\",\"#c6ffa0\",\"#c7ff9f\",\"#c6ff9f\",\"#c7ff9e\",\"#c5ffa0\",\"#c6ff9f\",\"#c5ff9f\",\"#c6ff9f\",\"#c7ff9f\",\"#c7ffa0\",\"#c6ff9f\",\"#c6ffa0\",\"#c7ff9f\",\"#c5ff9f\",\"#c6ff9e\",\"#c6ff9f\",\"#c7ffa0\",\"#c7ffa0\",\"#c5ff9e\",\"#c5ff9f\",\"#c5ff9f\",\"#c6ffa0\",\"#c6ffa0\",\"#c6ff9f\",\"#c6ff9f\",\"#c6ff9f\",\"#c6ff9f\",\"#c7ff9f\",\"#c7ff9f\",\"#c7ff9f\",\"#c7ff9f\",\"#c7ff9f\"]}}],\"seconds\":3,\"bindings\":{\"text\":{\"node\":0,\"key\":\"text\"},\"typeface\":{\"node\":0,\"key\":\"typeface\"},\"font\":{\"node\":0,\"key\":\"font\"},\"weight\":{\"node\":0,\"key\":\"weight\"},\"spacing\":{\"node\":0,\"key\":\"spacing\"},\"ink\":{\"node\":0,\"key\":\"ink\"},\"fill\":{\"node\":0,\"key\":\"fill\"},\"radius\":{\"node\":0,\"key\":\"radius\"}}}\nfunction vectorPreset(model){\n  return function create({color,blend,face}){\n    const {nodes,effects,seconds}=model\n    const groups=nodes.map((_,i)=>nodes.flatMap((v,j)=>v.parent===i?[j]:[]))\n    const paths=nodes.map(n=>n.kind==='path'?new Path2D(n.path):null)\n    const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x))\n    const mix=(a,b,u)=>typeof a==='string'?blend(a,b,clamp(u)):a+(b-a)*u\n    const at=(series,u)=>{\n      const t=clamp(u)*(series.length-1)\n      const i=Math.floor(t)\n      return mix(series[i],series[Math.min(series.length-1,i+1)],t-i)\n    }\n    function phase(e,ms,elapsed,pointer,u) {\n      if(e.trigger==='scroll')return pointer.scroll\n      if(e.trigger==='hover'||e.trigger==='click'){\n        if(pointer.live||pointer.scripted){\n          if(e.trigger==='click')return pointer.press\n          const inside=1-Math.max(Math.abs(pointer.x)*1.65,Math.abs(pointer.y)*2.35)\n          return clamp(inside*3)\n        }\n        const ramp=clamp(ms/(seconds*1000),.06,.35)\n        const s=e.trigger==='click'?clamp(1-Math.abs(u-.43)/ramp):clamp(Math.min((u-.08)/ramp,(.94-u)/ramp))\n        return s*s*(3-2*s)\n      }\n      const t=clamp((elapsed-e.delay)/ms,0,e.repeats||1e6)\n      const last=t>0&&(t===e.repeats||u===1)&&Math.abs(t-Math.round(t))<.000001\n      const i=last?Math.round(t)-1:Math.floor(t),z=last?1:t-i\n      const reverse=e.direction==='reverse'||e.direction==='alternate-reverse'\n      return reverse!==(e.direction.startsWith('alternate')&&i%2===1)?1-z:z\n    }\n    return {draw({ctx,p,u,pointer,unit=1}){\n      const states=nodes.map(n=>({...n.base}))\n      const intensity=p.strength/100\n      for(const [i,e] of effects.entries()){\n        const value=phase(e,p['period'+(i+1)]||e.ms,u*seconds*1000,pointer,u)\n        const dst=states[e.node],base=nodes[e.node].base\n        for(const [key,samples] of Object.entries(e.values)){\n          const sample=at(samples,value),initial=base[key]\n          if(['tx','ty','angle','ox','oy'].includes(key))dst[key]+=(sample-initial)*intensity\n          else if(['sx','sy','alpha'].includes(key)&&Math.abs(initial)>.0001)dst[key]*=mix(1,sample/initial,intensity)\n          else dst[key]=mix(initial,sample,intensity)\n        }\n      }\n      for(const [field,b] of Object.entries(model.bindings)){\n        if(p[field]==null)continue\n        const state=states[b.node],n=nodes[b.node],v=p[field]\n        if(b.key==='stopA'||b.key==='stopB'||b.key==='text'||b.key==='typeface'){state[b.key]=v;continue}\n        const original=n.base[b.key]\n        if(typeof v==='number')state[b.key]+=v-original\n        else if(original===state[b.key])state[b.key]=v\n        else if(original!==v){\n          const from=parseInt(original.slice(1),16),to=parseInt(v.slice(1),16)\n          const paint=parseInt(state[b.key].slice(1),16)\n          state[b.key]='#'+[16,8,0].map(s=>clamp(((paint>>s)&255)+((to>>s)&255)-((from>>s)&255),0,255).toString(16).padStart(2,'0')).join('')\n        }\n      }\n      const zoom=clamp(p.size/100,.02,25)\n      ctx.save()\n      ctx.scale(zoom,zoom)\n      function paint(index){\n        const n=nodes[index],s=states[index],b=n.base\n        if(s.alpha<=0)return\n        const factor=n.svg?n.factor:1\n        const diameter=(s.r-b.r)*2*factor\n        const dw=(s.width-b.width)*factor,dh=(s.height-b.height)*factor\n        const w=clamp(n.w+dw+diameter,0,10000),h=clamp(n.h+dh+diameter,0,10000)\n        const dx=n.x+s.tx+(s.x-b.x+s.cx-b.cx)*factor+s.left-b.left+dw/2\n        const dy=n.y+s.ty+(s.y-b.y+s.cy-b.cy)*factor+s.top-b.top+dh/2\n        ctx.save()\n        ctx.globalAlpha*=clamp(s.alpha)\n        ctx.translate(dx+s.ox,dy+s.oy)\n        ctx.rotate(s.angle*Math.PI/180)\n        ctx.transform(clamp(s.sx,-50,50),0,clamp(s.skew*s.sx,-50,50),clamp(s.sy,-50,50),0,0)\n        ctx.translate(-s.ox,-s.oy)\n        const ratio=unit*zoom\n        if(s.blur>.04)ctx.filter='blur('+clamp(s.blur*ratio,0,96)+'px)'\n        if(s.shadeA>0){\n          ctx.shadowColor=color(s.shade,s.shadeA)\n          ctx.shadowBlur=clamp(s.glow*ratio,0,220)\n          ctx.shadowOffsetX=s.shadowX*ratio;ctx.shadowOffsetY=s.shadowY*ratio\n        }\n        if(n.kind==='rect'||n.kind==='ellipse'||n.kind==='path'||n.kind==='text'&&!n.svg){\n          const path=paths[index]||new Path2D()\n          ctx.save()\n          if(n.kind==='path')ctx.transform(...n.matrix)\n          else if(n.kind==='ellipse')path.ellipse(0,0,w/2,h/2,0,0,2*Math.PI)\n          else {\n            const corner=n.svg?(n.corner||0)+(s.rx-b.rx)*factor:s.radius\n            path.roundRect(-w/2,-h/2,w,h,clamp(corner,0,Math.min(w,h)/2))\n          }\n          if(n.gradient){\n            const a=(n.gradient.angle-90)*Math.PI/180\n            const len=(Math.abs(Math.cos(a))*w+Math.abs(Math.sin(a))*h)/2\n            const x=Math.cos(a)*len,y=Math.sin(a)*len\n            const g=ctx.createLinearGradient(-x,-y,x,y)\n            n.gradient.stops.forEach(([pos,c,alpha],k)=>g.addColorStop(pos,color(k===0?s.stopA||c:k===n.gradient.stops.length-1?s.stopB||c:c,alpha)))\n            ctx.fillStyle=g\n          }else ctx.fillStyle=color(s.fill,s.fillA)\n          if(s.fillA>0||n.gradient)ctx.fill(path)\n          ctx.shadowColor='transparent'\n          if(s.strokeA>0&&s.line>0){\n            const mul=n.kind==='path'?1:factor\n            ctx.lineWidth=clamp(s.line*mul,0,500)\n            ctx.strokeStyle=color(s.stroke,s.strokeA)\n            ctx.setLineDash(n.dash.map(d=>d*mul))\n            ctx.lineDashOffset=s.dash*mul\n            ctx.stroke(path)\n          }\n          ctx.restore()\n          if(n.clip&&n.kind!=='path')ctx.clip(path)\n        }\n        if(n.text){\n          const label=s.text??n.text\n          const weight=Math.round(clamp(s.weight,100,1000))\n          const fontSize=clamp(s.font*factor,2,1200)\n          ctx.font=face(s.typeface||'space',fontSize,weight)\n          ctx.letterSpacing=clamp(s.spacing*factor,-fontSize*.5,300)+'px'\n          ctx.textAlign=n.align\n          ctx.textBaseline='alphabetic'\n          const left=n.align==='left'?-w/2:n.align==='right'?w/2:0\n          const metrics=ctx.measureText(label)\n          const baseline=(metrics.actualBoundingBoxAscent-metrics.actualBoundingBoxDescent)/2\n          ctx.fillStyle=n.svg?color(s.fill,s.fillA):color(s.ink,s.inkA)\n          if(!n.svg&&s.fillA>0)ctx.shadowColor='transparent'\n          ctx.fillText(label,left,baseline,Math.max(1,w*(n.kind==='text'&&b.fillA===0?1.45:.95)))\n        }\n        ctx.shadowColor='transparent'\n        for(const child of groups[index])paint(child)\n        ctx.restore()\n      }\n      paint(0)\n      ctx.restore()\n    }}\n  }\n}\nexport default vectorPreset(model)\n",
+        "manifest.json": "{\n  \"protocol\": 1,\n  \"id\": \"ui.orbit-launch\",\n  \"version\": \"1.0.0\",\n  \"name\": \"星轨浮标\",\n  \"description\": \"来自练习页的可编辑动效，包含 float、tint、悬停反馈。\",\n  \"category\": \"ui\",\n  \"tags\": {\n    \"usage\": [\n      \"个人组件\",\n      \"星轨\",\n      \"演示\"\n    ],\n    \"style\": [\n      \"自定义\"\n    ],\n    \"trigger\": [\n      \"time\",\n      \"hover\"\n    ],\n    \"stack\": [\n      \"Canvas2D\",\n      \"CSS\"\n    ],\n    \"keywords\": [\n      \"导入\",\n      \"练习页\",\n      \"float\",\n      \"tint\",\n      \"悬停反馈\",\n      \"星轨\",\n      \"演示\"\n    ]\n  },\n  \"renderer\": \"canvas2d\",\n  \"entry\": \"index.mjs\",\n  \"dependencies\": {},\n  \"license\": \"LicenseRef-Project\",\n  \"compatibility\": [\n    \"Canvas 2D\",\n    \"ES2022\"\n  ],\n  \"assets\": [],\n  \"fonts\": [\n    \"Space Grotesk\",\n    \"系统中文回退\"\n  ],\n  \"parameterSchema\": {\n    \"size\": {\n      \"label\": \"整体尺寸\",\n      \"group\": \"外观\",\n      \"type\": \"number\",\n      \"default\": 438,\n      \"unit\": \"%\",\n      \"animatable\": true,\n      \"min\": 2,\n      \"max\": 1500,\n      \"step\": 1\n    },\n    \"speed\": {\n      \"label\": \"播放速度\",\n      \"group\": \"运动\",\n      \"type\": \"number\",\n      \"default\": 1,\n      \"unit\": \"×\",\n      \"animatable\": true,\n      \"min\": 0.1,\n      \"max\": 5,\n      \"step\": 0.05\n    },\n    \"strength\": {\n      \"label\": \"动效强度\",\n      \"group\": \"运动\",\n      \"type\": \"number\",\n      \"default\": 100,\n      \"unit\": \"%\",\n      \"animatable\": true,\n      \"min\": 0,\n      \"max\": 250,\n      \"step\": 1\n    },\n    \"period1\": {\n      \"label\": \"1 · float 周期\",\n      \"group\": \"动效分项\",\n      \"type\": \"number\",\n      \"default\": 2400,\n      \"unit\": \"ms\",\n      \"animatable\": true,\n      \"min\": 100,\n      \"max\": 60000,\n      \"step\": 1\n    },\n    \"period2\": {\n      \"label\": \"2 · tint 周期\",\n      \"group\": \"动效分项\",\n      \"type\": \"number\",\n      \"default\": 3000,\n      \"unit\": \"ms\",\n      \"animatable\": true,\n      \"min\": 100,\n      \"max\": 60000,\n      \"step\": 1\n    },\n    \"period3\": {\n      \"label\": \"3 · 悬停反馈 周期\",\n      \"group\": \"动效分项\",\n      \"type\": \"number\",\n      \"default\": 350,\n      \"unit\": \"ms\",\n      \"animatable\": true,\n      \"min\": 100,\n      \"max\": 60000,\n      \"step\": 1\n    },\n    \"text\": {\n      \"label\": \"文字\",\n      \"group\": \"内容\",\n      \"type\": \"text\",\n      \"default\": \"VibeMotion ↗\",\n      \"unit\": \"\",\n      \"animatable\": false,\n      \"allowEmpty\": true,\n      \"maxLength\": 160\n    },\n    \"typeface\": {\n      \"label\": \"字体\",\n      \"group\": \"内容\",\n      \"type\": \"select\",\n      \"default\": \"space\",\n      \"unit\": \"\",\n      \"animatable\": false,\n      \"options\": [\n        {\n          \"value\": \"space\",\n          \"label\": \"Space Grotesk\"\n        },\n        {\n          \"value\": \"sans\",\n          \"label\": \"黑体\"\n        },\n        {\n          \"value\": \"serif\",\n          \"label\": \"衬线\"\n        },\n        {\n          \"value\": \"mono\",\n          \"label\": \"等宽\"\n        },\n        {\n          \"value\": \"heavy\",\n          \"label\": \"特粗\"\n        }\n      ]\n    },\n    \"font\": {\n      \"label\": \"字号\",\n      \"group\": \"内容\",\n      \"type\": \"number\",\n      \"default\": 21,\n      \"unit\": \"px\",\n      \"animatable\": true,\n      \"min\": 1,\n      \"max\": 1200,\n      \"step\": 0.1\n    },\n    \"weight\": {\n      \"label\": \"字重\",\n      \"group\": \"内容\",\n      \"type\": \"number\",\n      \"default\": 600,\n      \"unit\": \"\",\n      \"animatable\": true,\n      \"min\": 100,\n      \"max\": 1000,\n      \"step\": 1\n    },\n    \"spacing\": {\n      \"label\": \"字距\",\n      \"group\": \"内容\",\n      \"type\": \"number\",\n      \"default\": 0,\n      \"unit\": \"px\",\n      \"animatable\": true,\n      \"min\": -120,\n      \"max\": 180,\n      \"step\": 0.1\n    },\n    \"ink\": {\n      \"label\": \"文字颜色\",\n      \"group\": \"外观\",\n      \"type\": \"color\",\n      \"default\": \"#17142a\",\n      \"unit\": \"\",\n      \"animatable\": true\n    },\n    \"fill\": {\n      \"label\": \"背景颜色\",\n      \"group\": \"外观\",\n      \"type\": \"color\",\n      \"default\": \"#c2ff8e\",\n      \"unit\": \"\",\n      \"animatable\": true\n    },\n    \"radius\": {\n      \"label\": \"圆角\",\n      \"group\": \"外观\",\n      \"type\": \"number\",\n      \"default\": 44,\n      \"unit\": \"px\",\n      \"animatable\": true,\n      \"min\": 0,\n      \"max\": 200,\n      \"step\": 0.1\n    }\n  },\n  \"supportedTriggers\": [\n    \"time\",\n    \"hover\"\n  ],\n  \"defaultDuration\": 3,\n  \"fps\": 30,\n  \"seed\": 1,\n  \"supportsAlpha\": true,\n  \"requiresBackdrop\": false,\n  \"supportsOfflineRender\": true,\n  \"limitations\": [\n    \"通过浏览器取样并按矢量和文字重绘，使用本机可用字体。复杂布局、滤镜、交互和外部资源可能存在差异。\"\n  ],\n  \"exampleParams\": {\n    \"size\": 438\n  },\n  \"sourceExportFiles\": [\n    \"manifest.json\",\n    \"index.mjs\",\n    \"README.md\",\n    \"example.json\",\n    \"test.json\",\n    \"LICENSE.txt\"\n  ],\n  \"tests\": [\n    \"test.json\"\n  ],\n  \"preview\": {\n    \"entry\": \"index.mjs\",\n    \"time\": 1.281,\n    \"background\": \"#171621\",\n    \"zoom\": 1\n  },\n  \"inputs\": []\n}\n",
+        "test.json": "{\n  \"times\": [\n    0,\n    0.279,\n    0.633,\n    0.96,\n    1.281,\n    1.569,\n    1.95,\n    2.34,\n    2.73,\n    2.985\n  ],\n  \"change\": {\n    \"size\": 241\n  }\n}\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "protocol": 1,
+  "id": "ui.progress-dial",
+  "version": "1.0.0",
+  "name": "弧形仪表",
+  "description": "滚轮驱动多圈精密刻度，仪表指针、渐变进度弧和百分比读数同步变化，可用作数据或加载状态展示。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "数据",
+      "界面",
+      "进度"
+    ],
+    "style": [
+      "精密",
+      "科技"
+    ],
+    "trigger": [
+      "time",
+      "scroll"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "进度条",
+      "数据图表",
+      "仪表盘",
+      "百分比",
+      "加载",
+      "圆环",
+      "gauge",
+      "meter",
+      "dashboard",
+      "loading",
+      "speedometer",
+      "progress",
+      "dial"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "数据名称",
+      "default": "ENERGY",
+      "maxLength": 24,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "suffix": {
+      "type": "text",
+      "label": "数值单位",
+      "default": "%",
+      "maxLength": 8,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 107,
+      "min": 54,
+      "max": 140,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "to": {
+      "type": "number",
+      "label": "目标读数",
+      "default": 96,
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "内容",
+      "animatable": true
+    },
+    "ticks": {
+      "type": "number",
+      "label": "刻度数量",
+      "default": 68,
+      "min": 16,
+      "max": 118,
+      "step": 1,
+      "unit": "格",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "仪表半径",
+      "default": 250,
+      "min": 144,
+      "max": 291,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "track": {
+      "type": "number",
+      "label": "环线宽度",
+      "default": 15,
+      "min": 4,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "base": {
+      "type": "color",
+      "label": "暗部颜色",
+      "default": "#27403F",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "tint": {
+      "type": "color",
+      "label": "起点颜色",
+      "default": "#00B4A3",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "hot": {
+      "type": "color",
+      "label": "终点颜色",
+      "default": "#C9FF65",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "读数颜色",
+      "default": "#F0FFF2",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "arc": {
+      "type": "number",
+      "label": "仪表弧度",
+      "default": 264,
+      "min": 188,
+      "max": 320,
+      "step": 1,
+      "unit": "°",
+      "group": "外观",
+      "animatable": true
+    },
+    "needle": {
+      "type": "boolean",
+      "label": "显示指针",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "curve": {
+      "type": "select",
+      "label": "滚动响应",
+      "default": "smooth",
+      "unit": "",
+      "group": "运动",
+      "animatable": false,
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "先快后慢"
+        }
+      ]
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "scroll"
+  ],
+  "defaultDuration": 4.2,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "进度以 0 到 100 的比例映射。数值为可编辑演示数据，不连接设备传感器。"
+  ],
+  "exampleParams": {
+    "text": "POWER",
+    "hot": "#FA8C69",
+    "tint": "#FFEA98",
+    "to": 84
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 3.01,
+    "background": "#091A19",
+    "zoom": 1.12
+  },
+  "inputs": []
+}

@@ -1,0 +1,27 @@
+.param-tools{display:flex;flex-direction:column;gap:7px;padding:13px max(12px,calc(var(--pad) - 2px)) 10px;background:var(--header);border-bottom:1px solid var(--stroke)}
+.param-query,.param-actions,.param-expanded>div,.param-query label,.param-scope label{display:flex;align-items:center;gap:7px;min-width:0}
+.param-query label{flex:1;min-width:0;height:34px;border:1px solid var(--edge);border-radius:7px;padding-inline:9px;color:var(--muted);background:var(--base)}
+.param-query label:focus-within{border-color:var(--accent)}
+.param-query input{min-width:0;width:100%;background:none;color:var(--fg);font-size:12.5px;border:0;outline:0}
+.param-query button,.param-actions button{display:flex;justify-content:center;align-items:center;gap:4px;font-size:12px;font-weight:520;color:var(--soft);border-radius:6px;white-space:nowrap;height:30px;min-height:30px}
+.param-actions{gap:3px;justify-content:space-between;flex-wrap:wrap}
+.param-actions button{padding-inline:4px}
+.param-actions .icon-button{width:27px}
+.param-actions button:first-child{touch-action:none;user-select:none}
+.param-actions svg,.param-query svg{width:15px;height:15px}
+.param-query button{padding-inline:9px;background:var(--control);height:33px}
+.param-tools button[aria-pressed=true]{background:var(--tint);color:var(--highlight)}
+.param-tools button:hover:not(:disabled){background:var(--raised);color:var(--fg)}
+.param-expanded{display:flex;flex-direction:column;gap:9px;margin-top:2px;padding-bottom:5px;font-size:13px}
+.param-expanded>div{justify-content:space-between}
+.param-expanded button{flex:none}
+.param-expanded small,.gallery-caption small,.param-empty small{font-size:12px;line-height:1.5;color:var(--muted)}
+.param-expanded>.param-scope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:7px}
+.param-scope label{cursor:pointer;overflow-wrap:anywhere;color:var(--soft);font-size:12.5px}
+.param-scope input{flex:none;width:15px;height:15px}
+.snapshot-row{padding:6px 0;border-top:1px solid var(--stroke)}
+.snapshot-row>span{flex:1;min-width:0;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.snapshot-row small{display:block;font-size:11px}
+.param-empty{display:flex;align-items:center;gap:10px;flex-direction:column;padding:25px 10px}
+.comparison-label{position:absolute;top:12px;left:12px;color:#191325;background:#dfd2ff;padding:6px 10px;border-radius:6px;font-size:12px;z-index:3;pointer-events:none}
+@media(max-width:490px){.param-actions button{min-height:36px}}

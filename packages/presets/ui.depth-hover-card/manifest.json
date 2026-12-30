@@ -1,0 +1,234 @@
+{
+  "protocol": 1,
+  "id": "ui.depth-hover-card",
+  "version": "1.0.0",
+  "name": "空间悬浮卡",
+  "description": "一张带浮雕与分层天体插画的立体卡片，随指针改变透视和投影。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "卡片",
+      "交互",
+      "海报"
+    ],
+    "style": [
+      "空间",
+      "插画",
+      "现代"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2",
+      "Canvas2D"
+    ],
+    "keywords": [
+      "视差",
+      "悬浮",
+      "纵深",
+      "卡片",
+      "三维",
+      "透视",
+      "倾斜",
+      "3D",
+      "hover",
+      "depth",
+      "card",
+      "tilt",
+      "perspective",
+      "parallax"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "标题",
+      "default": "Eclipse",
+      "maxLength": 20,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "subtitle": {
+      "label": "副标题",
+      "default": "FIELD NOTES",
+      "maxLength": 24,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ],
+      "group": "内容",
+      "unit": "",
+      "animatable": false
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 94,
+      "min": 40,
+      "max": 132,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "卡片颜色",
+      "default": "#3348AA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "天体颜色",
+      "default": "#F1B6F0",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "letters": {
+      "type": "color",
+      "label": "文字颜色",
+      "default": "#FFF9EA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "tilt": {
+      "type": "number",
+      "label": "最大倾角",
+      "default": 19,
+      "min": 0,
+      "max": 38,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "depth": {
+      "type": "number",
+      "label": "层间距",
+      "default": 74,
+      "min": 0,
+      "max": 150,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "shadow": {
+      "type": "number",
+      "label": "投影强度",
+      "default": 52,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "shine": {
+      "type": "boolean",
+      "label": "表面反光",
+      "default": true,
+      "group": "外观",
+      "animatable": false,
+      "unit": ""
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。透视按中心相机计算，触控时在卡片范围内拖动。"
+  ],
+  "exampleParams": {
+    "text": "极昼",
+    "color": "#056987"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.85,
+    "background": "#0C1025",
+    "zoom": 1.18
+  },
+  "inputs": []
+}

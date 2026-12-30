@@ -1,0 +1,13 @@
+.studio-drop{position:fixed;inset:14px;display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;gap:14px;z-index:80;pointer-events:none;background:#121218ee;border:2px dashed var(--accent);border-radius:16px;color:var(--soft);padding:20px}
+.studio-drop b{font-size:24px;font-weight:620;color:var(--fg)}
+.studio-drop svg{width:42px;height:42px;color:var(--accent)}
+.transfer-info,.transfer-info p{overflow-wrap:anywhere}
+.transfer-info h3,.transfer-info .warning{display:flex;align-items:center;gap:8px}
+.transfer-info svg{flex:none;color:var(--accent)}
+.transfer-info pre{max-height:165px;overflow:auto;white-space:pre-wrap;font-size:12px;background:var(--base);border-radius:7px;padding:12px;word-break:break-word}
+.transfer-info summary{color:var(--highlight);cursor:pointer;padding-block:4px}
+.project-transfer{flex-wrap:wrap}
+.project-transfer .primary{height:33px;font-size:12px;padding:0 12px;gap:6px;margin-left:auto}
+.swatch.transparent{background:linear-gradient(135deg,transparent 44%,var(--muted) 45% 55%,transparent 56%)}
+.sample-board.board{background:repeating-conic-gradient(#818491 0 25%,#aaaeb9 0 50%) 50%/18px 18px}
+@media(max-width:580px){.project-transfer .primary{margin-left:0}.transfer-info .check-line{height:auto}}

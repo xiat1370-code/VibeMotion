@@ -1,0 +1,211 @@
+{
+  "protocol": 1,
+  "id": "fx.spectrum-prism",
+  "version": "1.0.0",
+  "name": "棱镜分光",
+  "description": "细光线进入棱镜，沿第二个界面分解成七道颜色。旋转的玻璃切面、棱边高光和光尘协同变化。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "光束",
+      "片头",
+      "氛围"
+    ],
+    "style": [
+      "光学",
+      "科技"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "棱镜",
+      "彩虹",
+      "色散",
+      "折射",
+      "玻璃",
+      "光学",
+      "ray",
+      "optics",
+      "triangle",
+      "rainbow",
+      "prism",
+      "spectrum"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-Project",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "不使用字体"
+  ],
+  "parameterSchema": {
+    "glass": {
+      "type": "color",
+      "label": "镜体颜色",
+      "default": "#8388FC",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "beam": {
+      "type": "color",
+      "label": "入射光颜色",
+      "default": "#E4FCFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "warm": {
+      "type": "color",
+      "label": "长波端颜色",
+      "default": "#FF444D",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "cool": {
+      "type": "color",
+      "label": "短波端颜色",
+      "default": "#804BFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "棱镜尺寸",
+      "default": 199,
+      "min": 124,
+      "max": 239,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "光线宽度",
+      "default": 5,
+      "min": 2,
+      "max": 14,
+      "step": 0.5,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "spread": {
+      "type": "number",
+      "label": "分光角度",
+      "default": 40,
+      "min": 17,
+      "max": 61,
+      "step": 1,
+      "unit": "°",
+      "group": "外观",
+      "animatable": true
+    },
+    "sway": {
+      "type": "number",
+      "label": "摆动角度",
+      "default": 8,
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "dust": {
+      "type": "number",
+      "label": "光尘数量",
+      "default": 78,
+      "min": 0,
+      "max": 220,
+      "step": 1,
+      "unit": "颗",
+      "group": "外观",
+      "animatable": true
+    },
+    "glare": {
+      "type": "number",
+      "label": "眩光强度",
+      "default": 80,
+      "min": 10,
+      "max": 138,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "为几何光学风格化可视化。透明画面只绘制镜体及光带，不读取下方的真实素材。"
+  ],
+  "exampleParams": {
+    "glass": "#39CBCF",
+    "beam": "#FFFBDE",
+    "spread": 54
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.82,
+    "background": "#080A1C",
+    "zoom": 1.05
+  },
+  "inputs": []
+}

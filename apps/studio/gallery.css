@@ -1,0 +1,44 @@
+dialog:has(.step-files,.step-batch){width:min(1136px,calc(100vw - 28px))}
+.gallery-heading,.gallery-bar,.gallery-page,.gallery-mode,.gallery-caption,.gallery-status,.gallery-bar label,.gallery-media>span{display:flex;align-items:center;gap:10px}
+.gallery-heading,.gallery-caption{justify-content:space-between}
+.gallery-heading,.gallery-bar{flex-wrap:wrap}
+.gallery-heading>div:first-child{min-width:0;overflow-wrap:anywhere}
+.gallery-heading small{display:block;margin-top:4px;font-variant-numeric:tabular-nums}
+.gallery-mode{gap:3px;background:var(--base);border:1px solid var(--stroke);border-radius:9px;padding:3px}
+.gallery-mode button{height:32px;padding-inline:14px;border-radius:6px}
+.gallery-mode button[aria-pressed=true]{background:var(--tint);color:var(--highlight)}
+.gallery-mode button:hover{color:var(--fg)}
+.gallery-bar label{background:var(--control);color:var(--muted);padding:0 10px;height:37px;border-radius:8px;border:1px solid var(--edge);width:clamp(220px,25vw,310px)}
+.gallery-bar label:focus-within{border-color:var(--accent)}
+.gallery-bar input[type=search]{flex:1;min-width:0;color:var(--fg);background:none;border:none}
+.gallery-page{gap:5px;font-variant-numeric:tabular-nums}
+.gallery-page span{min-width:40px;text-align:center}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;min-width:0}
+.gallery-tile{border:1px solid var(--edge);border-radius:10px;background:var(--surface);overflow:hidden;min-width:0}
+.gallery-tile.chosen{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.gallery-media{position:relative;aspect-ratio:16/9;display:grid;place-items:center;background:#101116;isolation:isolate}
+.gallery-media>small{position:absolute;inset:9px;overflow:auto;overflow-wrap:anywhere;display:grid;align-content:center;color:var(--soft)}
+.gallery-play{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center}
+.gallery-play:focus-visible{outline-offset:-3px}
+.gallery-play canvas{width:100%;height:100%}
+.gallery-play span{position:absolute;right:9px;bottom:9px;width:29px;height:29px;background:#252733d9;border-radius:50%;display:grid;place-items:center}
+.gallery-play[aria-pressed=true] span,.gallery-play:hover span{color:#1c1729;background:var(--accent)}
+.gallery-play svg{width:14px;height:14px;fill:currentColor}
+.gallery-check{position:absolute;left:6px;top:6px;display:grid;place-items:center;cursor:pointer;width:32px;height:32px}
+.gallery-check input[type=checkbox]{appearance:none;width:19px;height:19px;border-radius:5px;background:#1e202ace;border:1px solid #8e909d}
+.gallery-check input:checked{background:var(--accent);border-color:var(--accent)}
+.gallery-check svg{position:absolute;pointer-events:none;color:var(--base);width:14px}
+.gallery-caption{padding:10px 12px;gap:5px}
+.gallery-caption div{min-width:0}
+.gallery-caption strong{font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg);font-weight:580}
+.gallery-caption button{flex-shrink:0;gap:5px}
+.gallery-caption small{display:block;margin-top:2px}
+.gallery-status{justify-content:center;min-height:160px;overflow-wrap:anywhere;padding:20px}
+.gallery-status svg{flex-shrink:0}
+.batch-list>button{display:flex;flex-direction:column;gap:5px;text-align:left;align-items:flex-start;border:1px solid var(--edge);padding:10px 14px;border-radius:8px;min-height:fit-content;overflow-wrap:anywhere}
+.batch-list>button[aria-pressed=true]{border-color:var(--accent);background:var(--tint)}
+.step-batch .review-info small{overflow-wrap:anywhere}
+.step-batch .code-files{min-height:200px}
+@media(max-width:970px){.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.step-files~.import-footer small{display:none}}
+@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-bar label{width:100%}.gallery-caption button svg{display:none}}
+@media(max-width:490px){.gallery-grid{grid-template-columns:minmax(0,1fr)}.gallery-bar small{width:100%}.gallery-bar{gap:4px}.gallery-bar .spacer{display:none}.gallery-page{margin-left:auto}}
