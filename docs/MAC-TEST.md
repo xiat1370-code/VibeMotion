@@ -4,10 +4,12 @@
 
 | 芯片 | 安装 ZIP | Mac 原生检查 |
 | --- | --- | --- |
-| Apple 芯片 | 已校验 | 记录生成时未完成此架构的原生验证。提供安装 ZIP |
+| Apple 芯片 | 已校验 | [原生验证](https://github.com/xiat1370-code/VibeMotion/actions/runs/52786339560/job/163399089400)通过，提供可拖放安装的 DMG |
 | Intel | 已校验 | [原生验证](https://github.com/xiat1370-code/VibeMotion/actions/runs/52786339560/job/163387959172)通过，提供可拖放安装的 DMG |
 
-已完成原生验证的架构使用 GitHub 托管的 macOS 15。校验本地签名，启动窗口并检查画布和 42 个组件，在只读挂载的 DMG 上实测独立网页源码、CLI、13 个 MCP 工具、离线动效拾取和三种格式的导出。320 × 180 的 MOV、MP4、PNG 分别回读 12 帧，像素格式为 `yuva444p12le`、`yuv420p`、`rgba`。对比同一架构在 macOS 和 Windows 构建的安装 ZIP，内部 1,524 项的路径、内容与文件模式全部一致。
+Apple 芯片和 Intel 两种架构都已在 GitHub 托管的 macOS 15 上通过原生验证。校验本地签名，启动窗口并检查画布和 42 个组件，在只读挂载的 DMG 上实测独立网页源码、CLI、13 个 MCP 工具、离线动效拾取和三种格式的导出。320 × 180 的 MOV、MP4、PNG 分别回读 12 帧，像素格式为 `yuva444p12le`、`yuv420p`、`rgba`。对比同一架构在 macOS 和 Windows 构建的安装 ZIP，内部 1,524 项的路径、内容与文件模式全部一致。
+
+Apple 芯片任务首次因机器不足未启动，单独重试后通过。两份 DMG 均已发布。可用[完整 SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS-ALL.txt)核对。
 
 两份安装 ZIP 都校验了摘要、内置许可、共享帮助、依赖架构和目录结构。按架构各模拟 5 项拒绝条件，包括系统不兼容、文件缺失和校验失败。未在个人 Mac 上测试从浏览器下载后的 Gatekeeper 提示、不同的企业策略和硬件加速表现。应用未获 Apple Developer ID 签名或公证。
 

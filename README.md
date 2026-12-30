@@ -12,11 +12,12 @@
 | --- | --- | --- |
 | Windows 10 / 11 x64 | [安装版 EXE](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-Windows-x64-Setup.exe) | 双击安装，选择新的可写目录 |
 | Windows 10 / 11 x64 | [免安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-Windows-x64-Portable.zip) | 完整解压后打开 `VibeMotion.exe` |
+| Mac · Apple M 系列 | [DMG](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.dmg) | 打开后把 VibeMotion 拖到「应用程序」 |
 | Mac · Apple M 系列 | [安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.zip) | 完整解压后双击 `Install.command` |
 | Mac · Intel 处理器 | [DMG](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.dmg) | 打开后把 VibeMotion 拖到「应用程序」 |
 | Mac · Intel 处理器 | [安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.zip) | 完整解压后双击 `Install.command` |
 
-[核对 SHA-256](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS.txt) · [使用许可](./LICENSE) · [第三方声明](./docs/LICENSES.md)
+[核对全部安装包的 SHA-256](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS-ALL.txt) · [使用许可](./LICENSE) · [第三方声明](./docs/LICENSES.md)
 
 Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证。请先备份作品，遵循设备安全提示。GitHub 的 **Code → Download ZIP** 和 **Source code** 提供开发用源码。
 
@@ -42,7 +43,7 @@ Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证。请先
 
 在苹果菜单 → 关于本机查看「芯片」或「处理器」。M 系列选 Apple 芯片版，Intel 选 Intel 版。
 
-如果对应芯片提供 **DMG**，可打开磁盘映像，把 VibeMotion 拖到「应用程序」后推出磁盘，再从「应用程序」启动。DMG 和安装 ZIP 任选其一。
+选择 **DMG** 时，打开磁盘映像，把 VibeMotion 拖到「应用程序」后推出磁盘，再从「应用程序」启动。DMG 和安装 ZIP 任选其一。
 
 选择 **安装 ZIP** 时，请完整解压，保留目录内的 `payload.zip` 原样。双击 `Install.command`，自检通过后会装到 `~/Applications/VibeMotion.app`。首次打开可以先选「稍后再说」试用。选择适合自己芯片的文件即可。
 

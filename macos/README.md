@@ -8,10 +8,10 @@
 
 | 关于本机显示 | 对应安装文件 |
 | --- | --- |
-| 芯片为 Apple M 系列 | [arm64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.zip) |
+| 芯片为 Apple M 系列 | [arm64 DMG](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.dmg) 或 [arm64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.zip) |
 | 处理器为 Intel | [x64 DMG](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.dmg) 或 [x64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.zip) |
 
-从[官方下载页](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5.1)按芯片选择一个文件。核对 [SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS.txt)。GitHub 的 Code → Download ZIP 提供开发用源码。
+从[官方下载页](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5.1)按芯片选择一个文件。核对 [完整 SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS-ALL.txt)。GitHub 的 Code → Download ZIP 提供开发用源码。
 
 ### 安装 ZIP
 
