@@ -1,7 +1,7 @@
 import {z} from 'zod'
 import {check,uid,digest} from '../core/paths.mjs'
 import {createGallery,localRepo} from './gallery.mjs'
-import {auditPackage} from '../exporter/source.mjs'
+import {auditPackage,projectLicense} from '../exporter/source.mjs'
 import {registry,register,inspectContents} from '../registry/index.mjs'
 import {plainKeys,messageFor} from '../registry/schema.mjs'
 import {versionCompare} from '../registry/search.mjs'
@@ -71,7 +71,7 @@ async function init(s,input,port){
   const source=s.source
   switch(input.source){
     case 'demo':{
-      Object.assign(source,{kind:'练习页',label:'VibeMotion · Orbit 本地练习场',license:'LicenseRef-Project',licenseText:'VibeMotion 自带原创示例，可以在此工作台中练习、导入和改编。'})
+      Object.assign(source,{kind:'练习页',label:'VibeMotion · Orbit 本地练习场',license:'MIT',licenseText:projectLicense})
       return open(s,{})
     }
     case 'web':{

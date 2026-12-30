@@ -1,0 +1,261 @@
+{
+  "protocol": 1,
+  "id": "text.color-extrude",
+  "version": "1.0.1",
+  "name": "彩层立体字",
+  "description": "多层字面沿旋转的空间向量挤出，边缘形成双色印刷条纹。顶部有内嵌细线与轻微的弹性呼吸。",
+  "category": "text",
+  "tags": {
+    "usage": [
+      "标题",
+      "海报",
+      "循环"
+    ],
+    "style": [
+      "立体",
+      "复古"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "立体",
+      "挤出",
+      "斜面",
+      "海报",
+      "印刷",
+      "彩层",
+      "comic",
+      "shadow",
+      "lettering",
+      "3D",
+      "pop",
+      "color",
+      "extrude"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "MIT",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "文字",
+      "default": "POP!",
+      "maxLength": 25,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 273,
+      "min": 38,
+      "max": 300,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 700,
+      "min": 400,
+      "max": 700,
+      "step": 50,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "字面颜色",
+      "default": "#FFF4B9",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "side": {
+      "type": "color",
+      "label": "近端颜色",
+      "default": "#FF583E",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "end": {
+      "type": "color",
+      "label": "远端颜色",
+      "default": "#F574C2",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "ink": {
+      "type": "color",
+      "label": "轮廓颜色",
+      "default": "#27122C",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "depth": {
+      "type": "number",
+      "label": "挤出深度",
+      "default": 79,
+      "min": 12,
+      "max": 131,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "band": {
+      "type": "number",
+      "label": "色带层数",
+      "default": 5,
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "unit": "层",
+      "group": "外观",
+      "animatable": true
+    },
+    "edge": {
+      "type": "number",
+      "label": "轮廓宽度",
+      "default": 6,
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "tilt": {
+      "type": "number",
+      "label": "版面角度",
+      "default": -9,
+      "min": -18,
+      "max": 18,
+      "step": 1,
+      "unit": "°",
+      "group": "外观",
+      "animatable": true
+    },
+    "rotate": {
+      "type": "number",
+      "label": "摆动幅度",
+      "default": 52,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "detail": {
+      "type": "boolean",
+      "label": "字面内线",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 4,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "按文字的真实轮廓逐层绘制。系统粗体和衬线字体的轮廓差异会改变色带遮挡。"
+  ],
+  "exampleParams": {
+    "text": "起飞",
+    "side": "#537EFF",
+    "end": "#3AECB0",
+    "depth": 110
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.15,
+    "background": "#32162C",
+    "zoom": 1.02
+  },
+  "inputs": []
+}

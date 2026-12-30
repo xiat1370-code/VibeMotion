@@ -17,7 +17,7 @@ Get-ChildItem -LiteralPath $target -File
 Get-Content -Encoding utf8 -LiteralPath "$target/index.mjs", "$target/manifest.json", "$target/example.json", "$target/test.json", "$target/README.md", "$target/LICENSE.txt"
 ```
 
-确认来源、许可、代码与 SHA-256 后，在同一个 PowerShell 窗口手动执行下段。演示注册会令当前安装变成 13 项。若只想研究格式，停在校验阶段即可。
+确认来源、许可、代码与 SHA-256 后，在同一个 PowerShell 窗口手动执行下段。注册这个演示包后，未添加过其他组件的库会从 42 项增至 43 项。若只想研究格式，停在校验阶段即可。
 
 ```powershell
 if ($check.status -ne 'validated') { throw '静态校验未通过' }
@@ -28,7 +28,9 @@ node packages/cli/index.mjs export fx.orbit-dot@1.0.0 --out orbit-dot-demo
 
 工作台在重新聚焦或定时检查后提示组件更新。点「同步新组件」加载新版本，当前画布仍然保留。用「环行光点」检索，打开 `local/exports/orbit-dot-demo/index.html` 检查独立样例。注册无需改首页或渲染器。演示注册只写入当前副本的本地注册表。
 
-维护者可在核验原创来源、独立示例和所有输出后，用 `scripts/pin.mjs` 显式登记内置版本。封面路径为 `packages/thumbnails/<组件摘要>.png`。本期推荐清单在 `packages/registry/arrivals.mjs` 中按确切版本列出，只控制「上新」与检索，不能授权或注册组件。修改内置库后运行 `node scripts/catalog.mjs`、`npm run build` 和 `npm run qa:catalog`。旧版本的六文件保持原样。
+维护者可在核验原创来源、独立示例和所有输出后，用 `scripts/pin.mjs` 显式登记内置版本。封面路径为 `packages/thumbnails/<组件摘要>.png`。本期推荐清单在 `packages/registry/arrivals.mjs` 中按确切版本列出，只控制「上新」与检索，不能授权或注册组件。修改内置库后运行 `node scripts/catalog.mjs`、`npm run build` 和 `npm run qa:catalog`。旧版本的六个文件保持原样。
+
+42 个当前内置原创组件及开发示例均以 MIT 发布。54 个早期内置版本保留原始指纹及 LicenseRef-Project 标记，也可按 [MIT](../LICENSE) 使用。外部导入包不自动获得这项授权。
 
 ## 目录约定
 

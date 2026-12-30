@@ -37,8 +37,8 @@ const lines=[
   '',
   '~~~powershell',
   'node packages/cli/index.mjs search 上新 --limit 100',
-  'node packages/cli/index.mjs info text.marker-swipe@1.0.0',
-  'node packages/cli/index.mjs export text.marker-swipe@1.0.0 --out local/exports/marker-demo',
+  'node packages/cli/index.mjs info text.marker-swipe@1.0.1',
+  'node packages/cli/index.mjs export text.marker-swipe@1.0.1 --out local/exports/marker-demo',
   '~~~',
   '',
   '有「悬停」「点击」「滚动」标志的组件也可以按预设曲线自动播放。缩略图底色仅供浏览。透明导出请参考 [Alpha 输出](ALPHA.md)。'

@@ -1,0 +1,254 @@
+{
+  "protocol": 1,
+  "id": "ui.voice-capsule",
+  "version": "1.0.1",
+  "name": "录音胶囊",
+  "description": "小圆点扩展为录音状态条，圆角声纹按相位逐段跳动，计时读数跟随时间线，按下时切换为暂停反馈。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "按钮",
+      "播客",
+      "状态"
+    ],
+    "style": [
+      "简约",
+      "科技"
+    ],
+    "trigger": [
+      "time",
+      "click"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "录音",
+      "波形",
+      "计时",
+      "麦克风",
+      "语音",
+      "输入",
+      "wave",
+      "record",
+      "recorder",
+      "capsule",
+      "voice",
+      "island"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "MIT",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "状态文字",
+      "default": "录音中",
+      "maxLength": 14,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "paused": {
+      "type": "text",
+      "label": "按压文字",
+      "default": "已暂停",
+      "maxLength": 14,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "sans",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 27,
+      "min": 16,
+      "max": 42,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "panel": {
+      "type": "color",
+      "label": "胶囊颜色",
+      "default": "#17151E",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "读数颜色",
+      "default": "#FFEDE9",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "hot": {
+      "type": "color",
+      "label": "声纹颜色",
+      "default": "#FF6551",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "胶囊宽度",
+      "default": 814,
+      "min": 570,
+      "max": 996,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "bars": {
+      "type": "number",
+      "label": "声纹数量",
+      "default": 44,
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "unit": "条",
+      "group": "外观",
+      "animatable": true
+    },
+    "amplitude": {
+      "type": "number",
+      "label": "声纹振幅",
+      "default": 78,
+      "min": 10,
+      "max": 120,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "count": {
+      "type": "number",
+      "label": "起始读数",
+      "default": 12,
+      "min": 0,
+      "max": 3500,
+      "step": 1,
+      "unit": "s",
+      "group": "内容",
+      "animatable": true
+    },
+    "expand": {
+      "type": "number",
+      "label": "展开时长",
+      "default": 13,
+      "min": 4,
+      "max": 24,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "click"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "这是录音界面的动态图形，声纹由数学函数生成，计时以当前图层为准，不采集或播放音频。"
+  ],
+  "exampleParams": {
+    "text": "VOICE",
+    "hot": "#62E1BC",
+    "bars": 32
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 2.23,
+    "background": "#201923",
+    "zoom": 1.17
+  },
+  "inputs": []
+}

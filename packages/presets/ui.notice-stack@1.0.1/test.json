@@ -1,0 +1,20 @@
+{
+  "times": [
+    0,
+    0.3484,
+    0.7644,
+    1.2428,
+    1.7784,
+    2.236,
+    2.8236,
+    3.4892,
+    4.2068,
+    4.9764
+  ],
+  "change": {
+    "first": "Review ready",
+    "firstNote": "Launch film 07",
+    "side": "right",
+    "tint": "#155EE9"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "protocol": 1,
+  "id": "ui.day-switch",
+  "version": "1.0.1",
+  "name": "昼夜开关",
+  "description": "日轮滑过山脊变成月牙，云朵、星星和地平线按深度错位移动，悬停与按压都能控制昼夜交替。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "按钮",
+      "切换",
+      "状态"
+    ],
+    "style": [
+      "插画",
+      "柔和"
+    ],
+    "trigger": [
+      "time",
+      "hover",
+      "click"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "开关",
+      "切换按钮",
+      "白天",
+      "夜晚",
+      "太阳",
+      "月亮",
+      "主题",
+      "toggle",
+      "switch",
+      "theme",
+      "moon",
+      "sunrise",
+      "day"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "MIT",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "不使用字体"
+  ],
+  "parameterSchema": {
+    "day": {
+      "type": "color",
+      "label": "晴空颜色",
+      "default": "#72CDFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "night": {
+      "type": "color",
+      "label": "夜空颜色",
+      "default": "#25225F",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "sun": {
+      "type": "color",
+      "label": "日轮颜色",
+      "default": "#FFE369",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "moon": {
+      "type": "color",
+      "label": "月轮颜色",
+      "default": "#D9E3FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "ridge": {
+      "type": "color",
+      "label": "山脊颜色",
+      "default": "#386499",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "开关宽度",
+      "default": 612,
+      "min": 470,
+      "max": 812,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "height": {
+      "type": "number",
+      "label": "开关高度",
+      "default": 276,
+      "min": 200,
+      "max": 320,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "stars": {
+      "type": "number",
+      "label": "星点数量",
+      "default": 42,
+      "min": 8,
+      "max": 90,
+      "step": 1,
+      "unit": "颗",
+      "group": "外观",
+      "animatable": true
+    },
+    "depth": {
+      "type": "number",
+      "label": "山峦视差",
+      "default": 68,
+      "min": 0,
+      "max": 135,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "clouds": {
+      "type": "boolean",
+      "label": "显示云朵",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "从夜晚开始",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover",
+    "click"
+  ],
+  "defaultDuration": 4.8,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "输出为透明开关动效。使用独立网页嵌入时，业务侧可监听画布的 vibemotion:activate 事件来更新实际主题。"
+  ],
+  "exampleParams": {
+    "night": "#5A3166",
+    "sun": "#FFB447",
+    "width": 718
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 3.15,
+    "background": "#161A2C",
+    "zoom": 1.17
+  },
+  "inputs": []
+}

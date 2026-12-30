@@ -1,0 +1,267 @@
+{
+  "protocol": 1,
+  "id": "ui.hover-dock",
+  "version": "1.0.1",
+  "name": "浮动图标栏",
+  "description": "指针经过时相邻图标成组抬起并让出空间，焦点名称随位置切换。五枚原创图标均为实时路径。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "导航",
+      "界面",
+      "工具栏"
+    ],
+    "style": [
+      "立体",
+      "柔和"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "图标",
+      "桌面",
+      "dock",
+      "工具栏",
+      "导航",
+      "任务栏",
+      "放大应用",
+      "icons",
+      "toolbar",
+      "navigation",
+      "launcher",
+      "hover"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "MIT",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "labels": {
+      "type": "text",
+      "label": "名称（斜线分隔）",
+      "default": "收件箱/电台/镜头/色彩/收藏",
+      "maxLength": 100,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "serif",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 28,
+      "min": 19,
+      "max": 46,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "panel": {
+      "type": "color",
+      "label": "托盘颜色",
+      "default": "#252A44",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "glyph": {
+      "type": "color",
+      "label": "图案颜色",
+      "default": "#FAFCFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "palette": {
+      "type": "select",
+      "label": "图标配色",
+      "default": "candy",
+      "unit": "",
+      "group": "外观",
+      "animatable": false,
+      "options": [
+        {
+          "value": "candy",
+          "label": "糖果"
+        },
+        {
+          "value": "sunset",
+          "label": "落日"
+        },
+        {
+          "value": "ice",
+          "label": "冰川"
+        }
+      ]
+    },
+    "icon": {
+      "type": "number",
+      "label": "图标大小",
+      "default": 124,
+      "min": 70,
+      "max": 149,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "gap": {
+      "type": "number",
+      "label": "图标间隙",
+      "default": 27,
+      "min": 12,
+      "max": 52,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "lift": {
+      "type": "number",
+      "label": "抬升高度",
+      "default": 86,
+      "min": 22,
+      "max": 117,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "grow": {
+      "type": "number",
+      "label": "放大比例",
+      "default": 55,
+      "min": 15,
+      "max": 73,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "spread": {
+      "type": "number",
+      "label": "相邻影响",
+      "default": 71,
+      "min": 35,
+      "max": 117,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "tilt": {
+      "type": "number",
+      "label": "倾斜幅度",
+      "default": 7,
+      "min": 0,
+      "max": 16,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "badge": {
+      "type": "boolean",
+      "label": "消息圆点",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "悬停效果模拟桌面工具栏，不访问消息、相机或系统应用。空缺的名称会隐藏对应标签。"
+  ],
+  "exampleParams": {
+    "labels": "Mail/Radio/Snap/Palette/Heart",
+    "palette": "sunset",
+    "grow": 46
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 2.49,
+    "background": "#101322",
+    "zoom": 1.1
+  },
+  "inputs": []
+}

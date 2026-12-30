@@ -1,0 +1,314 @@
+{
+  "protocol": 1,
+  "id": "ui.depth-hover-card",
+  "version": "1.1.1",
+  "name": "空间悬浮卡",
+  "description": "一张带浮雕与分层天体插画的立体卡片，随指针改变透视和投影。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "卡片",
+      "交互",
+      "海报"
+    ],
+    "style": [
+      "空间",
+      "插画",
+      "现代"
+    ],
+    "trigger": [
+      "time",
+      "hover"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2",
+      "Canvas2D"
+    ],
+    "keywords": [
+      "视差",
+      "悬浮",
+      "纵深",
+      "卡片",
+      "三维",
+      "透视",
+      "倾斜",
+      "3D",
+      "hover",
+      "depth",
+      "card",
+      "tilt",
+      "perspective",
+      "parallax",
+      "字重",
+      "角标文字",
+      "球体大小",
+      "卫星轨道半径",
+      "卫星每轮旋转",
+      "主光颜色",
+      "投影柔度"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "MIT",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "label": "标题",
+      "group": "内容",
+      "type": "text",
+      "default": "Eclipse",
+      "unit": "",
+      "animatable": false,
+      "maxLength": 20
+    },
+    "subtitle": {
+      "label": "副标题",
+      "group": "内容",
+      "type": "text",
+      "default": "FIELD NOTES",
+      "unit": "",
+      "animatable": false,
+      "maxLength": 24
+    },
+    "font": {
+      "label": "字体",
+      "group": "内容",
+      "type": "select",
+      "default": "space",
+      "unit": "",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "label": "字号",
+      "group": "内容",
+      "type": "number",
+      "default": 94,
+      "unit": "px",
+      "animatable": true,
+      "min": 40,
+      "max": 132,
+      "step": 1
+    },
+    "color": {
+      "label": "卡片颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#3348AA",
+      "unit": "",
+      "animatable": true
+    },
+    "accent": {
+      "label": "天体颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#F1B6F0",
+      "unit": "",
+      "animatable": true
+    },
+    "letters": {
+      "label": "文字颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#FFF9EA",
+      "unit": "",
+      "animatable": true
+    },
+    "speed": {
+      "label": "速度",
+      "group": "运动",
+      "type": "number",
+      "default": 1,
+      "unit": "×",
+      "animatable": true,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05
+    },
+    "tilt": {
+      "label": "最大倾角",
+      "group": "运动",
+      "type": "number",
+      "default": 19,
+      "unit": "°",
+      "animatable": true,
+      "min": 0,
+      "max": 38,
+      "step": 1
+    },
+    "depth": {
+      "label": "层间距",
+      "group": "运动",
+      "type": "number",
+      "default": 74,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 150,
+      "step": 1
+    },
+    "shadow": {
+      "label": "投影强度",
+      "group": "运动",
+      "type": "number",
+      "default": 52,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "shine": {
+      "label": "表面反光",
+      "group": "外观",
+      "type": "boolean",
+      "default": true,
+      "unit": "",
+      "animatable": false
+    },
+    "weight": {
+      "label": "字重",
+      "type": "number",
+      "default": 630,
+      "min": 300,
+      "max": 700,
+      "step": 10,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "serial": {
+      "type": "text",
+      "label": "角标文字",
+      "group": "内容",
+      "default": "N°  01",
+      "unit": "",
+      "allowEmpty": true,
+      "animatable": false,
+      "maxLength": 25
+    },
+    "planet": {
+      "label": "球体大小",
+      "type": "number",
+      "default": 100,
+      "min": 35,
+      "max": 138,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "orbitSize": {
+      "label": "卫星轨道半径",
+      "type": "number",
+      "default": 132,
+      "min": 92,
+      "max": 185,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "rotation": {
+      "label": "卫星每轮旋转",
+      "type": "number",
+      "default": 1,
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "unit": "圈",
+      "group": "运动",
+      "animatable": true
+    },
+    "keyColor": {
+      "label": "主光颜色",
+      "type": "color",
+      "default": "#FFEDF7",
+      "unit": "",
+      "animatable": true,
+      "group": "外观"
+    },
+    "shadowSize": {
+      "label": "投影柔度",
+      "type": "number",
+      "default": 42,
+      "min": 0,
+      "max": 105,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "hover"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。透视按中心相机计算，触控时在卡片范围内拖动。"
+  ],
+  "exampleParams": {
+    "text": "极昼",
+    "color": "#056987"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.85,
+    "background": "#0C1025",
+    "zoom": 1.18
+  },
+  "inputs": []
+}

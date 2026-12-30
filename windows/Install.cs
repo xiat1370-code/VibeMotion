@@ -150,7 +150,7 @@ internal sealed class SetupWindow:Form {
         var brand=new PictureBox{Image=Icon.ToBitmap(),SizeMode=PictureBoxSizeMode.Zoom,Left=31,Top=22,Width=36,Height=36};
         Controls.Add(brand);
         Caption("VibeMotion",75,19,225,39,15,true,ink);
-        Caption("3.0  预览版 3     ·     Windows x64",307,22,275,34,9.5f,false,accent).TextAlign=ContentAlignment.MiddleRight;
+        Caption("3.0  预览版 4     ·     Windows x64",307,22,275,34,9.5f,false,accent).TextAlign=ContentAlignment.MiddleRight;
         title=Caption("安装到这台电脑",28,72,505,41,18,true,ink);
         explain=Caption("仅为当前用户安装。项目和导出文件会保存在下方目录中。",30,117,552,28,10,false,dim);
         dest.BorderStyle=BorderStyle.FixedSingle;dest.BackColor=Color.FromArgb(38,39,46);dest.ForeColor=ink;

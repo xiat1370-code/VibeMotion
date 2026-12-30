@@ -4,6 +4,12 @@
 
 所有人均可在 [GitHub Releases](https://github.com/xiat1370-code/VibeMotion/releases) 获取 Windows x64 安装版、免安装版及两种芯片的 Mac 版。工作台自有源码与内置原创组件采用 [MIT 许可](LICENSE)。以下保留各阶段的开发与验收记录。
 
+## MIT 开源预览版 4
+
+本版为 42 个原创组件各提供一个带 MIT 全文的补丁版本。动效实现、参数、示例和缩略图保持不变。54 个历史版本保留原始指纹，合计可按版本引用 96 项。工作台仍显示 42 个组件。
+
+桌面安装包和导出的独立网页源码均含许可全文。在工作台复制内置组件源码或独立 HTML 时，版权和许可声明会一并复制。对于外部组件和素材，请单独核对其授权。
+
 ## macOS 预览版 3
 
 新增独立 Electron 窗口、Apple 芯片与 Intel 安装 ZIP、按需渲染工具、共享的个人数据目录和 macOS 本机 DMG 构建入口。最低系统 macOS 13。点 [Mac 使用指南](macos/README.md) 查看安装、迁移和构建方式。Windows 上的验证与待做 Mac 实机项分列在 [Mac 测试记录](docs/MAC-TEST.md)。发布前请读 [开源准备](docs/PUBLISH.md)。

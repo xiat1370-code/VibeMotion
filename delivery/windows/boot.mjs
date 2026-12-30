@@ -11,7 +11,7 @@ const app=(...parts)=>path.join(here,...parts)
 const isFile=p=>fs.statSync(p,{throwIfNoEntry:false})?.isFile()
 const windows=process.env.SystemRoot||'C:\\Windows'
 const www=p=>'http://127.0.0.1:'+p+'/'
-const note='VibeMotion 3.0 · Windows x64 · Preview 3'
+const note='VibeMotion 3.0 · Windows x64 · Preview 4'
 
 function detectBrowser(){
   const pf=process.env.ProgramFiles||'C:\\Program Files'

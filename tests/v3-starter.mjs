@@ -29,7 +29,7 @@ await testStudio('v3-starter',async({page,button,click,fill,field,seek,hash,step
   const [dl]=await Promise.all([page.waitForEvent('download'),click('下载项目包')])
   const downloaded=JSON.parse(fs.readFileSync(await dl.path(),'utf8'))
   assert.deepEqual(downloaded.packages,[])
-  assert.deepEqual(Object.keys(downloaded.versions),['ui.liquid-glass-card@1.1.0'])
+  assert.deepEqual(Object.keys(downloaded.versions),['ui.liquid-glass-card@1.1.1'])
   const doc=downloaded.project
   doc.name='Aurora · 液态玻璃练习'
   assert.equal(doc.assets.backdrop.license,'generated')

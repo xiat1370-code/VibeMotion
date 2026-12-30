@@ -3,7 +3,7 @@ import path from 'node:path'
 import {build} from 'esbuild'
 import {PNG} from 'pngjs'
 import {at,root,check,pretty,digest,outputDir,ensure,newFile,uid,json} from '../core/paths.mjs'
-import {registry,checkImport} from '../registry/index.mjs'
+import {registry,checkImport,stock} from '../registry/index.mjs'
 import {validateParams, validateProject} from '../registry/schema.mjs'
 import {projectOf,keyOf,outputSelection} from '../renderer/project.mjs'
 import {openSurface} from './browser.mjs'
@@ -11,6 +11,16 @@ import {alphaStats} from './encoder.mjs'
 
 const fontRoot=at('node_modules/@fontsource-variable/space-grotesk')
 const fontURI='data:font/woff2;base64,'+fs.readFileSync(path.join(fontRoot,'files/space-grotesk-latin-wght-normal.woff2')).toString('base64')
+export const projectLicense=fs.readFileSync(at('packages/exporter/LICENSE.txt'),'utf8')
+const presetBanner='/*!\n'+projectLicense+'*/\n'
+const fontLicense=fs.readFileSync(path.join(fontRoot,'LICENSE'),'utf8')
+const threeLicense=()=>fs.readFileSync(at('node_modules/three/LICENSE'),'utf8')
+// Use only trusted, bundled notices in inline scripts. Personal preset files stay verbatim.
+function runtimeNotice(rows){
+  const notices=['VibeMotion runtime & original built-in presets\n'+projectLicense,'Space Grotesk\n'+fontLicense]
+  if(rows.some(r=>r.manifest.dependencies.three))notices.push('Three.js\n'+threeLicense())
+  return '/*!\n'+notices.join('\n').replaceAll('*/','* /')+'\n*/'
+}
 const engineFiles=['player.mjs','math.mjs','type.mjs','motion.mjs','project.mjs','gpu.mjs','glb.mjs']
 const runtime=()=>Object.fromEntries(engineFiles.map(name=>['renderer/'+name,fs.readFileSync(at('packages','renderer',name),'utf8')]))
 function entry(rows) {
@@ -35,7 +45,7 @@ export async function bundle(rows) {
   for(const r of rows)virtual['presets/'+r.key+'/index.mjs']=r.files['index.mjs']
   const result=await build({
     absWorkingDir:root,bundle:true,logLevel:'silent',entryPoints:['main.mjs'],target:'es2022',minify:true,
-    write:false,format:'iife',globalName:'VibeMotion',platform:'browser',charset:'utf8',legalComments:'inline',
+    banner:{js:runtimeNotice(rows)},write:false,format:'iife',globalName:'VibeMotion',platform:'browser',charset:'utf8',legalComments:'inline',
     plugins:[{name:'reviewed-only',setup(api) {
       api.onResolve({filter:/.*/},args=>{
         if(args.kind==='entry-point')return {path:'main.mjs',namespace:'approved'}
@@ -118,7 +128,8 @@ export async function makeSource(scene,index=registry()) {
   const rows=refs.map(index.resolve)
   const code=await bundle(rows)
   const config='globalThis.VibeMotionProject='+pretty(project).replaceAll('<','\\u003c')
-  const source=Object.fromEntries(rows.map(r=>[r.key,r.files['index.mjs']]))
+  const source=Object.fromEntries(rows.map(r=>[r.key,
+    (r.folder&&path.dirname(r.folder)===stock?presetBanner:'')+r.files['index.mjs']]))
   const html=documentParts(project)+'<script>'+safeJS(code)+'</script><script>'+config+'</script><script>'+safeJS(boot)+'</script></html>'
   return {source,html,project,code,config,rows}
 }
@@ -139,11 +150,12 @@ export async function exportSource(scene,out) {
   const files={...runtime(),...packageData(deps),'main.mjs':entry(rows),
     'vibemotion.js':code,'scene.json':pretty(project),'config.js':config,'example.js':boot,
     'index.html':documentParts(project)+'<script src="vibemotion.js"></script><script src="config.js"></script><script src="example.js"></script></html>\n',
-    'licenses/Space-Grotesk.txt':fs.readFileSync(path.join(fontRoot,'LICENSE'),'utf8'),
+    'licenses/VibeMotion.txt':projectLicense,
+    'licenses/Space-Grotesk.txt':fontLicense,
     'licenses/esbuild.txt':fs.readFileSync(at('node_modules/esbuild/LICENSE.md'),'utf8'),
-    'rebuild.mjs':"import { build } from 'esbuild'\nimport fs from 'node:fs'\nawait build({entryPoints:['main.mjs'],format:'iife',globalName:'VibeMotion',target:'es2022',bundle:true,minify:true,outfile:'vibemotion.js'})\nfs.writeFileSync('config.js','globalThis.VibeMotionProject='+JSON.stringify(JSON.parse(fs.readFileSync('scene.json','utf8'))))\n",
+    'rebuild.mjs':"import { build } from 'esbuild'\nimport fs from 'node:fs'\nconst notices=['VibeMotion','Space-Grotesk','three'].map(name=>'licenses/'+name+'.txt').filter(p=>fs.existsSync(p)).map(p=>p+'\\n'+fs.readFileSync(p,'utf8')).join('\\n').replaceAll('*/','* /')\nawait build({banner:{js:'/*!\\n'+notices+'\\n*/'},entryPoints:['main.mjs'],format:'iife',globalName:'VibeMotion',target:'es2022',bundle:true,minify:true,outfile:'vibemotion.js'})\nfs.writeFileSync('config.js','globalThis.VibeMotionProject='+JSON.stringify(JSON.parse(fs.readFileSync('scene.json','utf8'))))\n",
     'README.md':fs.readFileSync(at('packages/exporter/standalone.md'),'utf8')+'\n'+rows.map(r=>'- ['+r.manifest.name+'](presets/'+r.key+'/README.md) · '+r.key).join('\n')+'\n'}
-  if(deps.three)files['licenses/three.txt']=fs.readFileSync(at('node_modules/three/LICENSE'),'utf8')
+  if(deps.three)files['licenses/three.txt']=threeLicense()
   for(const r of rows)for(const [name,data] of Object.entries(r.files))files['presets/'+r.key+'/'+name]=data
   ensure(path.dirname(target))
   fs.mkdirSync(target)

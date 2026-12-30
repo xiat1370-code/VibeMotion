@@ -27,13 +27,13 @@ VibeMotion 自有代码、桌面应用中的自有部分、原创示例和内置
 
 - 工作台与独立源码内嵌授权的 Space Grotesk。渲染器使用拉丁字符可变字重版本。中文按系统可用字体回退，例如微软雅黑、苹方、Noto Sans SC。没有复制 Windows 字体。中文字体、字形度量和跨系统的边缘抗锯齿可能不同。要复现已交付素材，请使用随附 RGBA 序列或在相同字体环境渲染。
 - 核对 [GSAP Standard License](https://gsap.com/standard-license/) 后，考虑到其对部分可视化动画编辑工具的用途条款，以及离线逐帧寻址的要求，本工程选择独立实现时间、缓动和触发映射。未引入 GSAP，也未对特定产品作法律适用性判断。
-- 交付的独立源码包含选用的预设文件、渲染器、构建脚本、锁文件、Space Grotesk 与 esbuild 许可，使用 Three.js 时另含其 MIT 文本。包内不带 Studio、React 或 FFmpeg。
+- 独立源码包的 `licenses/VibeMotion.txt` 附有 MIT 许可全文。交付的独立源码还包含选用的预设文件、渲染器、构建脚本、锁文件、Space Grotesk 与 esbuild 许可，使用 Three.js 时另含其 MIT 文本。包内不带 Studio、React 或 FFmpeg。
 
 ## 本机外部运行时
 
 公开源码包排除 .tools、node_modules、已安装应用、开发者缓存和 Windows 私测运行时。FFmpeg 和 ffprobe 以独立命令行程序运行。Windows x64 预览版的 Node.js、FFmpeg、ffprobe、WebView2 SDK 组件与第三方声明随桌面包提供。FFmpeg 和 ffprobe 通过文件与管道独立运行。对应的 FFmpeg 8.1.4、x264、zlib 源码、编译脚本与许可在 app/licenses/media 下。构建用运行时归档不在源码仓库。
 
-### macOS 预览版 3
+### macOS 预览版 3 和 4
 
 - 桌面程序使用 [Electron 45.8.3](https://github.com/electron/electron/releases/tag/v45.8.3) 及随附的 Node.js 24.24.0 和 Chromium。构建器按官方发布摘要校验两种架构，保留 Electron 的 MIT 许可及 LICENSES.chromium.html，位置为 VibeMotion.app/Contents/Resources/app/licenses/electron。其余已打包依赖的声明在相邻目录和各自软件包中。
 - Mac 安装包不含独立视频编码程序或额外的自动化浏览器。选择安装缺失工具后会直接从原供应方获取 [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) 的 chrome-headless-shell 161.0.8219.4 和 [ffmpeg-static b6.1.1](https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1) 的独立 FFmpeg、ffprobe 及许可说明。浏览器版本对应锁定的 Playwright。校验值见 [下载清单](../macos/downloads.mjs)。运行时可改用系统已有安装。

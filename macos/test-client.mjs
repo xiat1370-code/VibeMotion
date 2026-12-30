@@ -37,8 +37,9 @@ if(process.platform==='darwin'){
   assert.equal(shell.status,0,shell.stderr)
   assert.deepEqual(JSON.parse(shell.stdout),results)
 }
+assert.equal(cli('info','ui.liquid-glass-card').license,'MIT')
 const list=cli('list','--all-versions')
-assert.ok(list.length>=54)
+assert.ok(list.length>=96)
 const client=new Client({name:'vm-desktop-qa',version:'1.0.0'})
 try{
   const tr=new StdioClientTransport({command:exe,args:[path.join(cwd,'packages/mcp-server/index.mjs')],cwd,env})

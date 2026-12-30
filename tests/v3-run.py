@@ -20,7 +20,7 @@ def sandbox(*,full_deps=False):
     stage.mkdir(parents=True)
     (stage/'qa-sandbox.json').write_text(json.dumps({'root':str(stage.resolve())}),encoding='utf8')
     print('QA',stage,flush=True)
-    for k in ['packages','dist','tests','docs','apps','scripts','examples','package.json','package-lock.json','tsconfig.json','vite.config.ts','vibemotion.cmd','windows/guide.html',
+    for k in ['LICENSE','packages','dist','tests','docs','apps','scripts','examples','package.json','package-lock.json','tsconfig.json','vite.config.ts','vibemotion.cmd','windows/guide.html',
               'node_modules/@fontsource-variable/space-grotesk','node_modules/esbuild','node_modules/three/LICENSE','node_modules/three/package.json','node_modules/three/build',
               'node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js','samples/Try-Import','samples/V2/Prism/Prism.json','samples/V2/Prism/VibeMotion-Prism-library.json']:
         f=root/k

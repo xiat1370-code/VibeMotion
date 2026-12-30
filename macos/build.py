@@ -23,7 +23,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache/mac-build'
-VERSION = '3.0.0-preview.3'
+VERSION = '3.0.0-preview.4'
 OUT = ROOT / 'release' / VERSION
 ELECTRON = '45.8.3'
 ELECTRON_SHA = {
@@ -120,11 +120,11 @@ def common_files():
             key = p.relative_to(ROOT).as_posix()
             require(p.suffix in {'.mjs','.js','.css','.woff2','.md','.txt','.json','.html','.png','.svg'}, key)
             add(key, (CACHE/'mcp.mjs').read_bytes() if key=='packages/mcp-server/index.mjs' else None)
-    for name in ('package-lock.json','macos/vibemotion','macos/main.cjs','macos/preload.cjs','macos/service.mjs',
+    for name in ('LICENSE','package-lock.json','macos/vibemotion','macos/main.cjs','macos/preload.cjs','macos/service.mjs',
                  'macos/check.mjs','macos/tools.mjs','macos/downloads.mjs','scripts/doctor.mjs','docs/AGENT.md'):
         add(name)
     require('dist/index.html' in files, '请先运行 npm run build')
-    add('package.json',json.dumps(dict(name='vibemotion',productName='VibeMotion',version=VERSION,
+    add('package.json',json.dumps(dict(name='vibemotion',productName='VibeMotion',version=VERSION,license='MIT',
                                       main='macos/main.cjs', type='module', private=True)).encode())
     add('licenses/dependencies.json',(CACHE/'licenses.json').read_bytes())
     standalone = {'ipaddr.js','pngjs','rolldown','@rolldown/pluginutils','@oxc-project/types','esbuild',
@@ -161,7 +161,7 @@ def app_plist(data, name):
     suffix = name.removeprefix('VibeMotion Helper').strip(' ()')
     ident = BUNDLE+'.helper'+('.'+suffix if suffix else '') if helper else BUNDLE
     plist.update(CFBundleName=name,CFBundleDisplayName=name,CFBundleExecutable=name,CFBundleIdentifier=ident,
-                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.3')
+                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.4')
     if not helper:
         require(plist['LSMinimumSystemVersion'].split('.')[0]==str(MINIMUM),'请核对最低系统版本')
         plist.update(CFBundleIconFile='AppIcon.icns', LSApplicationCategoryType='public.app-category.graphics-design')
@@ -243,7 +243,7 @@ def make_package(arch,files,output,app=False,dmg=False):
         installer.write_bytes(script.encode())
         installer.chmod(0o755)
         readme=get_text('macos/First-run.txt').replace('@ARCH@',arch).replace('@VERSION@',VERSION)
-        (stage/'README.txt').write_bytes(readme.encode())
+        (stage/'README.txt').write_bytes(readme.encode()+b'\n'+read_source('LICENSE'))
         result=tmp/(name+'.zip')
         with ZipFile(result,'w') as out:
             for p in sorted(stage.iterdir()):

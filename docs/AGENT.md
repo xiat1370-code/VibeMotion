@@ -31,15 +31,17 @@ VM="$HOME/Applications/VibeMotion.app/Contents/Resources/app/macos/vibemotion"
 ~~~powershell
 .\vibemotion.cmd list
 .\vibemotion.cmd search "上新" --limit 100
-.\vibemotion.cmd info scene.chrome-knot@1.0.0
+.\vibemotion.cmd info scene.chrome-knot@1.0.1
 .\vibemotion.cmd search "玻璃"
-.\vibemotion.cmd info ui.liquid-glass-card@1.1.0
-.\vibemotion.cmd export text.glyph-reveal@1.1.0 --out my-reveal
-.\vibemotion.cmd render fx.energy-beam@1.1.0 --format prores4444 --width 1280 --height 720 --fps 30 --duration 6 --loops 1 --out beam-six
+.\vibemotion.cmd info ui.liquid-glass-card@1.1.1
+.\vibemotion.cmd export text.glyph-reveal@1.1.1 --out my-reveal
+.\vibemotion.cmd render fx.energy-beam@1.1.1 --format prores4444 --width 1280 --height 720 --fps 30 --duration 6 --loops 1 --out beam-six
 .\vibemotion.cmd jobs
 ~~~
 
-预览版 2 可以把「上新」作为搜索词。MCP 调用 `search_presets` 时传 `{"query":"上新","limit":100}`，可查看本期的 30 个新内置组件。上新属于版本推荐清单，引用具体效果时请保存 ID 与版本。
+可以把「上新」作为搜索词。MCP 调用 `search_presets` 时传 `{"query":"上新","limit":100}`，可查看本期的 30 个新内置组件。上新属于版本推荐清单，引用具体效果时请保存 ID 与版本。
+
+内置原创组件可按 MIT 商用、修改和再分发。查看当前组件的清单时可见 `license` 字段。分发源码请保留导出包中 `licenses/VibeMotion.txt` 的版权和许可声明。54 个旧版内置组件保留原始标记，也适用 MIT。个人导入的组件和第三方资源遵循原许可。
 
 render 也可传 local/projects 中的方案文件名。用 --range 1,2.5 导出指定秒数区间，用 --layer 加图层 uid 只导出单层。--async 提交后立即返回任务编号，可再用 status、cancel 和 retry。默认按原速延展，时长策略见使用说明。透明 MOV 和 PNG 需要本机能启动 Edge 或 Chrome 进行离线取帧。
 
