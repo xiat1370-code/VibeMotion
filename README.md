@@ -4,7 +4,7 @@
 
 ## 下载桌面版
 
-**[VibeMotion 3.0 预览版 3 · 全部下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.3)**　免费使用，无需登录或申请邀请。请按电脑系统任选一份。手机可以查看介绍和转发链接，客户端需在电脑上打开。
+**[VibeMotion 3.0 预览版 3 · 全部下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.3)**　MIT 开源，免费下载，无需登录或申请邀请。请按电脑系统任选一份。手机可以查看介绍和转发链接，客户端需在电脑上打开。
 
 | 电脑 | 下载 | 打开方法 |
 | --- | --- | --- |
@@ -23,7 +23,11 @@ Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证，尚待
 
 可以直接查看 [工作台](apps/studio)、[组件目录](packages/presets) 和 [Agent 接口](docs/AGENT.md)。开发者可克隆仓库，或下载 [预览版 3 的源码快照](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip) 及[配套校验值](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip.sha256)。解压到含有 `package.json` 的目录，按[源码工程](#源码工程)章节运行。
 
-所有人均可免费使用工作台和内置原创组件，制作并交付自己的网页、视频等作品。详见[公开使用说明](./LICENSE)和[第三方声明](./docs/LICENSES.md)。
+## MIT 开源许可
+
+VibeMotion 的自有源码、工作台、示例和内置原创组件均按 [MIT 许可](./LICENSE) 开源。你可以商用、修改和再分发，须在软件的副本或实质性部分中保留版权和许可声明。第三方依赖、字体、工具与导入素材适用各自的许可。
+
+本授权也覆盖预览版 3 及其旧版内置组件。详见[授权范围及第三方声明](./docs/LICENSES.md)。
 
 ## 安装与更新
 

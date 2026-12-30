@@ -2,7 +2,7 @@
 
 ## 公开下载
 
-所有人均可在 [GitHub Releases](https://github.com/xiat1370-code/VibeMotion/releases) 获取 Windows x64 安装版、免安装版及两种芯片的 Mac 版。内置组件可免费使用，授权范围见[项目许可](LICENSE)。以下保留各阶段的开发与验收记录。
+所有人均可在 [GitHub Releases](https://github.com/xiat1370-code/VibeMotion/releases) 获取 Windows x64 安装版、免安装版及两种芯片的 Mac 版。工作台自有源码与内置原创组件采用 [MIT 许可](LICENSE)。以下保留各阶段的开发与验收记录。
 
 ## macOS 预览版 3
 

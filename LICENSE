@@ -1,10 +1,21 @@
-VibeMotion 公开使用说明
+MIT License
+
 Copyright (c) 2026 xiat1370-code
 
-任何人均可免费获取、安装和运行 VibeMotion，包括从本仓库源码在本机构建工作台。无需申请内测资格或登录账号。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-你可以在自己的项目中使用和调整内置原创组件，将导出的动效嵌入网页，或将渲染结果用于视频及其他作品。上述许可包含展示、发布和交付这些项目所需的使用。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-本说明适用于本项目有权授权的工作台和随附原创组件。为保持旧项目可读，原组件文件保留了历史许可标记 LicenseRef-Project 和版本指纹。凡原说明只提及工程所有者的地方，本说明将上述使用范围扩展到所有人。此授权不另行授予将工作台或组件源码库本身作为独立产品再分发或转售的许可。
-
-第三方代码、字体、工具及示例遵循各自的许可。导入的网页、资源和个人素材仍需具备相应的使用权。本说明不限制第三方许可已授予的权利。
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
