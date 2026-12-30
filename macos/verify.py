@@ -1,5 +1,6 @@
 """Verify distribution bytes on any OS and exercise the installed window on macOS."""
 import argparse
+import errno
 import hashlib
 import io
 import json
@@ -12,6 +13,7 @@ import stat
 import struct
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from zipfile import ZipFile
 from build import (APP, DATA, CACHE, OUT, BUNDLE, ELECTRON, MINIMUM, checked_key, current_arch, installer_name,
@@ -137,6 +139,21 @@ def smoke(app,store,arch):
     require(not any((app/'Contents/Resources/app'/k).exists() for k in ['local','.tools','.cache']),'程序目录写入了用户数据')
     print('Mac window',result,flush=True)
 
+def detach_volume(volume):
+    # The last renderer or Spotlight may briefly hold the read-only disk.
+    # Never force-eject it, and propagate both unexpected and persistent errors.
+    command=['/usr/bin/hdiutil','detach',str(volume)]
+    for delay in (1,2,4,8,15):
+        try:
+            subprocess.run(command,check=True,timeout=60)
+            return
+        except subprocess.CalledProcessError as exc:
+            if exc.returncode!=errno.EBUSY:
+                raise
+            print(f'DMG is still busy. Retrying detach in {delay}s.',flush=True)
+            time.sleep(delay)
+    subprocess.run(command,check=True,timeout=60)
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--arch',choices=['arm64','x64','all'],default=current_arch() if sys.platform=='darwin' else 'all')
@@ -163,7 +180,7 @@ def main():
                     subprocess.run(['node',str(Path(__file__).with_name('test-client.mjs')),str(app)],check=True,timeout=900)
             finally:
                 if volume:
-                    subprocess.run(['/usr/bin/hdiutil','detach',str(volume)],check=True)
+                    detach_volume(volume)
                     if volume.exists():
                         volume.rmdir()
         return
