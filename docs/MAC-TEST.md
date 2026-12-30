@@ -1,6 +1,23 @@
-# macOS 预览版 3 验收记录
+# macOS 预览版 5 验收记录
 
-记录日期 2026-12-30。构建主机为 Windows x64，Node.js 26.13.1、npm 11.20.0、Python 3.12、Electron 45.8.3。**没有在 Mac 上完成安装验证**。请在正式发布前完成下方两种架构的测试。
+2026-12-30 · [本次构建源码](https://github.com/xiat1370-code/VibeMotion/commit/090471e04d27e6e5f921d1f87e49bd6cd1c70222) · [下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5) · [安装与升级](../macos/README.md)
+
+| 架构 | ZIP 结构和校验 | 原生客户端 |
+| --- | --- | --- |
+| Apple 芯片 | 通过 | 本次记录生成时尚未在对应架构完成原生验证。仅提供安装 ZIP |
+| Intel | 通过 | 首轮客户端和媒体测试通过，弹出只读磁盘时遇到占用，完整复测结果以当前验收页为准 |
+
+[第一轮 Intel 验证](https://github.com/xiat1370-code/VibeMotion/actions/runs/52782857458/job/163375976830)通过 41 项单元测试，启动窗口并确认 42 个组件、13 个 MCP 工具，以及 MOV、MP4、PNG 各 12 帧。首次验证在结束时遇到系统报告磁盘占用，整项任务失败。验证脚本现在只在系统报告占用时作有限重试，不强制弹出磁盘。已模拟验证 8 条退出路径。后续结果见[当前验收记录](https://github.com/xiat1370-code/VibeMotion/blob/main/docs/MAC-TEST.md)。
+
+两个 ZIP 均核对了组件清单、授权、架构、依赖和链接。另用模拟环境各验证 5 个拒绝条件，包括非 Mac、芯片不符、系统过旧、缺少完整文件和校验失败。
+
+**范围限制**　未使用 Apple Developer ID 签名或公证。自动化检查未覆盖个人 Mac 从浏览器下载后首次打开时的 Gatekeeper 交互、企业策略、所有系统版本、硬件加速表现或长期使用。请保持系统防护开启，核对来源和摘要。
+
+---
+
+## 历史记录 · macOS 预览版 3
+
+记录日期 2026-12-30。构建主机为 Windows x64，Node.js 26.13.1、npm 11.20.0、Python 3.12、Electron 45.8.3。此处仅记录预览版 3 当时的跨平台打包情况，当前版本的结果见上表。
 
 ## 本机已验证
 

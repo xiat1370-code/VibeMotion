@@ -1,31 +1,35 @@
 # VibeMotion 3.0 · Windows / macOS 本地动效工作台
 
-从组件库选预设、改文字和运动参数、叠加图层，再导出独立网页源码或带 Alpha 的影视素材。桌面编辑器在本机运行，打开内置组件不需要联网或注册。
+用 42 个可编辑组件做片头、字幕、交互卡片和网页动效。改文字、调参数、叠加图层，再导出独立网页源码或带透明通道的视频。工作台在本机运行，打开内置组件无需联网或注册。
+
+**源码公开，个人和商业作品均可免费使用。** 可以修改组件并随作品交付必要代码。请分享官方链接，未经授权不可单独转售或再分发软件、组件库、组件及源码。[查看使用范围](#免费使用范围)
 
 ## 下载桌面版
 
-**[VibeMotion 3.0 预览版 3 · 全部下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.3)**　个人和商业项目均可免费使用，无需登录或申请邀请。请按电脑系统任选一份。手机可以查看介绍和转发链接，客户端需在电脑上打开。
+**[VibeMotion 3.0 预览版 5 · 全部下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5)**　无需登录或申请邀请。Mac 需要 macOS 13 或更新系统。请按电脑系统和芯片任选一份。手机可以查看介绍和转发链接，客户端需在电脑上打开。
 
 | 电脑 | 下载 | 打开方法 |
 | --- | --- | --- |
-| Windows 10 / 11 x64 | [安装版 EXE](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.3/VibeMotion-3.0.0-preview.3-Windows-x64-Setup.exe) | 双击安装，选择新的可写目录 |
-| Windows 10 / 11 x64 | [免安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.3/VibeMotion-3.0.0-preview.3-Windows-x64-Portable.zip) | 完整解压，打开 `VibeMotion.exe` |
-| Mac，Apple M 系列 | [Apple 芯片 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.3/VibeMotion-3.0.0-preview.3-macOS-arm64.zip) | macOS 13 起，完整解压后双击 `Install.command` |
-| Mac，Intel 处理器 | [Intel 芯片 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.3/VibeMotion-3.0.0-preview.3-macOS-x64.zip) | macOS 13 起，完整解压后双击 `Install.command` |
+| Windows 10 / 11 x64 | [安装版 EXE](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-Windows-x64-Setup.exe) | 双击安装，选择新的可写目录 |
+| Windows 10 / 11 x64 | [免安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-Windows-x64-Portable.zip) | 完整解压后打开 `VibeMotion.exe` |
+| Mac · Apple M 系列 | [安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-arm64.zip) | 完整解压后双击 `Install.command` |
+| Mac · Intel 处理器 | [安装 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-x64.zip) | 完整解压后双击 `Install.command` |
 
-[核对 SHA-256](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.3/SHA256SUMS.txt) · [使用许可](./LICENSE) · [第三方声明](./docs/LICENSES.md)
+[核对 SHA-256](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/SHA256SUMS.txt) · [使用许可](./LICENSE) · [第三方声明](./docs/LICENSES.md)
 
-Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证，尚待真实 Mac 验证。请先备份作品，遵循设备安全提示。GitHub 的 **Code → Download ZIP** 和 **Source code** 提供开发用源码。
+Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证。请先备份作品，遵循设备安全提示。GitHub 的 **Code → Download ZIP** 和 **Source code** 提供开发用源码。
 
 ## 浏览组件与源码
 
 **内置 [42 个可编辑组件](docs/CATALOG.md)**，分为文字 12 个、交互 10 个、光效 11 个、场景 9 个。左侧点「上新」可单独查看新加的 30 个。试试改写「手绘划重点」的文字、在「浮动图标栏」上移动指针，或调整「镜面扭结」的造型。点「全部组件」返回。
 
-可以直接查看 [工作台](apps/studio)、[组件目录](packages/presets) 和 [Agent 接口](docs/AGENT.md)。开发者可克隆仓库，或下载 [预览版 3 的源码快照](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip) 及[配套校验值](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip.sha256)。解压到含有 `package.json` 的目录，按[源码工程](#源码工程)章节运行。
+可以直接查看 [工作台](apps/studio)、[组件目录](packages/presets) 和 [Agent 接口](docs/AGENT.md)。开发者可克隆仓库，或下载 [预览版 5 的源码快照](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.5-GitHub-Source.zip) 及[配套校验值](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.5-GitHub-Source.zip.sha256)。解压到含有 `package.json` 的目录，按[源码工程](#源码工程)章节运行。
 
 ## 免费使用范围
 
-所有人均可免费使用，包括个人作品、客户项目和商业作品。可以修改组件并随作品交付必要代码。未经另行授权，不得单独转售或再分发软件、组件库、组件或源码，修改版也适用。第三方依赖和导入素材遵循各自的许可。
+- **可以**用在商业短片、接单项目、企业网站或应用里，也可以出售做好的作品。成品中可以包含集成的组件及交付所需的源代码。
+- **未经另行授权不得**把软件、组件库、单独的组件或源码拿去转售、做镜像或重新打包分发。修改后或免费赠送也适用。
+- 以上范围适用于本版自有内容。第三方依赖、字体和导入素材遵循各自许可。此前已合法取得的许可继续有效。
 
 [完整许可](./LICENSE) · [使用示例、历史授权与第三方声明](./docs/LICENSES.md)
 
@@ -33,7 +37,9 @@ Windows 版未签名。Mac 版未获 Apple Developer ID 签名或公证，尚待
 
 ### macOS 13 及以上
 
-当前 Mac 预览版为 `3.0.0-preview.3`。在苹果菜单 → 关于本机查看「芯片」或「处理器」。下载上表中对应的 ZIP，保留解压目录内的 `payload.zip` 原样。双击 `Install.command`，自检通过后应用会安装在 `~/Applications/VibeMotion.app`。首次打开后选「稍后再说」即可试用。本次发布提供 ZIP 安装包。
+在苹果菜单 → 关于本机查看「芯片」或「处理器」。M 系列选 Apple 芯片版，Intel 选 Intel 版。
+
+选择 **安装 ZIP** 时，请完整解压，保留目录内的 `payload.zip` 原样。双击 `Install.command`，自检通过后会装到 `~/Applications/VibeMotion.app`。首次打开可以先选「稍后再说」试用。选择适合自己芯片的文件即可。
 
 「VibeMotion → 检查导入与导出工具」会检测 Chrome、Edge、FFmpeg 和 ffprobe，可选择为缺失功能下载本机专用工具。菜单「打开数据目录」可访问作品，默认存放在 `~/Library/Application Support/VibeMotion/local`。
 

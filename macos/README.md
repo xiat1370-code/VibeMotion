@@ -8,21 +8,21 @@
 
 | 关于本机显示 | 对应安装文件 |
 | --- | --- |
-| 芯片为 Apple M 系列 | `VibeMotion-3.0.0-preview.5-macOS-arm64.zip` |
-| 处理器为 Intel | `VibeMotion-3.0.0-preview.5-macOS-x64.zip` |
+| 芯片为 Apple M 系列 | [arm64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-arm64.zip) |
+| 处理器为 Intel | [x64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-x64.zip) |
 
-从发布者提供的附件中选一种格式即可。GitHub 的 Code → Download ZIP 是开发源码。如果 Releases 里还没有安装文件，可以使用下方的源码启动方式。
+从[官方下载页](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5)按芯片选择一个文件。核对 [SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/SHA256SUMS.txt)。GitHub 的 Code → Download ZIP 提供开发用源码。
 
 ### 安装 ZIP
 
-1. 核对文件来源和 SHA-256。若收到同名的 .sha256 文件，在终端进入下载目录，运行 `shasum -a 256 -c VibeMotion-3.0.0-preview.5-macOS-arm64.zip.sha256`。Intel 将 arm64 改成 x64。校验值应和可信提供者给出的值一致。
+1. 在终端进入下载目录，运行 `shasum -a 256 VibeMotion-3.0.0-preview.5-macOS-arm64.zip`。Intel 将 arm64 改为 x64。将输出的摘要与上方官方校验表中同名文件逐位核对，校验不符请停止安装。
 2. 双击外层 ZIP。进入解压目录，保留 `Install.command`、`payload.zip` 和 README.txt 在一起。不要再解开内部压缩包。
 3. 双击 **Install.command**。终端会显示芯片检查、文件校验、组装应用、本地签名和启动自检的进度。自检通过后安装到 `~/Applications/VibeMotion.app` 并尝试打开。没有管理员权限也可以使用。预留约 2 GB 可用空间，导出素材所需空间另计。
 4. 工作台会显示 42 个组件。可先选择「稍后再说」，点「手绘划重点」修改文字，按空格播放，按 ⌘S 保存。关闭前会尝试保存草稿。
 
 ### DMG
 
-若收到同架构的 DMG，核对 SHA-256 后打开，将 VibeMotion 拖入「应用程序」。推出磁盘映像，再从「应用程序」打开。DMG 和 ZIP 对应的客户端共用同一份用户数据。建议只保留一个活动安装位置。
+如果发布页提供对应芯片的 DMG，核对 SHA-256 后打开，将 VibeMotion 拖入「应用程序」。推出磁盘映像，再从「应用程序」打开。DMG 和 ZIP 对应的客户端共用同一份用户数据。建议只保留一个活动安装位置。
 
 ### macOS 的安全提示
 
