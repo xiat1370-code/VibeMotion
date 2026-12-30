@@ -1,21 +1,36 @@
-MIT License
+VibeMotion 个人及商业项目免费使用许可 1.0
+VibeMotion Free Use License for Personal and Commercial Projects 1.0
 
 Copyright (c) 2026 xiat1370-code
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、适用范围
+本许可适用于本版本中由权利人拥有并以本许可提供的 VibeMotion 软件、源码、文档、示例和原创组件。源码公开可见，权利人保留未明确授予的权利。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、允许的用途
+任何个人或组织均可免费获取、安装、运行、阅读、学习和修改上述内容，用于自己的个人、内部或商业项目，包括为客户制作的项目。可以发布、交付、展示和销售使用它们制作的作品，包括视频、网页、应用和客户成品。为交付和运行作品，可以将集成在作品中的必要组件及其修改版、源码和运行代码随作品一起交付。作品无需展示 VibeMotion 署名，也无需支付使用费。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+三、禁止的用途
+未经权利人另行授权，不得单独转售或再分发软件、组件库、组件或源码的全部或部分，包括其修改版。不得通过改名、重新打包、附赠、制作模板包或资源合集等方式，把这些内容作为独立工具、代码或可复用素材提供给他人，免费提供也不例外。请分享官方仓库或下载链接。上述限制不影响第二条允许的作品交付。
+
+四、其他权利
+本许可不改变第三方软件、字体、素材或用户导入内容的权属与使用条件，不限制依据适用法律、托管平台条款或已取得的其他许可享有的权利。先前版本已有效授予的许可不因本许可而撤销。
+
+五、免责声明
+在法律允许的范围内，本软件和相关内容按现状提供，不附带明示或默示担保。权利人不对因使用或无法使用上述内容而引起的损失承担责任。
+
+English translation
+
+1. Scope
+This license covers the VibeMotion software, source, documentation, examples and original components owned by the copyright holder and provided under this license in this version. The source is publicly viewable. All rights not expressly granted are reserved.
+
+2. Permitted use
+Any person or organization may obtain, install, run, read, study and modify the covered materials free of charge for their own personal, internal or commercial projects, including client work. You may publish, deliver, display and sell the resulting works, including videos, websites, applications and client deliverables. You may deliver necessary components, modifications, source and runtime code integrated into those works for their delivery and operation. No VibeMotion on-screen credit or usage fee is required.
+
+3. Restrictions
+Without separate permission from the copyright holder, you may not separately resell or redistribute all or part of the software, component library, individual components or source code, including modified versions. You may not offer them to others as standalone tools, code or reusable assets, even free of charge, including by rebranding, repackaging, bundling, giving them away or assembling template packs or asset collections. Please share the official repository or download link. These restrictions do not limit delivery of works permitted in section 2.
+
+4. Other rights
+Third-party software, fonts, assets and user imports remain subject to their respective rights and terms. This license does not restrict rights under applicable law, the hosting platform's terms or other licenses you have received. Valid prior grants for earlier versions are not revoked.
+
+5. Disclaimer
+To the extent permitted by law, the materials are provided as is, without express or implied warranties. The copyright holder is not liable for loss arising from use of or inability to use the materials.

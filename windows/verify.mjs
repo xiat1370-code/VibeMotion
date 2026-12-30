@@ -95,8 +95,8 @@ try{
   ].join('\n')],app)
   const cliIds=JSON.parse(dc('app\\vibemotion.cmd',base,'list','--json')).map(x=>x.id)
   assert.deepEqual(cliIds.filter(x=>expectedIds.includes(x)).sort(),expectedIds)
-  const manifest=cli('info','ui.liquid-glass-card@1.1.1')
-  assert.equal(manifest.license,'MIT')
+  const manifest=cli('info','ui.liquid-glass-card@1.1.2')
+  assert.equal(manifest.license,'LicenseRef-VibeMotion-Free-Use-1.0')
   assert.equal(cli('info','ui.liquid-glass-card@1.1.0').version,'1.1.0')
   assert.equal(manifest.name,'液态玻璃')
   assert.equal(manifest.parameterSchema.refract.max>=128,true)
@@ -122,16 +122,16 @@ try{
   assert.equal(hits.length,30)
   assert.deepEqual(hits,await invoke('search_presets',{query:'上新',limit:100}))
   assert.ok(hits.every(p=>expectedIds.includes(p.id)))
-  const current=await invoke('get_preset',{id:'scene.chrome-knot',version:'1.0.1'})
-  assert.deepEqual(current,cli('info','scene.chrome-knot@1.0.1'))
+  const current=await invoke('get_preset',{id:'scene.chrome-knot',version:'1.0.2'})
+  assert.deepEqual(current,cli('info','scene.chrome-knot@1.0.2'))
   assert.equal(current.name,'镜面扭结')
   data.arrivals=hits.map(p=>p.id)
   ok('All 30 arrivals and a new 3D preset match between the packaged CLI and MCP')
-  const src=await invoke('export_preset',{id:'text.glyph-reveal',version:'1.1.1',params:{text:'朋友内测'},output_dir:'agent-'+tag})
+  const src=await invoke('export_preset',{id:'text.glyph-reveal',version:'1.1.2',params:{text:'朋友内测'},output_dir:'agent-'+tag})
   assert.ok(src.entry.startsWith(app+path.sep))
   const license=fs.readFileSync(path.join(base,'LICENSE.txt'),'utf8')
-  assert.match(license,/^MIT License/)
-  for(const file of ['licenses/VibeMotion.txt','presets/text.glyph-reveal@1.1.1/LICENSE.txt']){
+  assert.match(license,/^VibeMotion 个人及商业项目免费使用许可/)
+  for(const file of ['licenses/VibeMotion.txt','presets/text.glyph-reveal@1.1.2/LICENSE.txt']){
     assert.equal(fs.readFileSync(path.join(src.directory,file),'utf8'),license)
   }
   assert.ok(fs.readFileSync(path.join(src.directory,'vibemotion.js'),'utf8').includes(license))
@@ -330,7 +330,7 @@ try{
   // This is a reviewed, project-owned six-file fixture. Never register third-party input here.
   const packPath='local/inbox/fx.orbit-dot'
   const pack=path.join(app,packPath)
-  const pin='efa9bcf6e8e62eeda523daa85aca406b91d11703de378a870418c8687d474b94'
+  const pin='dac9d0476e0515ea8f8586ce9e5031686e1bf88609308ee226de754dfbca981e'
   if(!fs.existsSync(pack))fs.cpSync(path.join(root,'examples','fx.orbit-dot'),pack,{recursive:true,force:false,errorOnExist:true})
   const validated=await invoke('validate_preset',{path:packPath})
   assert.equal(validated.executed,false)

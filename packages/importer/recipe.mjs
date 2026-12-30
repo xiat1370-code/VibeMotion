@@ -91,7 +91,7 @@ const tune=z.record(z.string().max(30),z.strictObject({label:text(36).optional()
 export const details=z.strictObject({
   name:text(50),category:z.enum(['text','ui','fx','scene']),id:id.optional(),version:version.default('1.0.0'),
   tags:z.array(text(28)).max(14).default([]),folder:z.string().trim().max(48).default(''),notes:z.string().trim().max(500).default(''),
-  fields:tune.default({}),license:z.enum(['LicenseRef-Project','MIT','Apache-2.0','ISC','BSD-3-Clause']).default('LicenseRef-Project')
+  fields:tune.default({}),license:z.enum(['LicenseRef-Project','MIT','Apache-2.0','ISC','BSD-3-Clause','LicenseRef-VibeMotion-Free-Use-1.0']).default('LicenseRef-Project')
 })
 function vectorCode(model){
   // Quotes in data are JSON-escaped. Also escape characters significant to

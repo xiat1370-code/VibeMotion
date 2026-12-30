@@ -9,7 +9,7 @@
   "renderer": "canvas2d",
   "entry": "index.mjs",
   "dependencies": {},
-  "license": "MIT",
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
   "compatibility": ["Canvas 2D", "ES2022"],
   "assets": [],
   "fonts": ["无字形"],

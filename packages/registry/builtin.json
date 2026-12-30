@@ -270,213 +270,213 @@
     "dir": "packages/presets/scene.product-window"
   },
   {
-    "key": "text.particle-deconstruct@1.1.1",
-    "sha256": "ab594758fa59b4576f8cde2158365a85d7aec9d2ae9a23b90dcc5271ff26bbd7",
-    "dir": "packages/presets/text.particle-deconstruct@1.1.1"
+    "key": "text.particle-deconstruct@1.1.2",
+    "sha256": "86eb16d52311a8426739a6e84c6369a9bdb8ad5ffdd2011f85792bd125510237",
+    "dir": "packages/presets/text.particle-deconstruct@1.1.2"
   },
   {
-    "key": "text.glyph-reveal@1.1.1",
-    "sha256": "0c5ef45e3344a4008f6704f289636415ad1735178d24b1045c0bb7afe63bb2ba",
-    "dir": "packages/presets/text.glyph-reveal@1.1.1"
+    "key": "text.glyph-reveal@1.1.2",
+    "sha256": "bdbd7537c9d9a5cdc6e027e1e67331d797b481fa97cc96b9f71fd15461a6016c",
+    "dir": "packages/presets/text.glyph-reveal@1.1.2"
   },
   {
-    "key": "fx.energy-beam@1.1.1",
-    "sha256": "2ede6534072861984433d690153df9938b472d4f91eaac14286effcb3c3ab88e",
-    "dir": "packages/presets/fx.energy-beam@1.1.1"
+    "key": "fx.energy-beam@1.1.2",
+    "sha256": "4d50cc325e452ceb4d100bb6e4da4d158b9433c9b7343b9d96e2cb2f9b5afa10",
+    "dir": "packages/presets/fx.energy-beam@1.1.2"
   },
   {
-    "key": "ui.liquid-glass-card@1.1.1",
-    "sha256": "221e340a073f53a90767321bd2d429dd6d2d557f6f1c6a55dbc30558180bb55c",
-    "dir": "packages/presets/ui.liquid-glass-card@1.1.1"
+    "key": "ui.liquid-glass-card@1.1.2",
+    "sha256": "79dd4b8ba0fc90141ee5731546374f1189cd6504053a69a238a5d66a1521a9d0",
+    "dir": "packages/presets/ui.liquid-glass-card@1.1.2"
   },
   {
-    "key": "scene.product-orbit@1.1.1",
-    "sha256": "80dbedf9be7af058e444edb5127fd7317a1e879c165e3c1699ed2e2ccf5cc558",
-    "dir": "packages/presets/scene.product-orbit@1.1.1"
+    "key": "scene.product-orbit@1.1.2",
+    "sha256": "2f8e5e0cd50b1ed990d5bc32706585a2b1fe337500c57b082a00a7cb3684c157",
+    "dir": "packages/presets/scene.product-orbit@1.1.2"
   },
   {
-    "key": "text.kinetic-typeset@1.1.1",
-    "sha256": "aef55fb0412da04626f5ffddbe06b75dae0f9a83bb974bc757220696a9a9fae4",
-    "dir": "packages/presets/text.kinetic-typeset@1.1.1"
+    "key": "text.kinetic-typeset@1.1.2",
+    "sha256": "903bbcc540b7e4485e523df7a4f0a79d2b5a797ea8b3164fd011a68b1af8f756",
+    "dir": "packages/presets/text.kinetic-typeset@1.1.2"
   },
   {
-    "key": "fx.luminous-rings@1.1.1",
-    "sha256": "d014122d836721397c46e35981702b876bc20b8d92be463b903b68ae81bbff18",
-    "dir": "packages/presets/fx.luminous-rings@1.1.1"
+    "key": "fx.luminous-rings@1.1.2",
+    "sha256": "3b6f9700f223a61e767e55b1db43433477119ad5d536a84bcad712f272faeac8",
+    "dir": "packages/presets/fx.luminous-rings@1.1.2"
   },
   {
-    "key": "ui.magnetic-button@1.1.1",
-    "sha256": "fb4efa7bc6e416152e9b1491e1b8a0715d79cd188b6eab494bcc0f2c699aaffb",
-    "dir": "packages/presets/ui.magnetic-button@1.1.1"
+    "key": "ui.magnetic-button@1.1.2",
+    "sha256": "5fb3c14c8da40084958be4fa13a5b1731f5c571d968664c64aef2c32e531bb94",
+    "dir": "packages/presets/ui.magnetic-button@1.1.2"
   },
   {
-    "key": "text.numeric-counter@1.1.1",
-    "sha256": "93bdcdcf981323bcb6c332228af351364c87a718e281749b8b6bf9674f27bf01",
-    "dir": "packages/presets/text.numeric-counter@1.1.1"
+    "key": "text.numeric-counter@1.1.2",
+    "sha256": "0fdf091d73fff5a4cf7849eecc1bf549d7ddb2b989d7706103cbc2f789827972",
+    "dir": "packages/presets/text.numeric-counter@1.1.2"
   },
   {
-    "key": "fx.particle-flow@1.1.1",
-    "sha256": "345e1473a6546710d7d851e3b3d8e9e5cd3d75f4a97ad394a7019bddc6d46c87",
-    "dir": "packages/presets/fx.particle-flow@1.1.1"
+    "key": "fx.particle-flow@1.1.2",
+    "sha256": "78085088fc283541b4091c96023bf1c2d86e101af12d23ba4ab0e45c24d3a759",
+    "dir": "packages/presets/fx.particle-flow@1.1.2"
   },
   {
-    "key": "ui.depth-hover-card@1.1.1",
-    "sha256": "4c9662089cea391f99a972ac6768d817bda9b8d56cce947853432c33227797e7",
-    "dir": "packages/presets/ui.depth-hover-card@1.1.1"
+    "key": "ui.depth-hover-card@1.1.2",
+    "sha256": "745d7f25259c89a8e6b472ebe2e7be92b5f8d961831564ded6f77f0c55ae42f8",
+    "dir": "packages/presets/ui.depth-hover-card@1.1.2"
   },
   {
-    "key": "scene.scroll-reveal@1.1.1",
-    "sha256": "27d627169f0c7716d7e6a7c00d3bccd4ab88e3e2cde844a548fbda0cb32a78b6",
-    "dir": "packages/presets/scene.scroll-reveal@1.1.1"
+    "key": "scene.scroll-reveal@1.1.2",
+    "sha256": "f7c256fefcd2d63179e7941b565abc78c4db13fdbb9a63cae014d609a7d85211",
+    "dir": "packages/presets/scene.scroll-reveal@1.1.2"
   },
   {
-    "key": "text.split-flap@1.0.1",
-    "sha256": "b6ad20d57acd7b803a2baa9c911c9497d589d1d0adfce40f4e71c36787dd448d",
-    "dir": "packages/presets/text.split-flap@1.0.1"
+    "key": "text.split-flap@1.0.2",
+    "sha256": "70975b8b13c0a38e349f5fdc59144070cd19f93022191e0875856ed66d4f0b8f",
+    "dir": "packages/presets/text.split-flap@1.0.2"
   },
   {
-    "key": "text.ribbon-type@1.0.1",
-    "sha256": "f45a34395538dac16354b108c9372a93027f3b4f731b712737bd5fc8ef31745f",
-    "dir": "packages/presets/text.ribbon-type@1.0.1"
+    "key": "text.ribbon-type@1.0.2",
+    "sha256": "6caca4df3b80d3494fea96808d9f45f9850985e119ea97a5c4fbb975cb2698ab",
+    "dir": "packages/presets/text.ribbon-type@1.0.2"
   },
   {
-    "key": "text.signal-decode@1.0.1",
-    "sha256": "78df187a3e518ec28afed4bd6364413397e43f17a12fbcb9f75fb6d361a949dc",
-    "dir": "packages/presets/text.signal-decode@1.0.1"
+    "key": "text.signal-decode@1.0.2",
+    "sha256": "c4296aec83371a28d28da81bc1e9c8edc80deac01272ae1c2283f938dd2ae798",
+    "dir": "packages/presets/text.signal-decode@1.0.2"
   },
   {
-    "key": "text.neon-trace@1.0.1",
-    "sha256": "5cff79a68c8f8d4c32756f0cd56a1da4a095b391c66036f16495e2fe7bdce928",
-    "dir": "packages/presets/text.neon-trace@1.0.1"
+    "key": "text.neon-trace@1.0.2",
+    "sha256": "329e489458539f471fe081fcc8d2b62a700f7a59d0cb4ee53e8a2f66db5c116a",
+    "dir": "packages/presets/text.neon-trace@1.0.2"
   },
   {
-    "key": "text.marker-swipe@1.0.1",
-    "sha256": "f940d3effa211a4047f74115e7838ebfd874886038276f9c7a2a8943c484e759",
-    "dir": "packages/presets/text.marker-swipe@1.0.1"
+    "key": "text.marker-swipe@1.0.2",
+    "sha256": "cf38703d2d0e96162027fda695a709aec362f89e4b70a2fd279ba238342df9b3",
+    "dir": "packages/presets/text.marker-swipe@1.0.2"
   },
   {
-    "key": "text.wave-slice@1.0.1",
-    "sha256": "f2a4ff9c0af132986eb808f1a54e36399500308ed9809b2e046b9ac057063630",
-    "dir": "packages/presets/text.wave-slice@1.0.1"
+    "key": "text.wave-slice@1.0.2",
+    "sha256": "90b630104d58d6e31b935de07822604127df218eb04fecddeb0d8ea918e92c89",
+    "dir": "packages/presets/text.wave-slice@1.0.2"
   },
   {
-    "key": "text.name-strap@1.0.1",
-    "sha256": "26f3bfe7ecdbc2d5baf427c81a3e10f4c99ca36e224e18539951e06d19e4b3ad",
-    "dir": "packages/presets/text.name-strap@1.0.1"
+    "key": "text.name-strap@1.0.2",
+    "sha256": "9afa15eaa1eaed7fdb865344fb0a70285100170be8c45d50585ca2e5b7aa8131",
+    "dir": "packages/presets/text.name-strap@1.0.2"
   },
   {
-    "key": "text.color-extrude@1.0.1",
-    "sha256": "f48c0fa2f2a72abd9fd2e9b3e60a8430c499e46a9f2c686861429ce625d6849d",
-    "dir": "packages/presets/text.color-extrude@1.0.1"
+    "key": "text.color-extrude@1.0.2",
+    "sha256": "4285107561c25c27a801eb38b3e5955d48f648d96849ce73fcfd377bba4883f1",
+    "dir": "packages/presets/text.color-extrude@1.0.2"
   },
   {
-    "key": "ui.voice-capsule@1.0.1",
-    "sha256": "ff5bf4067626f09b76aa13d64d7ce8fbf29894d15b0dcd4053ebb1b84d34247b",
-    "dir": "packages/presets/ui.voice-capsule@1.0.1"
+    "key": "ui.voice-capsule@1.0.2",
+    "sha256": "a923f4f4f06e8271df68089b4db901bdc5a349b32254e8ee18959f37475aa8a5",
+    "dir": "packages/presets/ui.voice-capsule@1.0.2"
   },
   {
-    "key": "ui.day-switch@1.0.1",
-    "sha256": "5681e135b33d194df55cbbbcda1a051d3f45084b0a2cf58c7d088cfee6c7bee1",
-    "dir": "packages/presets/ui.day-switch@1.0.1"
+    "key": "ui.day-switch@1.0.2",
+    "sha256": "633b98934f5f1e833b0290be34d1af8e5258e88ef9f308683b9a4006f091d050",
+    "dir": "packages/presets/ui.day-switch@1.0.2"
   },
   {
-    "key": "ui.notice-stack@1.0.1",
-    "sha256": "8bcecfc66411492471b83c3db0542ea0a77a14386dc020292b6bac8c6d04f62c",
-    "dir": "packages/presets/ui.notice-stack@1.0.1"
+    "key": "ui.notice-stack@1.0.2",
+    "sha256": "30f610cf578fa48c25bff31c162f2ba7afac026a773a720d8efdf711b7366aae",
+    "dir": "packages/presets/ui.notice-stack@1.0.2"
   },
   {
-    "key": "ui.progress-dial@1.0.1",
-    "sha256": "b84e459d2c4ccf1d381f39bdbcee5973c63f998c341a82079da9c148b989c220",
-    "dir": "packages/presets/ui.progress-dial@1.0.1"
+    "key": "ui.progress-dial@1.0.2",
+    "sha256": "1f303ddcba19736c9e3a1f9a241db305c684708b4d9e238ac8857fb8fe1b215e",
+    "dir": "packages/presets/ui.progress-dial@1.0.2"
   },
   {
-    "key": "ui.hover-dock@1.0.1",
-    "sha256": "0dcd211c9a952a5e3b80e7c6d03d4bedc099060ffe051cd91be57fd957c02331",
-    "dir": "packages/presets/ui.hover-dock@1.0.1"
+    "key": "ui.hover-dock@1.0.2",
+    "sha256": "758ecc053fb681a2a0a7518a7a637091376e79a6d24415b5066c96ba2fa84121",
+    "dir": "packages/presets/ui.hover-dock@1.0.2"
   },
   {
-    "key": "ui.type-loupe@1.0.1",
-    "sha256": "dbf2e7e19fa0995483c28f4f9408ccf9f6794653d2be06c5aaf27a4bbace2dea",
-    "dir": "packages/presets/ui.type-loupe@1.0.1"
+    "key": "ui.type-loupe@1.0.2",
+    "sha256": "fae517f37098c5c4f5fbdf65c5ad58915af15ab4178d88d8d5b23101205e2643",
+    "dir": "packages/presets/ui.type-loupe@1.0.2"
   },
   {
-    "key": "ui.paper-send@1.0.1",
-    "sha256": "4bbc729996904d8ad6588e5c72534d62de8e2973344edaf3067774e68f47fd76",
-    "dir": "packages/presets/ui.paper-send@1.0.1"
+    "key": "ui.paper-send@1.0.2",
+    "sha256": "f6f68a786224c44d5e490b2bccf9a6ce76d77f8e0c933785e5c2370d695c2b71",
+    "dir": "packages/presets/ui.paper-send@1.0.2"
   },
   {
-    "key": "fx.aurora-veil@1.0.1",
-    "sha256": "92f23178936a77cbb91a448589f53c336454396cc3d6972ee452cfec5dd9e739",
-    "dir": "packages/presets/fx.aurora-veil@1.0.1"
+    "key": "fx.aurora-veil@1.0.2",
+    "sha256": "6446f9aa1ee52ee6d57300cf6ee5707eb83ba7f8be2a5759928d52530ca3353a",
+    "dir": "packages/presets/fx.aurora-veil@1.0.2"
   },
   {
-    "key": "fx.spectrum-prism@1.0.1",
-    "sha256": "62ae7ed1b2f19051c2d9bb12919997d4f9cde3b1f8804fb71dfbb7d7be27ebbf",
-    "dir": "packages/presets/fx.spectrum-prism@1.0.1"
+    "key": "fx.spectrum-prism@1.0.2",
+    "sha256": "b5668e1c5169a89ffacc8d0c8e532f5e3235ac9c5898c304ccc738ad7ad53558",
+    "dir": "packages/presets/fx.spectrum-prism@1.0.2"
   },
   {
-    "key": "fx.firework-bloom@1.0.1",
-    "sha256": "d701b5c1a2cb1bf9166e4b13d08ac4ac0ee0fec4a315e9c809359c7918e4341c",
-    "dir": "packages/presets/fx.firework-bloom@1.0.1"
+    "key": "fx.firework-bloom@1.0.2",
+    "sha256": "5c8b93f6d8214c747c31d4e89a4934520549fa2d38dc55d48d858b65cecbffc9",
+    "dir": "packages/presets/fx.firework-bloom@1.0.2"
   },
   {
-    "key": "fx.ridge-grid@1.0.1",
-    "sha256": "6c8caccb05f1582f511612e434b82345ca6382c186a9763f9cdda54ccedcff33",
-    "dir": "packages/presets/fx.ridge-grid@1.0.1"
+    "key": "fx.ridge-grid@1.0.2",
+    "sha256": "d34dd61cb069934cd756e674191eef39232f6717a3007c09e3d9677aa14abdea",
+    "dir": "packages/presets/fx.ridge-grid@1.0.2"
   },
   {
-    "key": "fx.warp-field@1.0.1",
-    "sha256": "c4a84a3bc940c56cbd955892d785b31ef94303d25813d1978978bce9c0786938",
-    "dir": "packages/presets/fx.warp-field@1.0.1"
+    "key": "fx.warp-field@1.0.2",
+    "sha256": "40cf2b4ec664142038e07d03357fff8a6ed80698be8bd17cac4066618503d952",
+    "dir": "packages/presets/fx.warp-field@1.0.2"
   },
   {
-    "key": "fx.liquid-pearl@1.0.1",
-    "sha256": "654af07905f283b015ad484ec50b751721c4a63554c44babf92567c38f443a89",
-    "dir": "packages/presets/fx.liquid-pearl@1.0.1"
+    "key": "fx.liquid-pearl@1.0.2",
+    "sha256": "98e4f26acb9eb16d449a488ae8604e38192bf76b52b9f0050c3cc1fe3456cabd",
+    "dir": "packages/presets/fx.liquid-pearl@1.0.2"
   },
   {
-    "key": "fx.lens-flare@1.0.1",
-    "sha256": "ea39bfe3fbdebda2333367941a1a404e1ac52a4e8bd5c77bccd4e73916531015",
-    "dir": "packages/presets/fx.lens-flare@1.0.1"
+    "key": "fx.lens-flare@1.0.2",
+    "sha256": "ab1ebf24eead806103658b1b66c3a4fad43f2945e8ad694f01fbc5568ec0c816",
+    "dir": "packages/presets/fx.lens-flare@1.0.2"
   },
   {
-    "key": "fx.confetti-fall@1.0.1",
-    "sha256": "c3db273d2b662bbba1f49961d4633e94715227a8e7aa631df586b8403e0e6784",
-    "dir": "packages/presets/fx.confetti-fall@1.0.1"
+    "key": "fx.confetti-fall@1.0.2",
+    "sha256": "2b6f8efba1a1bfc0da456de9e10e8b5f009e68e6e0893ff6e065ddf9e5c54f44",
+    "dir": "packages/presets/fx.confetti-fall@1.0.2"
   },
   {
-    "key": "scene.vinyl-sleeve@1.0.1",
-    "sha256": "74eb83b16bc736119da56fcbf94e2f2b8e8c8ab14ca00615fa81d1d846ebabdf",
-    "dir": "packages/presets/scene.vinyl-sleeve@1.0.1"
+    "key": "scene.vinyl-sleeve@1.0.2",
+    "sha256": "38a8b1ef3cdbd6f9fa04567fe51f4096394f5859654da1c1faf4a5cb3014e99a",
+    "dir": "packages/presets/scene.vinyl-sleeve@1.0.2"
   },
   {
-    "key": "scene.sunset-pass@1.0.1",
-    "sha256": "7e95e7e0e827f90d90f47fbaf7937b45a67fd4f5aa625c007dfa5f78e750c32c",
-    "dir": "packages/presets/scene.sunset-pass@1.0.1"
+    "key": "scene.sunset-pass@1.0.2",
+    "sha256": "9cb85d17e9edc3c4ed8e24128fdd4b4d974b677a4eb31db051d34abc5105ca1a",
+    "dir": "packages/presets/scene.sunset-pass@1.0.2"
   },
   {
-    "key": "scene.lunar-atlas@1.0.1",
-    "sha256": "753969cbe7e152ef959a5b6d0e54541fd77be53a241f92e612061c72412927be",
-    "dir": "packages/presets/scene.lunar-atlas@1.0.1"
+    "key": "scene.lunar-atlas@1.0.2",
+    "sha256": "a401a167ac74ad87ee816f5005aac675850740e88a6f099507c6072c58281623",
+    "dir": "packages/presets/scene.lunar-atlas@1.0.2"
   },
   {
-    "key": "scene.flight-path@1.0.1",
-    "sha256": "d991289dee572ddb04e333d28a5f3de94b056f5a4efacb99a1dcdd6f31407501",
-    "dir": "packages/presets/scene.flight-path@1.0.1"
+    "key": "scene.flight-path@1.0.2",
+    "sha256": "09da7b1b844388e1584f84f15e9cb6d10daab3788d1a77c7a3757a212f6a4ffa",
+    "dir": "packages/presets/scene.flight-path@1.0.2"
   },
   {
-    "key": "scene.petal-clock@1.0.1",
-    "sha256": "f07c44e2f153c71034925c111aad3fed93339da9dfbb97f240dd19c835f386be",
-    "dir": "packages/presets/scene.petal-clock@1.0.1"
+    "key": "scene.petal-clock@1.0.2",
+    "sha256": "21e9f4c7129e53efb3336b0f4eb897f762a0a6d98785c3a51a2807a3fb512a85",
+    "dir": "packages/presets/scene.petal-clock@1.0.2"
   },
   {
-    "key": "scene.chrome-knot@1.0.1",
-    "sha256": "21de8bfc0210edb1b15e3ad9e3726d1af8fc2e3558c791b35b550face0ed8e1a",
-    "dir": "packages/presets/scene.chrome-knot@1.0.1"
+    "key": "scene.chrome-knot@1.0.2",
+    "sha256": "5ef4d2d4ad0f3806e31bba31845d8a570ce1da45c4ed542114099074d23dd7e7",
+    "dir": "packages/presets/scene.chrome-knot@1.0.2"
   },
   {
-    "key": "scene.product-window@1.0.1",
-    "sha256": "276d12744232504c0d553b8ebdc635c103a4339092593cdbe2d4131ea13a547a",
-    "dir": "packages/presets/scene.product-window@1.0.1"
+    "key": "scene.product-window@1.0.2",
+    "sha256": "0e5f4089e5b9405438e0a41822471b38d8672df154fd165b9b9754825faefd8d",
+    "dir": "packages/presets/scene.product-window@1.0.2"
   }
 ]

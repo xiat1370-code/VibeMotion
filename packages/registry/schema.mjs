@@ -49,7 +49,7 @@ export const manifestSchema=z.strictObject({
   tags:z.strictObject({usage:tags,style:tags,trigger:tags,stack:tags,keywords:tags}),
   renderer:z.enum(['canvas2d','webgl2','three']),entry:z.literal('index.mjs'),
   dependencies:z.strictObject({three:z.literal('0.188.0').optional()}),
-  license:z.enum(['MIT','Apache-2.0','ISC','BSD-3-Clause','LicenseRef-Project']),
+  license:z.enum(['MIT','Apache-2.0','ISC','BSD-3-Clause','LicenseRef-Project','LicenseRef-VibeMotion-Free-Use-1.0']),
   compatibility:tags,assets:z.array(label),fonts:tags,
   parameterSchema:z.record(paramName,param),supportedTriggers:z.array(trigger).min(1),
   defaultDuration:duration,fps,seed,supportsAlpha:z.boolean(),requiresBackdrop:z.boolean(),

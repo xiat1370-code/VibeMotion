@@ -1,0 +1,256 @@
+{
+  "protocol": 1,
+  "id": "ui.paper-send",
+  "version": "1.0.2",
+  "name": "纸飞机发送",
+  "description": "纸飞机从按钮出发，沿弧线翻转飞走，留下虚线航迹。按钮缩为圆形，勾线描完后回到原位。",
+  "category": "ui",
+  "tags": {
+    "usage": [
+      "按钮",
+      "状态",
+      "交互"
+    ],
+    "style": [
+      "简约",
+      "轻快"
+    ],
+    "trigger": [
+      "time",
+      "click",
+      "hover"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "发送",
+      "完成",
+      "消息",
+      "飞机",
+      "提交",
+      "反馈",
+      "send",
+      "submit",
+      "arrow",
+      "paper",
+      "plane",
+      "success",
+      "button"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "按钮文字",
+      "default": "Send",
+      "maxLength": 22,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 76,
+      "min": 32,
+      "max": 99,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "width": {
+      "type": "number",
+      "label": "按钮宽度",
+      "default": 505,
+      "min": 365,
+      "max": 682,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "height": {
+      "type": "number",
+      "label": "按钮高度",
+      "default": 163,
+      "min": 125,
+      "max": 200,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "base": {
+      "type": "color",
+      "label": "按钮颜色",
+      "default": "#537BFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "ink": {
+      "type": "color",
+      "label": "字面与机翼",
+      "default": "#FAFCFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "success": {
+      "type": "color",
+      "label": "完成颜色",
+      "default": "#30D7B4",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "arc": {
+      "type": "number",
+      "label": "飞行高度",
+      "default": 239,
+      "min": 112,
+      "max": 306,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "wing": {
+      "type": "number",
+      "label": "飞机尺寸",
+      "default": 83,
+      "min": 52,
+      "max": 119,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "trail": {
+      "type": "boolean",
+      "label": "虚线航迹",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "duration": {
+      "type": "number",
+      "label": "飞行时长占比",
+      "default": 38,
+      "min": 24,
+      "max": 46,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "swing": {
+      "type": "number",
+      "label": "机翼摆角",
+      "default": 15,
+      "min": 0,
+      "max": 38,
+      "step": 1,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time",
+    "click",
+    "hover"
+  ],
+  "defaultDuration": 3.8,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "组件只展示反馈动画。网页中实际提交行为由使用方处理，组件不会发送消息。"
+  ],
+  "exampleParams": {
+    "text": "送出",
+    "base": "#AB62FF",
+    "success": "#EF82BE"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.56,
+    "background": "#0B1630",
+    "zoom": 1.1
+  },
+  "inputs": []
+}

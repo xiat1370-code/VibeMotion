@@ -1,0 +1,261 @@
+{
+  "protocol": 1,
+  "id": "text.ribbon-type",
+  "version": "1.0.2",
+  "name": "环形字带",
+  "description": "文字围绕倾斜的椭圆带滚动，前后分层，边缘按透视收窄，带身随旋转上下起伏。",
+  "category": "text",
+  "tags": {
+    "usage": [
+      "标题",
+      "片头",
+      "循环"
+    ],
+    "style": [
+      "立体",
+      "潮流"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "环绕",
+      "文字",
+      "丝带",
+      "球场",
+      "旋转",
+      "轨道",
+      "圆环",
+      "跑马灯",
+      "orbital",
+      "type",
+      "loop",
+      "scrolling",
+      "marquee",
+      "ribbon"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "文字",
+      "default": "STUDIO ✳ MOTION",
+      "maxLength": 30,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 101,
+      "min": 24,
+      "max": 139,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 700,
+      "min": 400,
+      "max": 700,
+      "step": 50,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "字面颜色",
+      "default": "#25124B",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "band": {
+      "type": "color",
+      "label": "正面带色",
+      "default": "#CAB3FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "back": {
+      "type": "color",
+      "label": "背面带色",
+      "default": "#6947BA",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "edge": {
+      "type": "color",
+      "label": "滚边颜色",
+      "default": "#F0E5FF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "height": {
+      "type": "number",
+      "label": "带宽",
+      "default": 146,
+      "min": 96,
+      "max": 175,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "radius": {
+      "type": "number",
+      "label": "长半径",
+      "default": 424,
+      "min": 270,
+      "max": 490,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "slope": {
+      "type": "number",
+      "label": "倾斜角",
+      "default": -9,
+      "min": -22,
+      "max": 22,
+      "step": 1,
+      "unit": "°",
+      "group": "外观",
+      "animatable": true
+    },
+    "wave": {
+      "type": "number",
+      "label": "起伏高度",
+      "default": 46,
+      "min": 0,
+      "max": 75,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "copies": {
+      "type": "number",
+      "label": "重复段数",
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "unit": "段",
+      "group": "运动",
+      "animatable": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "反向滚动",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "背面的字形像印在薄带背面一样反向。每段文字会自动适配可用弧长，尺寸过大时自动缩小。"
+  ],
+  "exampleParams": {
+    "text": "来点动感 ✳",
+    "band": "#FBB3DE",
+    "copies": 4
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.21,
+    "background": "#140F27",
+    "zoom": 1
+  },
+  "inputs": []
+}

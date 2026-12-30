@@ -1,0 +1,386 @@
+{
+  "protocol": 1,
+  "id": "text.numeric-counter",
+  "version": "1.1.2",
+  "name": "数字里程表",
+  "description": "每一位数字独立滚动、进位并归位，支持货币、百分比和小数。",
+  "category": "text",
+  "tags": {
+    "usage": [
+      "数据",
+      "片头",
+      "仪表"
+    ],
+    "style": [
+      "数据",
+      "复古",
+      "极简"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "计数",
+      "里程表",
+      "金额",
+      "增长率",
+      "数据",
+      "数字",
+      "滚动",
+      "翻牌",
+      "counter",
+      "odometer",
+      "numeric",
+      "ticker",
+      "rolling",
+      "data",
+      "statistics"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "from": {
+      "type": "number",
+      "label": "起始值",
+      "default": 0,
+      "min": -9999999,
+      "max": 9999999,
+      "step": 0.01,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "to": {
+      "type": "number",
+      "label": "目标值",
+      "default": 98.6,
+      "min": -9999999,
+      "max": 9999999,
+      "step": 0.01,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "decimals": {
+      "type": "number",
+      "label": "小数位",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "unit": "位",
+      "group": "内容",
+      "animatable": true
+    },
+    "prefix": {
+      "label": "前缀",
+      "allowEmpty": true,
+      "default": "",
+      "maxLength": 10,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "suffix": {
+      "label": "后缀",
+      "allowEmpty": true,
+      "default": "%",
+      "maxLength": 10,
+      "group": "内容",
+      "type": "text",
+      "animatable": false,
+      "unit": ""
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "space",
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ],
+      "group": "内容",
+      "unit": "",
+      "animatable": false
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 226,
+      "min": 48,
+      "max": 350,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "数字颜色",
+      "default": "#FFCE73",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "accent": {
+      "type": "color",
+      "label": "分隔线",
+      "default": "#B48345",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "tiles": {
+      "type": "boolean",
+      "label": "分格底板",
+      "default": true,
+      "group": "外观",
+      "animatable": false,
+      "unit": ""
+    },
+    "thousands": {
+      "type": "boolean",
+      "label": "千分位",
+      "default": true,
+      "group": "外观",
+      "animatable": false,
+      "unit": ""
+    },
+    "direction": {
+      "type": "select",
+      "label": "滚动方向",
+      "default": "up",
+      "options": [
+        {
+          "value": "up",
+          "label": "向上"
+        },
+        {
+          "value": "down",
+          "label": "向下"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "speed": {
+      "type": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    },
+    "easing": {
+      "type": "select",
+      "label": "缓动",
+      "default": "out",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ],
+      "group": "运动",
+      "unit": "",
+      "animatable": false
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 650,
+      "min": 300,
+      "max": 700,
+      "step": 50,
+      "group": "内容",
+      "unit": "",
+      "animatable": true
+    },
+    "tracking": {
+      "type": "number",
+      "label": "字间距",
+      "default": 0,
+      "min": -12,
+      "max": 50,
+      "step": 1,
+      "group": "内容",
+      "unit": "px",
+      "animatable": true
+    },
+    "gradient": {
+      "type": "boolean",
+      "label": "渐变填充",
+      "default": false,
+      "group": "文字效果",
+      "unit": "",
+      "animatable": false
+    },
+    "endColor": {
+      "type": "color",
+      "label": "渐变末色",
+      "default": "#9074ff",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "outline": {
+      "type": "number",
+      "label": "描边",
+      "default": 0,
+      "min": 0,
+      "max": 14,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "outlineColor": {
+      "type": "color",
+      "label": "描边颜色",
+      "default": "#7351cf",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "shadow": {
+      "type": "number",
+      "label": "阴影",
+      "default": 0,
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "shadowColor": {
+      "type": "color",
+      "label": "阴影颜色",
+      "default": "#311c65",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    },
+    "glow": {
+      "type": "number",
+      "label": "发光",
+      "default": 0,
+      "min": 0,
+      "max": 36,
+      "step": 1,
+      "group": "文字效果",
+      "unit": "px",
+      "animatable": true
+    },
+    "glowColor": {
+      "type": "color",
+      "label": "发光颜色",
+      "default": "#a892ff",
+      "group": "文字效果",
+      "unit": "",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 3,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "小数位决定显示精度。数值输入精度为 0.01，第三位可显示补零。"
+  ],
+  "exampleParams": {
+    "from": 1000,
+    "to": 2578.46,
+    "prefix": "¥",
+    "suffix": "",
+    "decimals": 2
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.62,
+    "background": "#1B160E",
+    "zoom": 1.08
+  },
+  "inputs": []
+}

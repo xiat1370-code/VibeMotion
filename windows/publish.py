@@ -54,7 +54,7 @@ def publish(folder):
         receipt=read_json(root/'reports/v3-starter.json')
         starter=read_json(example)
         assert receipt['passed'] and starter['format']=='VibeMotion.Project' and not starter['packages']
-        assert list(starter['versions'])==['ui.liquid-glass-card@1.1.1']
+        assert list(starter['versions'])==['ui.liquid-glass-card@1.1.2']
         assert starter['project']['assets']['backdrop']['license']=='generated'
         put(release/example.name,example.read_bytes())
         exported.append(example.name)

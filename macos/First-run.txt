@@ -14,7 +14,7 @@ https://support.apple.com/zh-cn/102445
 作品  ~/Library/Application Support/VibeMotion/local
 在 Finder 按 Command + Shift + G 可直接前往以上路径。
 
-VibeMotion 自有源码、示例和内置原创组件按 MIT 许可开源，允许商用、修改和再分发，须保留版权和许可声明。此授权也适用于保留原始指纹的旧版内置组件。第三方工具、字体和导入素材遵循各自的许可。
+所有人均可免费使用，包括个人作品、客户项目和商业作品。可以修改组件并随作品交付必要代码。未经另行授权，不得单独转售或再分发软件、组件库、组件或源码，修改版也适用。第三方依赖和导入素材遵循各自的许可。
 https://github.com/xiat1370-code/VibeMotion/blob/main/LICENSE
 
 如果是从 GitHub 下载的源码，请看项目的 macos/README.md。源码 ZIP 和此安装包用途不同。

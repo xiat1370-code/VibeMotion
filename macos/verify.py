@@ -92,14 +92,14 @@ def inspect_app(z,arch):
     for asset in re.findall(r'["\']/(assets/[^"\']+)["\']',html):
         require(DATA+'dist/'+asset in paths,asset)
     license_text=z.read(DATA+'LICENSE')
-    require(license_text.startswith(b'MIT License') and license_text==z.read(DATA+'packages/exporter/LICENSE.txt'),'应用或源码导出许可缺失')
+    require(license_text.startswith('VibeMotion 个人及商业项目免费使用许可'.encode()) and license_text==z.read(DATA+'packages/exporter/LICENSE.txt'),'应用或源码导出许可缺失')
     chosen=json.loads(z.read(DATA+'packages/registry/builtin.json'))
     for entry in chosen:
         folder=DATA+entry['dir']+'/'
         files={n[len(folder):]:z.read(n).decode() for n in sorted(paths) if n.startswith(folder)}
         require(len(files)==6,entry['key'])
-        if json.loads(files['manifest.json'])['license']=='MIT':
-            require(files['LICENSE.txt'].encode()==license_text,'内置 MIT 许可不符 '+entry['key'])
+        if json.loads(files['manifest.json'])['license']=='LicenseRef-VibeMotion-Free-Use-1.0':
+            require(files['LICENSE.txt'].encode()==license_text,'内置 项目许可不符 '+entry['key'])
         payload=json.dumps(files,separators=(',',':'),ensure_ascii=False).encode()
         require(hashlib.sha256(payload).hexdigest()==entry['sha256'],'组件指纹不一致 '+entry['key'])
         require(DATA+'packages/thumbnails/'+entry['sha256']+'.png' in paths,entry['key'])

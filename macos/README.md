@@ -1,6 +1,6 @@
 # 在 Mac 上安装 VibeMotion
 
-适用 macOS 13 及以上。当前版本为 3.0.0-preview.4，采用本地签名，尚未获得 Apple Developer ID 签名和公证。Windows 的 EXE 和 Portable.zip 不能在 Mac 上安装。
+适用 macOS 13 及以上。当前版本为 3.0.0-preview.5，采用本地签名，尚未获得 Apple Developer ID 签名和公证。Windows 的 EXE 和 Portable.zip 不能在 Mac 上安装。
 
 ## 如何选文件
 
@@ -8,14 +8,14 @@
 
 | 关于本机显示 | 对应安装文件 |
 | --- | --- |
-| 芯片为 Apple M 系列 | `VibeMotion-3.0.0-preview.4-macOS-arm64.zip` |
-| 处理器为 Intel | `VibeMotion-3.0.0-preview.4-macOS-x64.zip` |
+| 芯片为 Apple M 系列 | `VibeMotion-3.0.0-preview.5-macOS-arm64.zip` |
+| 处理器为 Intel | `VibeMotion-3.0.0-preview.5-macOS-x64.zip` |
 
 从发布者提供的附件中选一种格式即可。GitHub 的 Code → Download ZIP 是开发源码。如果 Releases 里还没有安装文件，可以使用下方的源码启动方式。
 
 ### 安装 ZIP
 
-1. 核对文件来源和 SHA-256。若收到同名的 .sha256 文件，在终端进入下载目录，运行 `shasum -a 256 -c VibeMotion-3.0.0-preview.4-macOS-arm64.zip.sha256`。Intel 将 arm64 改成 x64。校验值应和可信提供者给出的值一致。
+1. 核对文件来源和 SHA-256。若收到同名的 .sha256 文件，在终端进入下载目录，运行 `shasum -a 256 -c VibeMotion-3.0.0-preview.5-macOS-arm64.zip.sha256`。Intel 将 arm64 改成 x64。校验值应和可信提供者给出的值一致。
 2. 双击外层 ZIP。进入解压目录，保留 `Install.command`、`payload.zip` 和 README.txt 在一起。不要再解开内部压缩包。
 3. 双击 **Install.command**。终端会显示芯片检查、文件校验、组装应用、本地签名和启动自检的进度。自检通过后安装到 `~/Applications/VibeMotion.app` 并尝试打开。没有管理员权限也可以使用。预留约 2 GB 可用空间，导出素材所需空间另计。
 4. 工作台会显示 42 个组件。可先选择「稍后再说」，点「手绘划重点」修改文字，按空格播放，按 ⌘S 保存。关闭前会尝试保存草稿。
@@ -81,4 +81,4 @@ npm start -- --open
 | `npm run qa:mac -- --media --dmg 路径.dmg` | 在对应的 Mac 上只读挂载、启动、验证 CLI、MCP、拾取器及三种导出。先运行 setup 和 doctor |
 | `npm run pack:source` | 导出供审核的 GitHub 源码包，不含已使用的客户端或本机运行时 |
 
-产物默认写到 `release/3.0.0-preview.4/`。脚本拒绝覆盖内容不同的同名成品，可用 `--out` 指定工程内新的输出目录。只有本机签名，不会请求 Apple 账号、创建发布或上传到 GitHub。实测边界见 [测试记录](../docs/MAC-TEST.md)。
+产物默认写到 `release/3.0.0-preview.5/`。脚本拒绝覆盖内容不同的同名成品，可用 `--out` 指定工程内新的输出目录。只有本机签名，不会请求 Apple 账号、创建发布或上传到 GitHub。实测边界见 [测试记录](../docs/MAC-TEST.md)。

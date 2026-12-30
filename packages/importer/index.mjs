@@ -71,7 +71,7 @@ async function init(s,input,port){
   const source=s.source
   switch(input.source){
     case 'demo':{
-      Object.assign(source,{kind:'练习页',label:'VibeMotion · Orbit 本地练习场',license:'MIT',licenseText:projectLicense})
+      Object.assign(source,{kind:'练习页',label:'VibeMotion · Orbit 本地练习场',license:'LicenseRef-VibeMotion-Free-Use-1.0',licenseText:projectLicense})
       return open(s,{})
     }
     case 'web':{

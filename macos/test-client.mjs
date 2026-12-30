@@ -37,7 +37,7 @@ if(process.platform==='darwin'){
   assert.equal(shell.status,0,shell.stderr)
   assert.deepEqual(JSON.parse(shell.stdout),results)
 }
-assert.equal(cli('info','ui.liquid-glass-card').license,'MIT')
+assert.equal(cli('info','ui.liquid-glass-card').license,'LicenseRef-VibeMotion-Free-Use-1.0')
 const list=cli('list','--all-versions')
 assert.ok(list.length>=96)
 const client=new Client({name:'vm-desktop-qa',version:'1.0.0'})

@@ -1,0 +1,290 @@
+{
+  "protocol": 1,
+  "id": "text.signal-decode",
+  "version": "1.0.2",
+  "name": "逐字解码",
+  "description": "随机字盘逐位收束为标题，未锁定字符在细线格中轮换，扫描游标沿字序推进。",
+  "category": "text",
+  "tags": {
+    "usage": [
+      "标题",
+      "片头",
+      "科技"
+    ],
+    "style": [
+      "未来",
+      "极简"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "解密",
+      "解码",
+      "乱码",
+      "矩阵",
+      "数据",
+      "随机",
+      "字符",
+      "闪烁",
+      "glitch",
+      "code",
+      "scramble",
+      "reveal",
+      "signal",
+      "decode"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "text": {
+      "type": "text",
+      "label": "文字",
+      "default": "SIGNAL",
+      "maxLength": 30,
+      "unit": "",
+      "group": "内容",
+      "animatable": false
+    },
+    "font": {
+      "type": "select",
+      "label": "字体",
+      "default": "mono",
+      "unit": "",
+      "group": "内容",
+      "animatable": false,
+      "options": [
+        {
+          "value": "space",
+          "label": "Space Grotesk"
+        },
+        {
+          "value": "sans",
+          "label": "系统黑体"
+        },
+        {
+          "value": "serif",
+          "label": "经典衬线"
+        },
+        {
+          "value": "heavy",
+          "label": "粗黑体"
+        },
+        {
+          "value": "mono",
+          "label": "等宽字体"
+        }
+      ]
+    },
+    "size": {
+      "type": "number",
+      "label": "字号",
+      "default": 182,
+      "min": 38,
+      "max": 300,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "weight": {
+      "type": "number",
+      "label": "字重",
+      "default": 700,
+      "min": 400,
+      "max": 700,
+      "step": 50,
+      "unit": "",
+      "group": "内容",
+      "animatable": true
+    },
+    "color": {
+      "type": "color",
+      "label": "确认字色",
+      "default": "#D9FFF0",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "signal": {
+      "type": "color",
+      "label": "扫描色",
+      "default": "#53FF94",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "cells": {
+      "type": "boolean",
+      "label": "显示定位框",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "cursor": {
+      "type": "boolean",
+      "label": "游标",
+      "default": true,
+      "unit": "",
+      "group": "外观",
+      "animatable": false
+    },
+    "gap": {
+      "type": "number",
+      "label": "格间距",
+      "default": 11,
+      "min": 0,
+      "max": 42,
+      "step": 1,
+      "unit": "px",
+      "group": "内容",
+      "animatable": true
+    },
+    "rate": {
+      "type": "number",
+      "label": "换字频率",
+      "default": 16,
+      "min": 4,
+      "max": 30,
+      "step": 1,
+      "unit": "次/秒",
+      "group": "运动",
+      "animatable": true
+    },
+    "hold": {
+      "type": "number",
+      "label": "停留比例",
+      "default": 25,
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "order": {
+      "type": "select",
+      "label": "收束顺序",
+      "default": "ltr",
+      "unit": "",
+      "group": "运动",
+      "animatable": false,
+      "options": [
+        {
+          "value": "ltr",
+          "label": "从左到右"
+        },
+        {
+          "value": "rtl",
+          "label": "从右到左"
+        },
+        {
+          "value": "scatter",
+          "label": "随机锁定"
+        }
+      ]
+    },
+    "alphabet": {
+      "type": "select",
+      "label": "字符池",
+      "default": "mix",
+      "unit": "",
+      "group": "运动",
+      "animatable": false,
+      "options": [
+        {
+          "value": "mix",
+          "label": "字母和数字"
+        },
+        {
+          "value": "numeric",
+          "label": "数字"
+        },
+        {
+          "value": "binary",
+          "label": "0 和 1"
+        },
+        {
+          "value": "marks",
+          "label": "符号"
+        }
+      ]
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 3.2,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "锁定后会短暂停留。仅作视觉文字演示，输出始终是你输入的标题。"
+  ],
+  "exampleParams": {
+    "text": "就绪",
+    "signal": "#A2E8FF",
+    "alphabet": "binary"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 2.48,
+    "background": "#061812",
+    "zoom": 1.05
+  },
+  "inputs": []
+}

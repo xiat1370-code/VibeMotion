@@ -29,10 +29,10 @@
 
 每次挂载拥有自己的时钟及资源。可使用 pause()、play()、setTime(秒)、resize(宽, 高, 像素比)、setProject(方案)、dispose()。组件清单记录了范围、默认值、触发方式和限制。含用户素材的方案也包含其嵌入数据，交付他人前请核对授权。
 
-VibeMotion 自有源码、示例和内置原创组件按 MIT 许可开源，允许商用、修改和再分发，须保留版权和许可声明。此授权也适用于保留原始指纹的旧版内置组件。第三方工具、字体和导入素材遵循各自的许可。
+所有人均可免费使用，包括个人作品、客户项目和商业作品。可以修改组件并随作品交付必要代码。未经另行授权，不得单独转售或再分发软件、组件库、组件或源码，修改版也适用。第三方依赖和导入素材遵循各自的许可。
 
-[随包 MIT 许可](licenses/VibeMotion.txt) · [授权范围](https://github.com/xiat1370-code/VibeMotion/blob/main/docs/LICENSES.md)
+[随包免费使用许可](licenses/VibeMotion.txt) · [授权范围](https://github.com/xiat1370-code/VibeMotion/blob/main/docs/LICENSES.md)
 
-旧版内置包中的 LicenseRef-Project 标记用于兼容历史项目，也适用上述 MIT 授权。个人导入的组件请另查 presets 下各自的 LICENSE.txt。
+旧版内置包中的 LicenseRef-Project 标记用于兼容历史项目。其他版本已有效授予的权利不受影响。个人导入的组件请另查 presets 下各自的 LICENSE.txt。
 
 ## 随包组件

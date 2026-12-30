@@ -1,7 +1,7 @@
 {
   "name": "vibemotion-library",
   "version": "3.0.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Local, deterministic motion design studio and portable preset library",
   "private": true,
   "type": "module",

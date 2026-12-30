@@ -1,0 +1,334 @@
+{
+  "protocol": 1,
+  "id": "scene.product-orbit",
+  "version": "1.1.2",
+  "name": "产品环绕",
+  "description": "程序化建模的随身声音控制器，具备材质、灯光、旋钮与环绕相机。",
+  "category": "scene",
+  "tags": {
+    "usage": [
+      "产品",
+      "展示",
+      "片头"
+    ],
+    "style": [
+      "工业",
+      "空间",
+      "写实"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Three.js",
+      "WebGL2"
+    ],
+    "keywords": [
+      "产品展示",
+      "模型",
+      "3D",
+      "材质",
+      "几何",
+      "旋转",
+      "工业设计",
+      "环绕",
+      "相机",
+      "product",
+      "orbit",
+      "model",
+      "glb",
+      "geometry",
+      "camera",
+      "hardware",
+      "audio",
+      "屏幕文字",
+      "屏幕编号",
+      "主灯颜色",
+      "轮廓灯颜色",
+      "轮廓灯亮度",
+      "相机横滚",
+      "俯仰起伏"
+    ]
+  },
+  "renderer": "three",
+  "entry": "index.mjs",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "WebGL 2"
+  ],
+  "assets": [
+    "可选的用户 GLB 几何模型"
+  ],
+  "fonts": [
+    "Space Grotesk (OFL-1.1)",
+    "系统中文字体回退"
+  ],
+  "parameterSchema": {
+    "color": {
+      "label": "机身颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#D5D6DA",
+      "unit": "",
+      "animatable": true
+    },
+    "accent": {
+      "label": "点缀颜色",
+      "group": "外观",
+      "type": "color",
+      "default": "#FC6336",
+      "unit": "",
+      "animatable": true
+    },
+    "finish": {
+      "label": "金属质感",
+      "group": "外观",
+      "type": "number",
+      "default": 58,
+      "unit": "%",
+      "animatable": true,
+      "min": 0,
+      "max": 96,
+      "step": 1
+    },
+    "roughness": {
+      "label": "粗糙度",
+      "group": "外观",
+      "type": "number",
+      "default": 32,
+      "unit": "%",
+      "animatable": true,
+      "min": 8,
+      "max": 96,
+      "step": 1
+    },
+    "light": {
+      "label": "灯光强度",
+      "group": "外观",
+      "type": "number",
+      "default": 108,
+      "unit": "%",
+      "animatable": true,
+      "min": 30,
+      "max": 200,
+      "step": 1
+    },
+    "mode": {
+      "label": "运镜",
+      "group": "运动",
+      "type": "select",
+      "default": "swing",
+      "unit": "",
+      "animatable": false,
+      "options": [
+        {
+          "value": "swing",
+          "label": "弧线摇移"
+        },
+        {
+          "value": "orbit",
+          "label": "整周环绕"
+        },
+        {
+          "value": "front",
+          "label": "正面推近"
+        }
+      ]
+    },
+    "speed": {
+      "label": "速度",
+      "group": "运动",
+      "type": "number",
+      "default": 1,
+      "unit": "×",
+      "animatable": true,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05
+    },
+    "easing": {
+      "label": "缓动",
+      "group": "运动",
+      "type": "select",
+      "default": "sine",
+      "unit": "",
+      "animatable": false,
+      "options": [
+        {
+          "value": "smooth",
+          "label": "平滑"
+        },
+        {
+          "value": "sine",
+          "label": "正弦"
+        },
+        {
+          "value": "linear",
+          "label": "线性"
+        },
+        {
+          "value": "out",
+          "label": "快速离场"
+        },
+        {
+          "value": "in",
+          "label": "加速"
+        },
+        {
+          "value": "expo",
+          "label": "指数"
+        },
+        {
+          "value": "spring",
+          "label": "弹性"
+        }
+      ]
+    },
+    "angle": {
+      "label": "水平角",
+      "group": "运动",
+      "type": "number",
+      "default": -18,
+      "unit": "°",
+      "animatable": true,
+      "min": -180,
+      "max": 180,
+      "step": 1
+    },
+    "elevation": {
+      "label": "俯仰角",
+      "group": "运动",
+      "type": "number",
+      "default": 18,
+      "unit": "°",
+      "animatable": true,
+      "min": -48,
+      "max": 60,
+      "step": 1
+    },
+    "zoom": {
+      "label": "镜头大小",
+      "group": "运动",
+      "type": "number",
+      "default": 90,
+      "unit": "%",
+      "animatable": true,
+      "min": 40,
+      "max": 130,
+      "step": 1
+    },
+    "text": {
+      "type": "text",
+      "label": "屏幕文字",
+      "group": "内容",
+      "default": "FIELD",
+      "unit": "",
+      "allowEmpty": true,
+      "animatable": false,
+      "maxLength": 20
+    },
+    "badge": {
+      "type": "text",
+      "label": "屏幕编号",
+      "group": "内容",
+      "default": "ST / 02",
+      "unit": "",
+      "allowEmpty": true,
+      "animatable": false,
+      "maxLength": 14
+    },
+    "keyColor": {
+      "label": "主灯颜色",
+      "type": "color",
+      "default": "#FFF4E2",
+      "unit": "",
+      "animatable": true,
+      "group": "外观"
+    },
+    "rimColor": {
+      "label": "轮廓灯颜色",
+      "type": "color",
+      "default": "#C5DCFF",
+      "unit": "",
+      "animatable": true,
+      "group": "外观"
+    },
+    "rim": {
+      "label": "轮廓灯亮度",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 240,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "roll": {
+      "label": "相机横滚",
+      "type": "number",
+      "default": 0,
+      "min": -45,
+      "max": 45,
+      "step": 0.5,
+      "unit": "°",
+      "group": "运动",
+      "animatable": true
+    },
+    "lift": {
+      "label": "俯仰起伏",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 250,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 6,
+  "fps": 30,
+  "seed": 27183,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "需要 WebGL 2。模型槽接受 8 MB 内、最多 20 万三角形的独立 GLB 2.0，无外部资源、压缩、蒙皮、动画或纹理。",
+    "每个方案共享一个用户模型槽，使用可调的工作台材质。默认不包含外来商标或商业模型。"
+  ],
+  "exampleParams": {
+    "color": "#56617B",
+    "accent": "#A9F9CB",
+    "mode": "orbit"
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 0.54,
+    "background": "#181A20",
+    "zoom": 1.18
+  },
+  "inputs": [
+    "model"
+  ]
+}

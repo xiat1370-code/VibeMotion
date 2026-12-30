@@ -1,0 +1,222 @@
+{
+  "protocol": 1,
+  "id": "fx.confetti-fall",
+  "version": "1.0.2",
+  "name": "彩带飘落",
+  "description": "长卷带和短纸屑在独立风场中下落，围绕各自的轴翻转，纸带正反面交替受光。",
+  "category": "fx",
+  "tags": {
+    "usage": [
+      "庆祝",
+      "粒子",
+      "循环"
+    ],
+    "style": [
+      "节日",
+      "立体"
+    ],
+    "trigger": [
+      "time"
+    ],
+    "stack": [
+      "Canvas2D",
+      "JavaScript"
+    ],
+    "keywords": [
+      "彩纸",
+      "彩带",
+      "纸屑",
+      "派对",
+      "飘带",
+      "生日",
+      "庆典",
+      "缎带",
+      "confetti",
+      "streamers",
+      "paper",
+      "ribbons",
+      "celebration",
+      "fall"
+    ]
+  },
+  "renderer": "canvas2d",
+  "entry": "index.mjs",
+  "dependencies": {},
+  "license": "LicenseRef-VibeMotion-Free-Use-1.0",
+  "compatibility": [
+    "Chrome 120+",
+    "Edge 120+",
+    "ES2022",
+    "Canvas 2D"
+  ],
+  "assets": [],
+  "fonts": [
+    "不使用字体"
+  ],
+  "parameterSchema": {
+    "a": {
+      "type": "color",
+      "label": "珊瑚色纸",
+      "default": "#FF5E7A",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "b": {
+      "type": "color",
+      "label": "亮色纸",
+      "default": "#FFD468",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "c": {
+      "type": "color",
+      "label": "冷色纸",
+      "default": "#62E9C9",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "d": {
+      "type": "color",
+      "label": "第四种纸色",
+      "default": "#AD8BFF",
+      "unit": "",
+      "group": "外观",
+      "animatable": true
+    },
+    "count": {
+      "type": "number",
+      "label": "纸屑数量",
+      "default": 138,
+      "min": 40,
+      "max": 350,
+      "step": 1,
+      "unit": "片",
+      "group": "外观",
+      "animatable": true
+    },
+    "size": {
+      "type": "number",
+      "label": "平均宽度",
+      "default": 14,
+      "min": 6,
+      "max": 25,
+      "step": 1,
+      "unit": "px",
+      "group": "外观",
+      "animatable": true
+    },
+    "ribbons": {
+      "type": "number",
+      "label": "卷带占比",
+      "default": 16,
+      "min": 0,
+      "max": 65,
+      "step": 1,
+      "unit": "%",
+      "group": "外观",
+      "animatable": true
+    },
+    "wind": {
+      "type": "number",
+      "label": "横风方向",
+      "default": 36,
+      "min": -119,
+      "max": 119,
+      "step": 1,
+      "unit": "px",
+      "group": "运动",
+      "animatable": true
+    },
+    "spin": {
+      "type": "number",
+      "label": "翻转圈数",
+      "default": 4,
+      "min": 1,
+      "max": 9,
+      "step": 1,
+      "unit": "圈",
+      "group": "运动",
+      "animatable": true
+    },
+    "curl": {
+      "type": "number",
+      "label": "卷曲程度",
+      "default": 71,
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "unit": "%",
+      "group": "运动",
+      "animatable": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "向上飘动",
+      "default": false,
+      "unit": "",
+      "group": "运动",
+      "animatable": false
+    },
+    "seed": {
+      "type": "number",
+      "label": "随机种子",
+      "default": 427,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "unit": "",
+      "group": "运动",
+      "animatable": true
+    },
+    "speed": {
+      "type": "number",
+      "label": "播放速度",
+      "default": 1,
+      "min": 0.1,
+      "max": 3,
+      "step": 0.05,
+      "unit": "×",
+      "group": "运动",
+      "animatable": true
+    }
+  },
+  "supportedTriggers": [
+    "time"
+  ],
+  "defaultDuration": 5,
+  "fps": 30,
+  "seed": 427,
+  "supportsAlpha": true,
+  "requiresBackdrop": false,
+  "supportsOfflineRender": true,
+  "limitations": [
+    "按单个循环计算每片纸的落点与翻转。画幅边缘做了柔和过渡，小尺寸时建议减少数量或提高宽度。"
+  ],
+  "exampleParams": {
+    "a": "#54C5FC",
+    "b": "#FFEBC8",
+    "c": "#FF72E1",
+    "ribbons": 26
+  },
+  "sourceExportFiles": [
+    "manifest.json",
+    "index.mjs",
+    "README.md",
+    "example.json",
+    "test.json",
+    "LICENSE.txt"
+  ],
+  "tests": [
+    "test.json"
+  ],
+  "preview": {
+    "entry": "index.mjs",
+    "time": 1.06,
+    "background": "#180F2D",
+    "zoom": 1
+  },
+  "inputs": []
+}

@@ -31,7 +31,7 @@ def audit(items):
                     require(Path(entry).name==entry and example.read(entry)==items['samples/Try-Import/Three-Dots/'+entry],entry)
         if file.suffix not in {'.zip','.ico','.icns','.png','.woff2'}:
             require(not secrets.search(blob),'疑似凭据，请人工检查 '+path)
-    require(items['LICENSE'].startswith(b'MIT License') and items['packages/exporter/LICENSE.txt']==items['LICENSE'],'缺少自有源码及导出许可')
+    require(items['LICENSE'].startswith('VibeMotion 个人及商业项目免费使用许可'.encode()) and items['packages/exporter/LICENSE.txt']==items['LICENSE'],'缺少自有源码及导出许可')
     for key in ('package-lock.json','.npmrc','.gitattributes','.gitignore','.github/workflows/macos.yml',
                 'windows/guide.html','macos/AppIcon.icns','macos/build.py','packages/registry/builtin.json',*EXE):
         require(key in items,key)

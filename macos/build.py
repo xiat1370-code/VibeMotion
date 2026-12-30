@@ -23,7 +23,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache/mac-build'
-VERSION = '3.0.0-preview.4'
+VERSION = '3.0.0-preview.5'
 OUT = ROOT / 'release' / VERSION
 ELECTRON = '45.8.3'
 ELECTRON_SHA = {
@@ -124,7 +124,7 @@ def common_files():
                  'macos/check.mjs','macos/tools.mjs','macos/downloads.mjs','scripts/doctor.mjs','docs/AGENT.md'):
         add(name)
     require('dist/index.html' in files, '请先运行 npm run build')
-    add('package.json',json.dumps(dict(name='vibemotion',productName='VibeMotion',version=VERSION,license='MIT',
+    add('package.json',json.dumps(dict(name='vibemotion',productName='VibeMotion',version=VERSION,license='SEE LICENSE IN LICENSE',
                                       main='macos/main.cjs', type='module', private=True)).encode())
     add('licenses/dependencies.json',(CACHE/'licenses.json').read_bytes())
     standalone = {'ipaddr.js','pngjs','rolldown','@rolldown/pluginutils','@oxc-project/types','esbuild',
@@ -161,7 +161,7 @@ def app_plist(data, name):
     suffix = name.removeprefix('VibeMotion Helper').strip(' ()')
     ident = BUNDLE+'.helper'+('.'+suffix if suffix else '') if helper else BUNDLE
     plist.update(CFBundleName=name,CFBundleDisplayName=name,CFBundleExecutable=name,CFBundleIdentifier=ident,
-                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.4')
+                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.5')
     if not helper:
         require(plist['LSMinimumSystemVersion'].split('.')[0]==str(MINIMUM),'请核对最低系统版本')
         plist.update(CFBundleIconFile='AppIcon.icns', LSApplicationCategoryType='public.app-category.graphics-design')

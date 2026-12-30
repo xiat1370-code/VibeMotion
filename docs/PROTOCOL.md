@@ -30,7 +30,7 @@ node packages/cli/index.mjs export fx.orbit-dot@1.0.0 --out orbit-dot-demo
 
 维护者可在核验原创来源、独立示例和所有输出后，用 `scripts/pin.mjs` 显式登记内置版本。封面路径为 `packages/thumbnails/<组件摘要>.png`。本期推荐清单在 `packages/registry/arrivals.mjs` 中按确切版本列出，只控制「上新」与检索，不能授权或注册组件。修改内置库后运行 `node scripts/catalog.mjs`、`npm run build` 和 `npm run qa:catalog`。旧版本的六个文件保持原样。
 
-42 个当前内置原创组件及开发示例均以 MIT 发布。54 个早期内置版本保留原始指纹及 LicenseRef-Project 标记，也可按 [MIT](../LICENSE) 使用。外部导入包不自动获得这项授权。
+本版内置组件及开发示例在清单中标为 LicenseRef-VibeMotion-Free-Use-1.0。请阅读[免费使用许可](../LICENSE)。历史版 LicenseRef-Project 标记用于兼容旧项目。导入组件请保留原权利信息。
 
 ## 目录约定
 
@@ -52,7 +52,7 @@ node packages/cli/index.mjs export fx.orbit-dot@1.0.0 --out orbit-dot-demo
 - `protocol` 为 1。`id` 以 `text.`、`ui.`、`fx.` 或 `scene.` 开头，后段为小写英文开头的短横线分词，长度上限 72。`category` 与前缀一致。`version` 使用无前导零的三段正式版本，如 `1.1.0`，每段最多五位。提供 `name`、`description`。
 - `tags` 必填 `usage/style/trigger/stack/keywords` 五组非空标签，关键词建议中英文同列。`tags.trigger` 与 `supportedTriggers` 顺序相同，可选 `time/hover/click/scroll`。样式与用途来自清单，检索不调用模型。
 - `renderer` 可选 `canvas2d/webgl2/three`，`entry` 和 `preview.entry` 为 `index.mjs`。无依赖时使用空对象。GPU 包须声明 `"three": "0.188.0"`。允许的静态导入仅 `three` 与 `three/addons/geometries/RoundedBoxGeometry.js`。禁止自带安装脚本、任意路径导入与动态执行。
-- `license` 从 MIT、Apache-2.0、ISC、BSD-3-Clause、LicenseRef-Project 中选择与权利相符的一项。列出 `assets/fonts/compatibility/limitations`。需要用户图像或模型时声明 `inputs`，使用 `backdrop` 或 `model`。`requiresBackdrop` 为真时必须声明底图输入并说明透明限制。
+- `license` 从 MIT、Apache-2.0、ISC、BSD-3-Clause、LicenseRef-Project、LicenseRef-VibeMotion-Free-Use-1.0 中选择与权利相符的一项。列出 `assets/fonts/compatibility/limitations`。需要用户图像或模型时声明 `inputs`，使用 `backdrop` 或 `model`。`requiresBackdrop` 为真时必须声明底图输入并说明透明限制。
 - `seed` 为 0 至 4294967295。`defaultDuration` 为 0.1 至 300 秒，`fps` 可选 24、25、30、50、60。`preview.time` 从 0 开始且小于默认时长，`background` 为六位十六进制颜色，`zoom` 为 0.4 至 2。`supportsAlpha` 和 `supportsOfflineRender` 根据真实能力填写。
 - `sourceExportFiles` 列出所有六文件，`tests` 为 `["test.json"]`。`test.json` 给出 2–10 个帧时间且至少两个不同。`change` 至少有一项不同于默认值，回放时必须产生可见变化。
 - `parameterSchema` 允许 1–40 项。每个字段声明 `type/label/group/default/unit/animatable`。可用 `number`、`color`、`text`、`select`、`boolean`。数值声明 `min/max/step`，颜色为 `#RRGGBB`，文本声明 `maxLength` 与可选 `allowEmpty`，选择项是 `{value,label}` 数组。公共 `speed` 必须为正值。`animatable` 为真的数值和颜色可用菱形添加关键帧。
