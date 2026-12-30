@@ -1,4 +1,17 @@
-# VibeMotion 3.0 · 预览版 5 验收记录
+# VibeMotion 3.0 · 预览版 5.1 验收记录
+
+2026-12-31 · [下载](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5.1) · [免费使用许可](LICENSE)
+
+- **分享说明**　Windows 和 Mac 内置帮助已改为分享官方下载链接。新增回归检查，避免再出现转发安装包的旧提示。用户自制项目可以按素材授权交付。
+- **版本比对**　与预览版 5 比对 Windows 免安装版和两种 Mac 安装 ZIP，每份的 728 个组件及引擎相关文件逐字节相同。软件许可、项目格式、编辑和导出逻辑未变。
+- **Windows**　构建通过，42 项单元测试中 40 项通过，0 项失败。测试盘不支持创建硬链接和目录联接，两项跳过。安装版、免安装版各通过 17 项集成检查。均通过 CLI、13 个 MCP 工具、离线源码、导入、取消重试与重启恢复检查，分别导出 PNG 15 帧、ProRes 4444 30 帧和 MP4 15 帧。
+- **Mac**　两种架构均校验了安装包及帮助内容。详见[各芯片原生验证结果](docs/MAC-TEST.md)。
+
+下面的历史记录对应各自版本。
+
+---
+
+## 历史记录 · 预览版 5
 
 2026-12-30 · [下载预览版 5](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5) · [免费使用许可](LICENSE) · [使用范围](docs/LICENSES.md)
 

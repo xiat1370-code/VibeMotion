@@ -1,6 +1,6 @@
 # 在 Mac 上安装 VibeMotion
 
-适用 macOS 13 及以上。当前版本为 3.0.0-preview.5，采用本地签名，尚未获得 Apple Developer ID 签名和公证。Windows 的 EXE 和 Portable.zip 不能在 Mac 上安装。
+适用 macOS 13 及以上。当前版本为 3.0.0-preview.5.1，采用本地签名，尚未获得 Apple Developer ID 签名和公证。Windows 的 EXE 和 Portable.zip 不能在 Mac 上安装。
 
 ## 如何选文件
 
@@ -8,14 +8,14 @@
 
 | 关于本机显示 | 对应安装文件 |
 | --- | --- |
-| 芯片为 Apple M 系列 | [arm64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-arm64.zip) |
-| 处理器为 Intel | [x64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/VibeMotion-3.0.0-preview.5-macOS-x64.zip) |
+| 芯片为 Apple M 系列 | [arm64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-arm64.zip) |
+| 处理器为 Intel | [x64 DMG](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.dmg) 或 [x64 ZIP](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/VibeMotion-3.0.0-preview.5.1-macOS-x64.zip) |
 
-从[官方下载页](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5)按芯片选择一个文件。核对 [SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5/SHA256SUMS.txt)。GitHub 的 Code → Download ZIP 提供开发用源码。
+从[官方下载页](https://github.com/xiat1370-code/VibeMotion/releases/tag/v3.0.0-preview.5.1)按芯片选择一个文件。核对 [SHA-256 校验表](https://github.com/xiat1370-code/VibeMotion/releases/download/v3.0.0-preview.5.1/SHA256SUMS.txt)。GitHub 的 Code → Download ZIP 提供开发用源码。
 
 ### 安装 ZIP
 
-1. 在终端进入下载目录，运行 `shasum -a 256 VibeMotion-3.0.0-preview.5-macOS-arm64.zip`。Intel 将 arm64 改为 x64。将输出的摘要与上方官方校验表中同名文件逐位核对，校验不符请停止安装。
+1. 在终端进入下载目录，运行 `shasum -a 256 VibeMotion-3.0.0-preview.5.1-macOS-arm64.zip`。Intel 将 arm64 改为 x64。将输出的摘要与上方官方校验表中同名文件逐位核对，校验不符请停止安装。
 2. 双击外层 ZIP。进入解压目录，保留 `Install.command`、`payload.zip` 和 README.txt 在一起。不要再解开内部压缩包。
 3. 双击 **Install.command**。终端会显示芯片检查、文件校验、组装应用、本地签名和启动自检的进度。自检通过后安装到 `~/Applications/VibeMotion.app` 并尝试打开。没有管理员权限也可以使用。预留约 2 GB 可用空间，导出素材所需空间另计。
 4. 工作台会显示 42 个组件。可先选择「稍后再说」，点「手绘划重点」修改文字，按空格播放，按 ⌘S 保存。关闭前会尝试保存草稿。
@@ -81,4 +81,4 @@ npm start -- --open
 | `npm run qa:mac -- --media --dmg 路径.dmg` | 在对应的 Mac 上只读挂载、启动、验证 CLI、MCP、拾取器及三种导出。先运行 setup 和 doctor |
 | `npm run pack:source` | 导出供审核的 GitHub 源码包，不含已使用的客户端或本机运行时 |
 
-产物默认写到 `release/3.0.0-preview.5/`。脚本拒绝覆盖内容不同的同名成品，可用 `--out` 指定工程内新的输出目录。只有本机签名，不会请求 Apple 账号、创建发布或上传到 GitHub。实测边界见 [测试记录](../docs/MAC-TEST.md)。
+产物默认写到 `release/3.0.0-preview.5.1/`。脚本拒绝覆盖内容不同的同名成品，可用 `--out` 指定工程内新的输出目录。只有本机签名，不会请求 Apple 账号、创建发布或上传到 GitHub。实测边界见 [测试记录](../docs/MAC-TEST.md)。

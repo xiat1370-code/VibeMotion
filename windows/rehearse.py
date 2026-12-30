@@ -87,6 +87,7 @@ def main(folder,action):
         data[action]=result
         print(d)
         print(result)
+        (root/'reports').mkdir(exist_ok=True)
         (root/'reports'/('v3-'+action+'.png')).write_bytes((d/'studio.png').read_bytes())
     elif action=='single-instance':
         recorded()
