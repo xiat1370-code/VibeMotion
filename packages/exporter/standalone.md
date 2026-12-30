@@ -29,4 +29,8 @@
 
 每次挂载拥有自己的时钟及资源。可使用 pause()、play()、setTime(秒)、resize(宽, 高, 像素比)、setProject(方案)、dispose()。组件清单记录了范围、默认值、触发方式和限制。含用户素材的方案也包含其嵌入数据，交付他人前请核对授权。
 
+所有人均可免费使用 VibeMotion 和内置原创组件制作自己的网页、视频等作品。旧版组件保留原始版本指纹，其中 LicenseRef-Project 的适用范围以项目的公开使用说明为准。第三方依赖、字体和自行导入的素材遵循各自许可。
+
+[查看 VibeMotion 使用许可](https://github.com/xiat1370-code/VibeMotion/blob/main/LICENSE)
+
 ## 随包组件

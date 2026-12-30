@@ -83,4 +83,4 @@ node packages/cli/index.mjs export text.marker-swipe@1.0.0 --out local/exports/m
 | <img alt="产品环绕" src="../packages/thumbnails/cc81144b7dee930995ec1c445d26b83a8e41501de98c9214f404e67e958b90bd.png" width="148"> | [产品环绕](../packages/presets/scene.product-orbit@1.1.0/README.md)<br>`scene.product-orbit@1.1.0` | 程序化建模的随身声音控制器，具备材质、灯光、旋钮与环绕相机。 | 6 秒 · 18 项<br>时间<br>WebGL 2 |
 | <img alt="滚动叙事" src="../packages/thumbnails/bbd2ae9447052a5c7b572c79d575075d328e5a0abf1f3f47ddf728cf9a1f5cf0.png" width="148"> | [滚动叙事](../packages/presets/scene.scroll-reveal@1.1.0/README.md)<br>`scene.scroll-reveal@1.1.0` | 滚动穿过三个程序化景观章节，远山、太阳、波纹和标题按景深错开。 | 6 秒 · 18 项<br>时间 / 滚动<br>Canvas 2D |
 
-图鉴由 `node scripts/catalog.mjs` 按内置索引生成。新组件的制作、测试与登记见 [组件协议](PROTOCOL.md)。工程仍使用内部许可标记，公开分发前需确认授权。
+图鉴由 `node scripts/catalog.mjs` 按内置索引生成。新组件的制作、测试与登记见 [组件协议](PROTOCOL.md)。内置原创组件的使用范围见[项目许可](../LICENSE)。

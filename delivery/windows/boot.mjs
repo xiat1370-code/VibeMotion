@@ -1,4 +1,4 @@
-// Entry point of the private, unpack-and-run Windows build. No installation.
+// Entry point of the packaged Windows build. No installation.
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath} from 'node:url'
@@ -11,7 +11,7 @@ const app=(...parts)=>path.join(here,...parts)
 const isFile=p=>fs.statSync(p,{throwIfNoEntry:false})?.isFile()
 const windows=process.env.SystemRoot||'C:\\Windows'
 const www=p=>'http://127.0.0.1:'+p+'/'
-const note='VibeMotion 3.0 · Windows x64 · Preview 1'
+const note='VibeMotion 3.0 · Windows x64 · Preview 3'
 
 function detectBrowser(){
   const pf=process.env.ProgramFiles||'C:\\Program Files'

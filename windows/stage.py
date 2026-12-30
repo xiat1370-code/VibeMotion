@@ -8,7 +8,7 @@ from compile import build, root, prepare, libraries, loader
 previous=root/'windows/runtime-pack.zip'
 pin='6c06714def17a741dd21573cb15cdde4b19960986e700fd30a1ff9a56d44a66a'
 delivery=root/'delivery/windows'
-version='3.0.0-preview.2'
+version='3.0.0-preview.3'
 def sha(b):return sha256(b).hexdigest()
 def content():
     if sha(previous.read_bytes())!=pin:raise ValueError('Unexpected runtime archive')
@@ -25,7 +25,14 @@ def content():
         for k in old.namelist():
             n=k.split('/',1)[1]
             if n.startswith(('app/runtime/','app/.tools/','app/node_modules/','app/licenses/','app/docs/third-party/','练习素材/')) or n in ('app/vibemotion.cmd','工具/内测自检.cmd','工具/生成 Agent 配置.cmd'):
-                add(n,old.read(k))
+                data=old.read(k)
+                if n=='app/licenses/README.txt':
+                    # Keep the component notices, update only the application header.
+                    text=data.decode('utf-8-sig')
+                    note=text.index('第三方程序、库与字体各自保留原许可')
+                    data=('VibeMotion '+version+'  |  Windows x64\r\n\r\n'+text[note:]).encode('utf-8-sig')
+                    data+=('\r\n所有人均可免费使用 VibeMotion 和内置原创组件制作自己的网页、视频等作品。旧版组件保留原始版本指纹，其中 LicenseRef-Project 的适用范围以项目的公开使用说明为准。第三方依赖、字体和自行导入的素材遵循各自许可。\r\nhttps://github.com/xiat1370-code/VibeMotion/blob/main/LICENSE\r\n').encode('utf-8')
+                add(n,data)
     for n in ['VibeMotion.exe','VibeMotion.exe.config']:add(n,native/n)
     for n in [*libraries,loader]:add('app/runtime/'+Path(n).name,sdk/n)
     for n in ['LICENSE.txt','NOTICE.txt']:add('app/licenses/webview2/'+n,sdk/n)

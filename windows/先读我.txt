@@ -1,19 +1,22 @@
-VibeMotion 3.0 预览版 2    Windows x64 私测
+VibeMotion 3.0 预览版 3    Windows x64
+
+所有人均可免费使用 VibeMotion 和内置原创组件制作自己的网页、视频等作品。旧版组件保留原始版本指纹，其中 LicenseRef-Project 的适用范围以项目的公开使用说明为准。第三方依赖、字体和自行导入的素材遵循各自许可。
+https://github.com/xiat1370-code/VibeMotion/blob/main/LICENSE
 
 内置 42 个组件，新增 30 个。左上角点「上新」，搜「手绘划重点」改字、搜「浮动图标栏」滑动鼠标、搜「极光帷幕」或「镜面扭结」试试光效与立体场景。点「全部组件」返回。
 
-只需任选下面一份发给测试者，保留本说明和对应校验值。
+在 GitHub Releases 下载一种 Windows 版本，并核对 SHA256SUMS.txt。
 
 • 安装版，文件名以 Setup.exe 结尾。双击后选择一个尚不存在的可写目录。可以创建桌面和开始菜单快捷方式。
 • 免安装版，文件名以 Portable.zip 结尾。完整解压到新目录，双击 VibeMotion.exe。请不要只取出 EXE，也不要在压缩包内启动。
-• Source.zip 是供开发者另行使用的工程与构建依赖，普通测试无需下载。
+• Source code 供开发者使用。运行桌面版无需另下源码。
 • 如果收到了 Aurora.vibemotion，把它拖进工作台并选择「另存并打开」，就能编辑已铺满 12 秒的液态玻璃卡。
 • 如果收到了 Sunset.vibemotion，同样拖进工作台。把时间线拖到第 3 秒，在「图层」点「手绘划重点」，切回「参数」改字。第 6 秒可选择「人物字幕条」改地点。
-• VibeMotion-30.mp4 是 30 个新组件的横版速览。Sunset.mp4 是四层落日片头的成片对照。两条都是无声视频。
+
 
 请在 Windows 10 或 11 x64 上使用。需要 .NET Framework 4.8、Microsoft Edge WebView2。导入和离线导出需 Edge 或 Chrome。内置 Node、FFmpeg 和 ffprobe。无需 API Key。首次启动可能比之后慢，推荐使用本机 SSD。
 
-这是未签名的内测版。请核对提供者和 SHA-256，遵守设备安全提示，不要关闭系统防护。校验可以在下载目录打开 PowerShell，执行 Get-FileHash -Algorithm SHA256 -LiteralPath '文件名' 并和 SHA256SUMS.txt 核对。
+这是未签名的预览版。请核对提供者和 SHA-256，遵守设备安全提示，不要关闭系统防护。校验可以在下载目录打开 PowerShell，执行 Get-FileHash -Algorithm SHA256 -LiteralPath '文件名' 并和 SHA256SUMS.txt 核对。
 
 第一轮测试
 1. 右上角问号 → 使用指南与内测清单。程序目录另附 使用说明.html。

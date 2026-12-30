@@ -2,27 +2,23 @@
 
 从组件库选预设、改文字和运动参数、叠加图层，再导出独立网页源码或带 Alpha 的影视素材。桌面编辑器在本机运行，打开内置组件不需要联网或注册。
 
+## 公开使用
+
+所有人均可免费下载并使用 VibeMotion 和内置原创组件，无需邀请码。可在本机[从源码运行](#源码工程)，桌面安装包通过 [GitHub Releases](https://github.com/xiat1370-code/VibeMotion/releases) 分发。使用前请查看[使用许可](./LICENSE)和[第三方声明](./docs/LICENSES.md)。
+
+## 浏览组件与源码
+
 **内置 [42 个可编辑组件](docs/CATALOG.md)**，分为文字 12 个、交互 10 个、光效 11 个、场景 9 个。左侧点「上新」可单独查看新加的 30 个。试试改写「手绘划重点」的文字、在「浮动图标栏」上移动指针，或调整「镜面扭结」的造型。点「全部组件」返回。
 
-本地预览阶段保留 `LicenseRef-Project`。公开源码前请先核对 [发布清单与许可](docs/PUBLISH.md)。本仓库不包含用户项目、桌面运行时或预编译安装包。
+可以直接查看 [工作台](apps/studio)、[组件目录](packages/presets) 和 [Agent 接口](docs/AGENT.md)。开发者可克隆仓库，或下载 [预览版 3 的源码快照](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip) 及[配套校验值](https://github.com/xiat1370-code/VibeMotion/blob/main/VibeMotion-3.0.0-preview.3-GitHub-Source.zip.sha256)。解压到含有 `package.json` 的目录，按[源码工程](#源码工程)章节运行。
 
-## 预览版 3 源码
+所有人均可免费使用工作台和内置原创组件，制作并交付自己的网页、视频等作品。详见[公开使用说明](./LICENSE)和[第三方声明](./docs/LICENSES.md)。
 
-可以直接浏览 [工作台](./apps/studio)、[动效组件](./packages/presets) 和 [组件清单](./docs/CATALOG.md)。在电脑上克隆本仓库后，从含有 `package.json` 的根目录按下方[源码运行说明](#源码工程)启动。
-
-手机可下载 [3.0.0-preview.3 源码 ZIP](./VibeMotion-3.0.0-preview.3-GitHub-Source.zip)，打开文件页后点 **Download raw file**。请使用[对应的 SHA-256](./VibeMotion-3.0.0-preview.3-GitHub-Source.zip.sha256) 核验这个版本。该快照包含源码，桌面安装包需单独获取或构建。
-
-## 选择安装包
-
-| 电脑 | 需要的文件 | 打开方法 |
-| --- | --- | --- |
-| Mac，Apple M 系列 | `macOS-arm64.zip` | 完整解压后双击 `Install.command` |
-| Mac，Intel 处理器 | `macOS-x64.zip` | 完整解压后双击 `Install.command` |
-| Windows 10 / 11 x64 | `Setup.exe` 或 `Portable.zip` | 运行安装程序或完整解压后双击 `VibeMotion.exe` |
+## 安装与更新
 
 ### macOS 13 及以上
 
-当前 Mac 预览版为 `3.0.0-preview.3`。在苹果菜单 → 关于本机查看「芯片」或「处理器」。使用发布者提供的对应 ZIP，保留解压目录内的 `payload.zip` 原样。双击 `Install.command`，自检通过后应用会安装在 `~/Applications/VibeMotion.app`。首次打开后选「稍后再说」即可试用。若提供了 DMG，可直接拖入「应用程序」后再打开。请只安装一种，避免有两份图标。
+当前 Mac 预览版为 `3.0.0-preview.3`。在苹果菜单 → 关于本机查看「芯片」或「处理器」。下载上表中对应的 ZIP，保留解压目录内的 `payload.zip` 原样。双击 `Install.command`，自检通过后应用会安装在 `~/Applications/VibeMotion.app`。首次打开后选「稍后再说」即可试用。本次发布提供 ZIP 安装包。
 
 「VibeMotion → 检查导入与导出工具」会检测 Chrome、Edge、FFmpeg 和 ffprobe，可选择为缺失功能下载本机专用工具。菜单「打开数据目录」可访问作品，默认存放在 `~/Library/Application Support/VibeMotion/local`。
 
@@ -33,11 +29,11 @@ Mac 预览包未获 Apple 开发者签名或公证。核对来源及 SHA-256 后
 1. 选一个版本。安装版双击以 Setup.exe 结尾的文件，免安装版把 Portable.zip 完整解压到一个新的、可写入的本地文件夹。
 2. 打开 **VibeMotion.exe**。系统需要 Windows 10 或 11 x64、.NET Framework 4.8 和 Microsoft Edge WebView2。导入、注册验证及帧渲染还需 Edge 或 Chrome。无需登录，内置 Node 和视频工具。
 3. 顶部问号中有「使用指南与内测清单」。应用目录的「使用说明.html」可单独打开。请先按下面的练习做一张玻璃卡。
-4. 本次为未签名内测包。核实提供者和 SHA-256，遵循设备安全策略。若启动异常，运行「工具 / 内测自检.cmd」。反馈前自行检查内容，确认无私人信息后再交给邀请人。
+4. 本次为未签名预览版。核实提供者和 SHA-256，遵循设备安全策略。若启动异常，运行「工具 / 内测自检.cmd」。如需反馈，先遮住私人信息，然后[提交问题](https://github.com/xiat1370-code/VibeMotion/issues)。
 
 ### 试一套四层落日片头
 
-将随预览版 2 提供的 `Sunset.vibemotion` 拖进工作台，点「另存并打开」。拖到第 3 秒，选「图层 → 手绘划重点」，回到「参数」修改标题。第 6 秒换成「人物字幕条」修改地点。山景、跟随太阳的耀斑和两组文字都是可编辑的独立图层。源码版可运行 `npm run qa:catalog` 在 reports 目录生成这套练习工程。
+如果手头有旧版练习项目，可将 `Sunset.vibemotion` 拖进工作台，点「另存并打开」。拖到第 3 秒，选「图层 → 手绘划重点」，回到「参数」修改标题。第 6 秒换成「人物字幕条」修改地点。山景、跟随太阳的耀斑和两组文字都是可编辑的独立图层。源码版可运行 `npm run qa:catalog` 在 reports 目录生成这套练习工程。
 
 ### 先试液态玻璃
 
@@ -76,7 +72,7 @@ npm start -- --open
 
 ### 从源码在 Windows 上运行
 
-公开源码包不含 Windows 私测用运行时。私测开发包另带校验过的 Windows 运行文件和第三方许可。源码工程与安装后 app 目录分开使用。
+使用桌面版请直接下载上表中的 EXE 或免安装 ZIP。以下命令启动源码工作台。Windows 安装包的运行时归档单独管理，源码包中不含这份归档。
 
 在本机新的可写目录解压源码。构建用 Windows x64、Python 3.11 或以上、Node.js 22.13 或以上及 npm、.NET Framework 4.8 的 x64 C# 编译器。首次安装依赖及准备 WebView2 SDK 使用网络，固定版本与校验值见 lockfile 和 windows/sdk.py。
 
@@ -96,11 +92,9 @@ Windows 视频工具可使用本机 PATH 或 VM_FFMPEG、VM_FFPROBE 指定的可
 ~~~powershell
 python -X utf8 tests/v3-run.py v3-time.mjs
 python -X utf8 tests/v3-matrix.py editor import
-npm.cmd run desktop
-npm.cmd run release
 ~~~
 
-独立测试会在 .cache 下建立隔离副本，使用项目内的视频工具。完整验收命令 npm.cmd run qa:v3 包含真实网络和多项逐帧导出，建议预留充足时间和磁盘空间。测试单份成品的方法见 [Windows 构建与验收](windows/README.md)。发布版打包需要 windows/runtime-pack.zip，脚本会先核对固定 SHA-256。
+独立测试会在 .cache 下建立隔离副本，使用项目内的视频工具。完整验收命令 npm.cmd run qa:v3 包含真实网络和多项逐帧导出，建议预留充足时间和磁盘空间。测试单份成品的方法见 [Windows 构建与验收](windows/README.md)。维护者在本机准备已核对摘要的 windows/runtime-pack.zip 后可运行 npm.cmd run desktop 或 npm.cmd run release。
 
 - [Agent 操作、CLI 与 MCP](docs/AGENT.md)
 - [组件协议与新增教程](docs/PROTOCOL.md)

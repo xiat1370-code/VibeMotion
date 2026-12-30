@@ -56,7 +56,7 @@ for (const [key,category] of Object.entries(categories)){
     lines.push('| '+[thumb,title,clean(m.description),stats].join(' | ')+' |')
   }
 }
-lines.push('', '图鉴由 '+code('node scripts/catalog.mjs')+' 按内置索引生成。新组件的制作、测试与登记见 [组件协议](PROTOCOL.md)。工程仍使用内部许可标记，公开分发前需确认授权。','')
+lines.push('', '图鉴由 '+code('node scripts/catalog.mjs')+' 按内置索引生成。新组件的制作、测试与登记见 [组件协议](PROTOCOL.md)。内置原创组件的使用范围见[项目许可](../LICENSE)。','')
 const out=at('docs','CATALOG.md'),content=lines.join('\n')
 if(process.argv.includes('--check'))assert.equal(fs.readFileSync(out,'utf8').replaceAll('\r\n','\n'),content,'Run node scripts/catalog.mjs to refresh the catalogue')
 else fs.writeFileSync(out,content)

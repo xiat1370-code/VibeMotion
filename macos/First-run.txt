@@ -1,5 +1,5 @@
 VibeMotion @VERSION@  ·  macOS @ARCH@
-适用于 macOS 13 或更新系统，当前为本地预览版。
+适用于 macOS 13 或更新系统。所有人均可免费下载和使用预览版，无需邀请码或账号。
 
 1. 在苹果菜单的「关于本机」查看芯片。M 系列用 arm64，Intel 用 x64。
 2. 向提供者核对 ZIP 的 SHA-256。双击 ZIP 解压，保持文件在一起。不要再解开 payload.zip。
@@ -13,5 +13,8 @@ https://support.apple.com/zh-cn/102445
 应用  ~/Applications/VibeMotion.app
 作品  ~/Library/Application Support/VibeMotion/local
 在 Finder 按 Command + Shift + G 可直接前往以上路径。
+
+所有人均可免费使用 VibeMotion 和内置原创组件制作自己的网页、视频等作品。旧版组件保留原始版本指纹，其中 LicenseRef-Project 的适用范围以项目的公开使用说明为准。第三方依赖、字体和自行导入的素材遵循各自许可。
+https://github.com/xiat1370-code/VibeMotion/blob/main/LICENSE
 
 如果是从 GitHub 下载的源码，请看项目的 macos/README.md。源码 ZIP 和此安装包用途不同。

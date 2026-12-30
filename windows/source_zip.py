@@ -7,7 +7,7 @@ def files(public=False):
     if not public:
         from stage import previous, pin, sha
         if sha(previous.read_bytes())!=pin:raise ValueError('Unexpected runtime base')
-    paths=['package.json','package-lock.json','tsconfig.json','vite.config.ts','.gitignore','.npmrc','vibemotion.cmd',
+    paths=['LICENSE','package.json','package-lock.json','tsconfig.json','vite.config.ts','.gitignore','.npmrc','vibemotion.cmd',
        'README.md','PROJECT_STATE.md','TEST_REPORT.md','docs/ALPHA.md','docs/PROTOCOL.md','docs/AGENT.md','docs/CATALOG.md','windows/先读我.txt',
        'delivery/windows/boot.mjs','delivery/windows/check.mjs','delivery/windows/bundle.mjs',
        'samples/V2/Prism/Prism.json','samples/V2/Prism/VibeMotion-Prism-library.json']
