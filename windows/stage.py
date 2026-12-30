@@ -8,7 +8,7 @@ from compile import build, root, prepare, libraries, loader
 previous=root/'windows/runtime-pack.zip'
 pin='6c06714def17a741dd21573cb15cdde4b19960986e700fd30a1ff9a56d44a66a'
 delivery=root/'delivery/windows'
-version='3.0.0-preview.5'
+version='3.0.0-preview.5.1'
 def sha(b):return sha256(b).hexdigest()
 def content():
     if sha(previous.read_bytes())!=pin:raise ValueError('Unexpected runtime archive')

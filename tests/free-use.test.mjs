@@ -71,3 +71,10 @@ test('export and rebuild preserve VibeMotion, font and Three.js notices',async t
     for(const name of ['VibeMotion','Space-Grotesk','three'])assert.ok(bundle.includes(get('licenses/'+name+'.txt')),name)
   }
 })
+test('the shared desktop guide sends users to official downloads',()=>{
+  const guide=read(at('windows/guide.html'))
+  assert.ok(guide.includes('请把官方下载链接发给朋友'))
+  assert.ok(guide.includes('https://github.com/xiat1370-code/VibeMotion/releases'))
+  assert.ok(guide.includes('请勿单独转发安装包'))
+  assert.doesNotMatch(guide,/把原始安装包.*发给朋友/)
+})

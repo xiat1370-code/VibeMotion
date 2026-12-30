@@ -23,7 +23,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache/mac-build'
-VERSION = '3.0.0-preview.5'
+VERSION = '3.0.0-preview.5.1'
 OUT = ROOT / 'release' / VERSION
 ELECTRON = '45.8.3'
 ELECTRON_SHA = {
@@ -161,7 +161,7 @@ def app_plist(data, name):
     suffix = name.removeprefix('VibeMotion Helper').strip(' ()')
     ident = BUNDLE+'.helper'+('.'+suffix if suffix else '') if helper else BUNDLE
     plist.update(CFBundleName=name,CFBundleDisplayName=name,CFBundleExecutable=name,CFBundleIdentifier=ident,
-                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.5')
+                 CFBundleShortVersionString=VERSION.split('-')[0],CFBundleVersion='3.0.0.6')
     if not helper:
         require(plist['LSMinimumSystemVersion'].split('.')[0]==str(MINIMUM),'请核对最低系统版本')
         plist.update(CFBundleIconFile='AppIcon.icns', LSApplicationCategoryType='public.app-category.graphics-design')

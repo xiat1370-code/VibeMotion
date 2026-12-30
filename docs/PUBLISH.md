@@ -24,6 +24,6 @@
 
 1. 在原始项目运行 `npm run pack:source -- --audit`。白名单检查包括常见凭据、私有路径、异常文件和样例 ZIP。仍需人工审核许可及最终提交。
 2. 在全新的源码目录执行 `npm ci --ignore-scripts --include=dev --include=optional`、`npm run build`、`npm test`、`node scripts/notices.mjs`。检查启动、保存、导入和导出。
-3. 若使用 GitHub Actions，先核对账号免费额度与托管策略。在默认分支的 Actions → VibeMotion macOS → Run workflow 手动发起。流程使用 macos-15 与 macos-15-intel，分别构建 ZIP 与 DMG、挂载只读 DMG、试运行窗口、测试 CLI、MCP、拾取及三种媒体导出。没有提交触发器、定时器、仓库写入或自动发布。产物保留七天。GitHub 返回的外层 artifact 压缩包需先解开，只把内层安装 ZIP、DMG 和校验文件交给测试者。
+3. 若使用 GitHub Actions，先核对账号免费额度与托管策略。在默认分支的 Actions → VibeMotion macOS → Run workflow 手动发起。流程使用 macos-15 与 macos-15-intel，分别构建 ZIP 与 DMG、挂载只读 DMG、试运行窗口、测试 CLI、MCP、拾取及三种媒体导出。没有提交触发器、定时器、仓库写入或自动发布。产物保留七天。GitHub 返回的外层 artifact 压缩包需先解开，由发布者校验内层 ZIP、DMG 和摘要后上传官方发布页。请测试者分享官方链接，不要转发安装包。
 4. 建议从真实下载环境复验 Gatekeeper、安装、退出与更新，见 [Mac 验收记录](MAC-TEST.md)。手动跑过工作流不代表完成了 Apple 公证。
 5. 每次发布先核对授权及版本，再更新文档与版本号，重新构建，提供和最终文件一致的 SHA-256。若公开项目名或应用标识改变，先验证个人数据目录、旧版迁移和 Agent 路径。

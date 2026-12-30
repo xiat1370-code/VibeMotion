@@ -17,7 +17,7 @@ label{display:flex;align-items:flex-start;gap:11px;cursor:pointer;color:var(--di
 @media(max-width:790px){body{padding:18px 20px}main{display:block}nav{position:static;display:grid;grid-template-columns:1fr 1fr;font-size:14px;gap:2px}header span{font-size:11px}header{gap:7px}dl{grid-template-columns:1fr}dd{border:0;padding-top:0}section{padding:24px 0}}
 @media print{nav{display:none}main{display:block}:root{font-size:12pt;color:black;background:white}*{color:black!important;background:white!important}h2{break-after:avoid}}
 </style></head><body>
-<header><svg width="36" height="32" viewBox="0 0 37 32" aria-hidden="true"><path fill="#d2c1ff" d="M1 6Q0 3 4 3h5q2 0 3 3l6 14-7 8Z"/><path fill="#ae8bff" d="M11 25 21 4h8L18 27q-3 5-7-2M22 23 31 3h6L26 23Z"/></svg><b>VibeMotion</b><span data-mac="VibeMotion 3.0　/　macOS">3.0 预览版 5　/　Windows x64</span></header>
+<header><svg width="36" height="32" viewBox="0 0 37 32" aria-hidden="true"><path fill="#d2c1ff" d="M1 6Q0 3 4 3h5q2 0 3 3l6 14-7 8Z"/><path fill="#ae8bff" d="M11 25 21 4h8L18 27q-3 5-7-2M22 23 31 3h6L26 23Z"/></svg><b>VibeMotion</b><span data-mac="VibeMotion 3.0　/　macOS">3.0 预览版 5.1　/　Windows x64</span></header>
 <main><nav aria-label="使用说明">
 <a href="#start"><span>01</span>打开工作台</a><a href="#glass"><span>02</span>做一张液态玻璃卡</a><a href="#timeline"><span>03</span>时间与图层</a><a href="#import"><span>04</span>添加喜欢的动效</a><a href="#share"><span>05</span>保存与分享</a><a href="#export"><span>06</span>导出与透明度</a><a href="#agent"><span>07</span>本地 Agent</a><a href="#issues"><span>08</span>问题排查</a><a href="#test"><span>09</span>内测清单</a>
 </nav><article>
@@ -49,13 +49,13 @@ label{display:flex;align-items:flex-start;gap:11px;cursor:pointer;color:var(--di
 <p>粘贴公开仓库链接，例如 <code>https://github.com/n3r4zzurr0/svg-spinners</code>。动效预览会合并部分重复实现，点画面播放，点编辑调整参数。可勾选最多 12 项一起预检。源码文件模式可以手选 HTML、CSS、SVG 或协议包。</p>
 <p data-mac="先在「网页链接」中打开练习页，或在「本地文件」选择 SVG 和许可。选择完整 SVG 可以一起保留所有子元素。">离线练习可选「本地文件」中的文件夹上传，选中「练习素材 / 三点弹跳」这个文件夹即可。Windows 选文件夹窗口只列子目录，看不到里面的文件是正常的。在拾取列表选择完整 SVG 可以一起保留三个点。</p>
 <aside>仅在得到授权时使用和分享。默认不执行远端网页脚本。复杂 WebGL、视频、Canvas、依赖登录或完整框架工程可能只能作参考。预检检查运动可见性、调参、透明像素和重复取帧，不能保证与原网站逐像素一致。请先预览实际效果。</aside></section>
-<section id="share"><h2>下次继续编辑，或交给朋友</h2>
+<section id="share"><h2>保存和分享自己的作品</h2>
 <dl><dt>保存</dt><dd><kbd>Ctrl S</kbd> 保存。第一次保存需要取名。已保存项目可以继续更新，在「我的项目」查看历史。<kbd>Ctrl Shift S</kbd> 另存一份。</dd>
 <dt>草稿</dt><dd>编辑后稍候，顶部会显示草稿状态。重新打开可以恢复。草稿在本机，重要修改请主动保存。</dd>
 <dt>分享一个项目</dt><dd>在「我的项目」点击「分享项目包」。文件扩展名为 .vibemotion。分享前检查标题、隐藏层、素材和许可。对方可以拖入应用，核对清单后另存打开。</dd>
 <dt>搬迁个人库</dt><dd>组件库右上方点文件夹图标，选择备份。在新工作台的个人库恢复此备份。单独保存的项目、草稿、参数快照不在个人库备份里。</dd>
 <dt>素材</dt><dd>可以拖入 PNG、JPG、WebP 或 GLB。打开「我的项目 / 项目素材」更换、移除或清理未使用的文件。不会删除原始文件。系统字体由目标电脑提供。</dd></dl>
-<p>内测时把原始安装包或免安装 ZIP 发给朋友。请不要把已经使用过的应用文件夹整份发出，里面可能有个人项目、浏览器缓存和导出文件。</p></section>
+<p>请把官方下载链接发给朋友，每个人都能免费获取适合自己电脑的版本。未经授权，请勿单独转发安装包、免安装 ZIP、组件库或源码。用过的应用目录还可能含有私人项目、浏览器缓存和导出文件。</p><p>官方下载页 <code>https://github.com/xiat1370-code/VibeMotion/releases</code></p></section>
 <section id="export"><h2>导给网页还是剪辑软件</h2>
 <dl><dt>网页</dt><dd>右侧「源码」选择范围，导出独立源码。打开生成目录的 index.html，检查文字、颜色和动作。请保留随附的授权文件。</dd>
 <dt>透明素材</dt><dd>点击右上角导出，选择 ProRes 4444 MOV 或 RGBA PNG 序列。想仅导出一个图层可以选择该层，或按工作区输出。先用小尺寸短片确认，再输出正式分辨率。</dd>
@@ -81,7 +81,7 @@ label{display:flex;align-items:flex-start;gap:11px;cursor:pointer;color:var(--di
 <label><input type="checkbox">能导出小段透明素材，并在剪辑软件里叠到不同底色检查。</label>
 <label><input type="checkbox">能分享当前项目，重新拖进去，另存后继续编辑。</label>
 <label for="feedback"><b>反馈记录</b></label>
-<textarea id="feedback" rows="8" spellcheck="false">VibeMotion 3.0 预览版 5
+<textarea id="feedback" rows="8" spellcheck="false">VibeMotion 3.0 预览版 5.1
 系统版本与显卡　
 屏幕分辨率与缩放　
 操作步骤　
